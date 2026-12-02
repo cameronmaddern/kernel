@@ -1,6 +1,69 @@
 {
   "articles": [
     {
+      "id": "86ca31558f40dad98b09",
+      "title": "Answering your questions about Anthropic's lattice cryptography results",
+      "sourceName": "Trail of Bits",
+      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "publishedAt": "2026-12-01T18:30:00Z",
+      "summary": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or FN-DSA. This FAQ explains our reasoning. Understa",
+      "imageURL": null
+    },
+    {
+      "id": "0401b870b873a31e6773",
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "publishedAt": "2026-12-01T18:00:00Z",
+      "summary": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CP",
+      "imageURL": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/psi-utilization-vs-pressure.svg"
+    },
+    {
+      "id": "fbfcdd8cb85d036db2d1",
+      "title": "Context Compaction: Why AI Agents Forget and How a Memory Table Fixes It",
+      "sourceName": "PingCAP / TiDB",
+      "url": "https://www.pingcap.com/?p=35752",
+      "publishedAt": "2026-12-01T17:31:35Z",
+      "summary": "Key Takeaways Context compaction keeps an agent running when its window fills, but anything the summary leaves out drops out of the model’s active context unless another memory source holds it. In the demo’s memory.md setup, the model decides what goes into the notes file, so a fact it never wrote down can’t be recovered from that file. Saving every turn as a row in TiDB let the demo agent recover",
+      "imageURL": null
+    },
+    {
+      "id": "8da0a3df066314779646",
+      "title": "Announcing Docker VMM GA",
+      "sourceName": "Docker Blog",
+      "url": "https://www.docker.com/?p=96491",
+      "publishedAt": "2026-12-01T14:07:23Z",
+      "summary": "Today we are announcing general availability (GA) of Docker VMM: our new virtualization layer under Docker Desktop, optimized for container workloads. Common real-world tasks are about twice as fast, and memory is automatically reclaimed when your containers finish. Available on macOS, Windows (x86), and Linux with Docker Desktop v4.101. Docker VMM has been in beta for several months while we hard",
+      "imageURL": "https://www.docker.com/app/uploads/2026/12/Screenshot-2026-12-01-at-16.37.13.png"
+    },
+    {
+      "id": "e8b23f8f435bb103f1e4",
+      "title": "How can you trust your code when you didn’t write it?",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+      "publishedAt": "2026-12-01T08:40:00Z",
+      "summary": "Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bugs and code decay actually requires more AI, and whether models can ever develop true intuition and taste.",
+      "imageURL": null
+    },
+    {
+      "id": "2095bf3e0f1c4325c778",
+      "title": "Post-quantum cryptography is still safe",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "publishedAt": "2026-12-01T01:04:14Z",
+      "summary": "On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization. The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM. This research is purely theoretical, and does not impact the security of deployed cryptosystems. You",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp"
+    },
+    {
+      "id": "d64e01fee33fb902c691",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "publishedAt": "2026-11-30T17:30:00Z",
+      "summary": "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help. An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody trusts its silence. If it buries those bugs in false alarms, nobody reads its comments. Getting both right means findin",
+      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png"
+    },
+    {
       "id": "8b0cca836c7070c07041",
       "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
       "sourceName": "Netflix TechBlog",
@@ -8,6 +71,24 @@
       "publishedAt": "2026-11-30T17:01:05Z",
       "summary": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough ",
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg"
+    },
+    {
+      "id": "587f2c3561d12944aa00",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "publishedAt": "2026-11-30T16:00:00Z",
+      "summary": "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage. Private vulnerability reporting (PVR) supports this coordination, giving security",
+      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/pvr-adoption-over-time.png"
+    },
+    {
+      "id": "65f88e5425c7a4ed0087",
+      "title": "A Correctness Approach for Modern Systems Software",
+      "sourceName": "Marc Brooker",
+      "url": "http://brooker.co.za/blog/2026/11/30/correctness",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "A Correctness Approach for Modern Systems Software In 2026. Next year, who knows? When I speak to AWS customers, especially developers and technology leaders, the most common question I get is: how do I ship high quality code now? Or it’s variants: how do I avoid shipping slop? What does testing look like now? Do I still need code review for quality? Etc. This is an important question for software",
+      "imageURL": null
     },
     {
       "id": "537ff822ace6d3960e01",
@@ -28,12 +109,30 @@
       "imageURL": "https://www.docker.com/app/uploads/2026/11/Figure1.png"
     },
     {
+      "id": "71b4c5f182d06c27967b",
+      "title": "Art of play in the age of AI",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/art-of-play-in-the-age-of-ai",
+      "publishedAt": "2026-11-25T16:00:00Z",
+      "summary": "As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it’s probably not a stretch to say it was good for our early engineering skills. In this era of development now, we’re starting to get a taste ",
+      "imageURL": "https://i.ytimg.com/vi/FAjvVlHRfy8/hqdefault.jpg"
+    },
+    {
       "id": "615a9f952e413040560d",
       "title": "When AI Writes the Code, What Counts as Evidence?",
       "sourceName": "Stack Overflow Blog",
       "url": "https://stackoverflow.blog/2026/11/25/when-ai-writes-the-code-what-counts-as-evidence/",
       "publishedAt": "2026-11-25T15:59:41Z",
       "summary": null,
+      "imageURL": null
+    },
+    {
+      "id": "cd00e247671622321ca1",
+      "title": "How to choose the next safe step in application modernization",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization",
+      "publishedAt": "2026-11-25T15:00:00Z",
+      "summary": "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necessary. I used an evidence-first method on four public applications, from a small Node.js game to a large Java enterprise r",
       "imageURL": null
     },
     {
@@ -71,6 +170,15 @@
       "publishedAt": "2026-11-24T16:24:41Z",
       "summary": null,
       "imageURL": null
+    },
+    {
+      "id": "b72699b56221c2f164cc",
+      "title": "These are the gifts developers will actually want",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/these-are-the-gifts-developers-will-actually-want",
+      "publishedAt": "2026-11-24T16:00:00Z",
+      "summary": "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along. As long as that person in your life",
+      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/Universe-4-4.jpg"
     },
     {
       "id": "b31844a3e91078811d0d",
@@ -253,6 +361,15 @@
       "imageURL": "https://www.docker.com/app/uploads/2026/11/blog-frame-2320x957.png"
     },
     {
+      "id": "cd8e5f248ef51f08363e",
+      "title": "The best things in open source are built together",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/the-best-things-in-open-source-are-built-together",
+      "publishedAt": "2026-11-19T16:00:00Z",
+      "summary": "In 2026, public contributions on GitHub soared to 2.5 billion , more than double last year’s total of 1.12 billion. It goes to show how open source remains a powerful mechanism for developers to build, share, and grow communities. Open source is how I began my GitHub journey. I contributed to Processing Foundation by adding alt-text to images on the p5.js website. This was the first time I felt in",
+      "imageURL": "https://i.ytimg.com/vi/dcLy_Tq8LO4/hqdefault.jpg"
+    },
+    {
       "id": "32c1e05692d04a88fbfb",
       "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
       "sourceName": "Cloudflare Blog",
@@ -278,15 +395,6 @@
       "publishedAt": "2026-11-19T07:30:00Z",
       "summary": "Your application writes to Postgres. Your data team works in a lakehouse. Keeping them connected often means building a pipeline and taking responsibility for it. Today we’re making Tiger Lake generally available to all Tiger Cloud users. It continuously syncs Postgres tables and TimescaleDB hypertables into Apache Iceberg, an open table format that lets you use the same data across analytical too",
       "imageURL": "https://assets.tigerdata.com/blog/2026/11/data-src-image-746883f4-a1bb-4f3a-96b8-fad7470dcf78.png"
-    },
-    {
-      "id": "59676f9c19ef80723c7c",
-      "title": "Aderant modernizes analytics data pipeline with Apache Iceberg and AWS Lambda",
-      "sourceName": "AWS Architecture Blog",
-      "url": "https://aws.amazon.com/blogs/architecture/aderant-modernizes-analytics-data-pipeline-with-apache-iceberg-and-aws-lambda/",
-      "publishedAt": "2026-11-19T00:36:23Z",
-      "summary": "This post is co-written with Aderant. Aderant, a global provider of business management software for the legal industry, modernized the data pipeline powering its Stridyn analytics tool using Apache Iceberg , AWS Lambda , and AWS Glue . The new architecture delivers near real-time data availability for 700 client environments across 266 source tables. It replaces a batch-oriented pipeline that too",
-      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/12/ARCHBLOG-1673-1.png"
     },
     {
       "id": "73764be2fc570728a547",
@@ -397,13 +505,22 @@
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7NJ9YQG0JNP2HSE7YEGCHJB.png"
     },
     {
-      "id": "3c1c44c31d21a0f374f5",
+      "id": "d1da635187f5055faae7",
+      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+      "publishedAt": "2026-11-17T18:29:29Z",
+      "summary": "AI has made finding potential vulnerabilities fast and cheap. Fixing them still takes human judgment, and in open source, that work falls to maintainers. Many are already flooded with AI-generated security findings, including duplicates and reports that aren’t vulnerabilities at all. Another raw scan doesn’t help them. Anyone pointing a new model at a project should ask its maintainers first and c",
+      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/01-participating-projects.png"
+    },
+    {
+      "id": "f2d1afbd1c00f7accacc",
       "title": "Building the Agent Host Protocol for sessions that continue across devices",
       "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/?p=100309",
+      "url": "https://github.blog/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
       "publishedAt": "2026-11-17T18:20:40Z",
       "summary": "Models are now good enough to work for hours or even days on their own. You don’t have to watch over every thing they do, but you still need to be able to check in, no matter where you are. An agent can’t live only inside one application. The work should continue even If you close a window or switch devices. In GitHub Copilot you can start an agent session in one place and pick it up in another. T",
-      "imageURL": "https://github.blog/wp-content/uploads/2026/11/ahp-protocol-state.png?resize=1024%2C512"
+      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/ahp-protocol-state.png"
     },
     {
       "id": "452fbe79dabfba163942",
@@ -559,12 +676,30 @@
       "imageURL": null
     },
     {
+      "id": "df870162e00acc91d360",
+      "title": "GitHub availability report: October 2026",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/github-availability-report-october-2026",
+      "publishedAt": "2026-11-13T00:20:16Z",
+      "summary": "We continue to share monthly updates on the work behind GitHub’s availability and reliability. The short version of October: we added substantial independently scalable Azure capacity and removed several ways that failures could escalate. However, write outages, monitoring gaps during data migrations, and a regional network disruption reinforced the need for capacity growth to be paired with safer",
+      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/oct5-actions-jobs-starting-late.png"
+    },
+    {
       "id": "49b5e0d64e6ee846ee4a",
       "title": "Throwing Out The Phonebook",
       "sourceName": "Fly.io Blog",
       "url": "https://fly.io/blog/throwing-out-the-phonebook/",
       "publishedAt": "2026-11-13T00:00:00Z",
       "summary": "There’s really only one hard problem in software engineering: synchronization. OK, maybe two: cache invalidation and synchronization. Synchronization is the harder one though, especially when the thing on the other side is eventually consistent. This year we rebuilt 6PN, the private network between your Fly Machines, and we did it by avoiding the hard thing. To start, here’s the status quo: every ",
+      "imageURL": null
+    },
+    {
+      "id": "cb8f5ecf182504589de9",
+      "title": "Build once, run on any agent: A practical guide to agent skills",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
+      "publishedAt": "2026-11-12T22:54:52Z",
+      "summary": "How many times this week did you re-explain the same task to an agent? How many times did you ask your colleague with deep institutional knowledge how to solve a specific problem? That context shouldn’t be lost in a chat or locked in one person’s head. Agent skills let you capture repeatable instructions so you and your agents can reuse them. The skill you write for yourself tonight can later beco",
       "imageURL": null
     },
     {
@@ -847,15 +982,6 @@
       "imageURL": null
     },
     {
-      "id": "e2ba23cdc2c8dae206e2",
-      "title": "Inside GitHub’s new Git storage architecture",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/?p=100002",
-      "publishedAt": "2026-11-05T20:23:21Z",
-      "summary": "Last week at GitHub Universe, we announced our new Git storage architecture, capable of handling thousands of writes per second with reads that scale on demand. Through internal testing, we’ve demonstrated the ability to support 5,000 concurrent agents working on a repository, sending 7,200 pushes per second to a repo, all while serving read traffic with consistently low latency. This new architec",
-      "imageURL": "https://github.blog/wp-content/uploads/2026/11/customer-growth.png?resize=1024%2C483"
-    },
-    {
       "id": "beef5f4272d018c5e404",
       "title": "How TUI scales threat modeling for 100+ teams with Amazon Bedrock",
       "sourceName": "AWS Architecture Blog",
@@ -1009,6 +1135,15 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/10/29/ARCHBLOG-1634-p3-1-1.jpg"
     },
     {
+      "id": "80a333af310097361946",
+      "title": "Validating your DR commitment: From controlled test to real-world readiness",
+      "sourceName": "AWS Architecture Blog",
+      "url": "https://aws.amazon.com/blogs/architecture/validating-your-dr-commitment-from-controlled-test-to-real-world-readiness/",
+      "publishedAt": "2026-11-02T17:26:33Z",
+      "summary": "Part 2 of 3 In Part 1 of this series, you defined three business decisions that shape your disaster recovery (DR) commitment: the recovery boundary, the business-anchored target, and the dependency-reconciled commitment. Those decisions give you a target on paper. Testing tells you whether it holds under real conditions. This post covers a progressive approach to DR validation. Each level of testi",
+      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/10/29/ARCHBLOG-1634-p2-1-1.jpg"
+    },
+    {
       "id": "3017d51cc49fa391b080",
       "title": "How we halved DNS build delay and cut memory use by 85%",
       "sourceName": "Cloudflare Blog",
@@ -1025,15 +1160,6 @@
       "publishedAt": "2026-11-02T14:00:00Z",
       "summary": "In 2025, the average global Fortune 500 enterprise had fewer than 15 AI agents in use. Gartner expects that number to explode to more than 150,000 by 2028 . Only 13 percent of organizations think they have the right governance for today, and AI is evolving and moving faster than any other technology paradigm in our history. Today, most security leaders face an agentic Sophie’s choice: allow AI ado",
       "imageURL": "https://www.docker.com/app/uploads/2026/10/image1-3.png"
-    },
-    {
-      "id": "31af0b5e6a5692e0503f",
-      "title": "Where should your code live in a Docker Sandbox?",
-      "sourceName": "Docker Blog",
-      "url": "https://www.docker.com/?p=95666",
-      "publishedAt": "2026-11-02T14:00:00Z",
-      "summary": "Giving an agent a sandbox also means deciding which files it will work on. You can share a checkout from your host, give it a separate working directory for a task, or keep the repository entirely inside the sandbox. Each arrangement changes how you, the human, participate in the work. You might want to watch the diff in your local editor and make changes alongside the agent, or give it room to ma",
-      "imageURL": "https://www.docker.com/app/uploads/2026/10/image3-2.png"
     },
     {
       "id": "23765ecdf186b999f525",
@@ -1070,15 +1196,6 @@
       "publishedAt": "2026-10-30T19:16:02Z",
       "summary": "A LlamaIndex vector store is where your index keeps node embeddings, usually alongside the text chunks and metadata, so queries can find similar content. The default store lives in memory, so a restart or redeploy wipes the index and sends you back to your embedding provider to pay for the same corpus again. Production systems move to a persistent backend such as TiDB , which adds SQL, metadata fi",
       "imageURL": null
-    },
-    {
-      "id": "46377df52764d6fd77d3",
-      "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/emudhra-patching/",
-      "publishedAt": "2026-10-30T17:38:50Z",
-      "summary": "On October 19, 2026, we learned about eMudhra’s eight shockingly weak keys: where eMudhra was trusted to pick a 115-digit number for their virtual combination lock protecting the Internet, they picked the number 4. Not even four digits, just the number 4. The other seven keys were similarly weak: 56, 66, 115, 155, 156, 230 and 237. The next day, we wrote a blog post on the immediate action we took",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M66XYHSQQJRRA4097AJD12PN.png"
     },
     {
       "id": "202316272bf9d92d3fc6",
@@ -1225,15 +1342,6 @@
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*K06WZmnRhhXBboIskWb8qg.png"
     },
     {
-      "id": "6c61528d90f0da5f1a3e",
-      "title": "Rumors of the SaaS demise are greatly exaggerated",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/10/23/rumors-of-the-saas-demise-are-greatly-exaggerated/",
-      "publishedAt": "2026-10-23T07:40:00Z",
-      "summary": "Recorded on the floor of LDX3, Ryan chats with Nivia Henry, an engineering leader most recently at Netflix, about the reality of the supposed SaaS apocalypse, the complex calculus of the modern build-versus-buy decision in the era of AI, and the critical importance of understanding system architectures to manage long-term infrastructure costs.",
-      "imageURL": null
-    },
-    {
       "id": "d33515ad49ba21effc20",
       "title": "Feng Shui for Robots: The Fly MCP Server",
       "sourceName": "Fly.io Blog",
@@ -1288,15 +1396,6 @@
       "imageURL": null
     },
     {
-      "id": "0ce38a182e587662c1fa",
-      "title": "The bridge to agent-scale Git infrastructure",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/?p=99628",
-      "publishedAt": "2026-10-21T16:00:00Z",
-      "summary": "Over the past year, while Git traffic grew exponentially, 99.99999% of the Git repositories on GitHub began living in two places at once: our own data centers and Azure. The rest are among the busiest on the platform, and they’re held back by just one thing: a 25ms round trip. In an earlier blog post , we laid out the two principles behind our next-generation storage architecture: Minimize coordin",
-      "imageURL": null
-    },
-    {
       "id": "4fe37299ce18336379be",
       "title": "Your AI agent fixed the bug, but what else did it change?",
       "sourceName": "Trail of Bits",
@@ -1342,15 +1441,6 @@
       "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/eKftRVNsIvc86x4rTK06w/9f89d806876c97cb253098c787818baf/Index_image__appears_on_the_blog_index_page_._Specs__1250x1250px_with_padding__2_.png"
     },
     {
-      "id": "6dd017814018895c66ad",
-      "title": "Staying Evergreen: How we automated secure access and repo hygiene in a shared org",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/?p=99529",
-      "publishedAt": "2026-10-15T18:00:00Z",
-      "summary": "Working with outside collaborators can add more work for a repository owner. You need to confirm who still needs access, change permissions as projects evolve, and archive repositories once they’ve served their purpose. To keep up, repository owners need to track collaborators, deadlines, and follow-ups for each repository. As a project grows, that manual housekeeping becomes harder to keep up wit",
-      "imageURL": "https://github.blog/wp-content/uploads/2026/10/674986199-ee305d10-3419-4270-a829-41ed3da29fae.png?resize=528%2C221"
-    },
-    {
       "id": "71b074246bff4475e655",
       "title": "Different Starting Points, One Data Foundation: What’s New in TiDB Cloud",
       "sourceName": "PingCAP / TiDB",
@@ -1385,15 +1475,6 @@
       "publishedAt": "2026-10-14T19:59:08Z",
       "summary": "by Olek Gorajek , Samuel Redai , Yian Shang Intro Our Netflix journey from data to dashboards, particularly within the space of the experimentation platform, always presented a unique set of challenges. This blog post aims to illuminate these hurdles and explain how an innovative open-source metric platform became instrumental in overcoming some of them. We’ll showcase the critical role that DataJ",
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*dcANBgrIzPINy2sZeZNXMQ.png"
-    },
-    {
-      "id": "db2dc16f5a8b8e8b4dec",
-      "title": "From 2,500 requests to 24: Rebuilding star history without the stargazers",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/?p=99364",
-      "publishedAt": "2026-10-14T19:11:33Z",
-      "summary": "Maintainers look at star history to answer a practical question: did a launch, release, or event change a project’s trajectory? To reconstruct that curve from the GitHub API, tools had to request pages of stargazer records (each person who currently stars the repository and when they starred it), keep the timestamps, and throw the identities away. Over time, that design created problems at both en",
-      "imageURL": null
     },
     {
       "id": "4622528705e7449b29d9",
@@ -1447,15 +1528,6 @@
       "url": "http://notes.eatonphil.com/2026-10-08-deepthi-sigireddi-from-supabase.html",
       "publishedAt": "2026-10-08T00:00:00Z",
       "summary": "This is an external post of mine. Click here if you are not redirected.",
-      "imageURL": null
-    },
-    {
-      "id": "24d39f28f1664a92f8c7",
-      "title": "Building Git infrastructure for agent-scale development",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/?p=99275",
-      "publishedAt": "2026-10-06T20:57:56Z",
-      "summary": "Every day on GitHub, millions of developers build the products their customers rely on, contribute to open source, and pursue personal projects. GitHub’s architecture has changed steadily over the years to support that work and the growing demands of the developers and organizations who depend on it. Agentic software development is driving the next architectural shift. With developers and agents w",
       "imageURL": null
     },
     {
@@ -1612,24 +1684,6 @@
       "imageURL": null
     },
     {
-      "id": "61781e7e2e40019baf4e",
-      "title": "The FinTech Scalability Crisis: How Distributed SQL Unlocks Innovation with Zero Downtime Operations",
-      "sourceName": "PingCAP / TiDB",
-      "url": "https://www.pingcap.com/?p=28238",
-      "publishedAt": "2026-09-26T08:31:01Z",
-      "summary": "When Plaid’s Amazon Aurora MySQL fleet faced a major-version upgrade, the estimate came back at six engineering months and tens of minutes of downtime. For a company whose APIs sit underneath thousands of financial apps, that is not a maintenance task. It is a product freeze. Plaid spent that effort moving to distributed SQL instead , and its first upgrade on TiDB covered six production clusters i",
-      "imageURL": "https://static.pingcap.com/files/2025/07/11103811/AD_4nXeCP_BdWSi4YS1WvqCrxbmWC2yD6nSYXJ7XZb5H0tab8Kmucoc9602Y4UEsSeOmgoLbRBdkArfWwhyg9uy96disjmlKtWSCdiCSsYN6FzFfkAOm4Bm0rml4m4Bd2-Layqmn_syQ.png"
-    },
-    {
-      "id": "5576c22da14e3f38e221",
-      "title": "Improving site performance by shipping more CSS",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/?p=99030",
-      "publishedAt": "2026-09-25T15:00:00Z",
-      "summary": "The Primer Design System powers many of the experiences you see on GitHub today. From buttons to banners to breadcrumbs, these foundational components are required to be accessible, flexible, and performant across a wide variety of scenarios. Back in 2023, the number of components on certain pages began to explode. This led to several performance-related challenges with our existing CSS-in-JS solu",
-      "imageURL": "https://github.blog/wp-content/uploads/2026/09/625328348-91f668f6-2565-492d-aa76-632d429fb4ba.png?resize=1024%2C966"
-    },
-    {
       "id": "3c908d4f959ad715bc86",
       "title": "Don't let TEEs break your MPC",
       "sourceName": "Trail of Bits",
@@ -1646,15 +1700,6 @@
       "publishedAt": "2026-09-25T00:00:00Z",
       "summary": "Here's the Discord Changelog from September 25, 2026, so you can stay informed on what’s new in recent app updates!",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/66ecb1eaa5561774cf2c00d5_650233ad5dcf4b6825522e09_Fall_September.png"
-    },
-    {
-      "id": "8018084d546a0e01b484",
-      "title": "Rendering huge pull requests in the GitHub Copilot app",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/?p=99002",
-      "publishedAt": "2026-09-23T18:29:49Z",
-      "summary": "Broad refactors and migrations often have to land as one change. Stacked pull requests are a great way to split work into smaller changes, which makes reviews easier and helps teams ship with less risk. But some changes, like this one, can’t be split cleanly. That leaves you with a single pull request that can get very large, and the review conversation causes it to grow. The review experience nee",
-      "imageURL": null
     },
     {
       "id": "875978a4e34766131073",
@@ -1754,51 +1799,6 @@
       "publishedAt": "2026-09-16T00:00:00Z",
       "summary": "For Discord’s birthday, we wanted to celebrate YOU, so we asked you what you wanted to see… and we cooked up new things that you all asked for!",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6aa986373f113ee272c4c1c8_image4.png"
-    },
-    {
-      "id": "6916be41936b06cd45f2",
-      "title": "Kubernetes v1.37: Pod-Level Resource Managers graduated to Beta",
-      "sourceName": "Kubernetes Blog",
-      "url": "https://kubernetes.io/blog/2026/09/15/kubernetes-v1-37-pod-level-resource-managers-beta/",
-      "publishedAt": "2026-09-15T18:30:00Z",
-      "summary": "With the release of Kubernetes v1.37, the Pod-Level Resource Managers feature has graduated to Beta status (disabled by default)! First introduced as an Alpha feature in Kubernetes v1.36 , this enhancement builds on Pod-Level Resources by equipping Kubelet's Topology Manager, CPU Manager, and Memory Manager to use Pod-level resource declarations ( .spec.resources ) directly when making hardware pl",
-      "imageURL": null
-    },
-    {
-      "id": "f01daf855ce160950324",
-      "title": "Beyond the model: Engineering AI infra with scientific judgement",
-      "sourceName": "Airbnb Engineering (Medium)",
-      "url": "https://medium.com/p/371316d43261",
-      "publishedAt": "2026-09-15T17:06:18Z",
-      "summary": "How Airbnb’s agent harness transforms unstructured data exploration by encoding scientific methodology into scalable, reproducible, and audit-ready infrastructure. By : Wren Dougherty Ask a coding agent to analyze 100,000 customer support conversations and within minutes you’ll have a polished taxonomy, precise prevalence numbers, and an executive-ready summary. What you can’t see is the investiga",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*rruMfjz5gfGgOaeF3crcJQ.jpeg"
-    },
-    {
-      "id": "71fc2221d1295bd61d1d",
-      "title": "1Password's AI patching benchmark is misleading",
-      "sourceName": "Trail of Bits",
-      "url": "https://blog.trailofbits.com/2026/09/15/1passwords-ai-patching-benchmark-is-misleading/",
-      "publishedAt": "2026-09-15T11:00:00Z",
-      "summary": "1Password’s FLAWED report , published on August 6, 2026, gives defenders a misleading picture of AI patching. Its headline says models produced clean fixes only 26% of the time. That figure includes experiments that deliberately instructed agents to apply the wrong fix, along with experiments in which agents could not compile or test their patches. The report risks making defenders less effective ",
-      "imageURL": "https://blog.trailofbits.com/2026/09/15/1passwords-ai-patching-benchmark-is-misleading/1password-image1_hu_34d317e989dba7a7.webp"
-    },
-    {
-      "id": "c0074c24996b05818780",
-      "title": "Kubernetes Changed Block Tracking API - Beta Differences",
-      "sourceName": "Kubernetes Blog",
-      "url": "https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/",
-      "publishedAt": "2026-09-14T18:30:00Z",
-      "summary": "Changed Block Tracking (CBT) support for CSI drivers shipped as Alpha in September 2025. With the March 2026 v1.0.0 release of the external-snapshot-metadata project, the feature moved to Beta . If you aren't yet familiar with changed block tracking for storage in Kubernetes, the Alpha announcement covers the motivation, the three primary components (the CSI SnapshotMetadata gRPC service, the Snap",
-      "imageURL": null
-    },
-    {
-      "id": "3de19e2c537ba9f2f6d8",
-      "title": "Kubernetes v1.37: Memory QoS Graduates to Beta",
-      "sourceName": "Kubernetes Blog",
-      "url": "https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/",
-      "publishedAt": "2026-09-14T18:30:00Z",
-      "summary": "Memory QoS has graduated to Beta in Kubernetes v1.37 and is now enabled by default. On Linux nodes running cgroup v2, the feature uses the memory controller to give the kernel better guidance on how to treat container memory. It was first introduced as Alpha in v1.22, and expanded in v1.36 with tiered memory reservation. This post covers what changed in v1.37, what the Beta promotion means for clu",
-      "imageURL": null
     }
   ]
 }
