@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "4fd6d17e781882081fe2",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "publishedAt": "2026-12-02T18:30:34Z",
+      "summary": "Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure? AI agents are accelerating software development, but they can also unintentionally introduce vulnerable code, expose secrets, or suggest nonexistent dependencies. As AI-generated code scales across repositor",
+      "imageURL": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png"
+    },
+    {
+      "id": "867827ac752e2ad9a12d",
+      "title": "Closing the knowledge loop",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
+      "publishedAt": "2026-12-02T18:19:00Z",
+      "summary": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.",
+      "imageURL": null
+    },
+    {
+      "id": "3b737076aa85219aa26e",
+      "title": "Varlock is joining Cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "summary": "Can you keep a secret? Varlock , the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone. Secrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png"
+    },
+    {
+      "id": "325b454904e95c56031f",
+      "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+      "publishedAt": "2026-12-02T05:40:00Z",
+      "summary": "Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless \"so what?\" mindset, why PR counts are a flawed metric in the age of AI-assisted coding, and why the best platforms are designed for eventual deprecation rather than permanence.",
+      "imageURL": null
+    },
+    {
+      "id": "bb738e779d08737ac207",
+      "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
+      "sourceName": "Stripe Blog",
+      "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.",
+      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/1rhPlL7zhWbW9vrbYHfYfJ/93010cb7a0bc102f092b87227534c60a/INDEX_-Graphic_concept__UI_image___Prebuilt_card_capabilities_and_digital_wallet_design-__1_.png"
+    },
+    {
       "id": "86ca31558f40dad98b09",
       "title": "Answering your questions about Anthropic's lattice cryptography results",
       "sourceName": "Trail of Bits",
@@ -694,15 +739,6 @@
       "imageURL": null
     },
     {
-      "id": "cb8f5ecf182504589de9",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
-      "publishedAt": "2026-11-12T22:54:52Z",
-      "summary": "How many times this week did you re-explain the same task to an agent? How many times did you ask your colleague with deep institutional knowledge how to solve a specific problem? That context shouldn’t be lost in a chat or locked in one person’s head. Agent skills let you capture repeatable instructions so you and your agents can reuse them. The skill you write for yourself tonight can later beco",
-      "imageURL": null
-    },
-    {
       "id": "1273c2072787220d4632",
       "title": "Modular regression testing framework built on AWS for large-scale systems",
       "sourceName": "AWS Architecture Blog",
@@ -1144,15 +1180,6 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/10/29/ARCHBLOG-1634-p2-1-1.jpg"
     },
     {
-      "id": "3017d51cc49fa391b080",
-      "title": "How we halved DNS build delay and cut memory use by 85%",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/dns-targeted-zone-builds/",
-      "publishedAt": "2026-11-02T14:00:00Z",
-      "summary": "When I last wrote about our DNS propagation pipeline in 2022 , the Zone Builder received about 250 DNS record changes per second. Today it receives about 700, nearly three times as many, plus about 100 other events, such as zone setting changes. However, the number of events was never the real problem. The problem was the kind of work some of those events needed, and how that work grows with the s",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M6427MMYH94N030R2BSS8Z72.01M6427NA85VEN498BC5RPEDXK.png"
-    },
-    {
       "id": "cc9a3ca6f3f8cf390dd1",
       "title": "The Ecosystem is the Answer: Docker, the Blueprint Alliance, and the Importance of Collaboration in the Agentic Era",
       "sourceName": "Docker Blog",
@@ -1258,24 +1285,6 @@
       "url": "https://stackoverflow.blog/2026/10/28/a-json-schema-is-not-an-ai-governance-layer/",
       "publishedAt": "2026-10-28T19:27:07Z",
       "summary": "The AI governance argument is happening one layer above the code that actually stops your agent.",
-      "imageURL": null
-    },
-    {
-      "id": "34956694a72f2db8bafe",
-      "title": "Delivering controlled and concentrated context",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/10/28/delivering-controlled-and-concentrated-context/",
-      "publishedAt": "2026-10-28T14:55:00Z",
-      "summary": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.",
-      "imageURL": null
-    },
-    {
-      "id": "0da72f8122d232b9ed48",
-      "title": "Elevators, toasters, and the birth of Java",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/10/27/elevators-toasters-and-the-birth-of-java/",
-      "publishedAt": "2026-10-27T07:40:00Z",
-      "summary": "Ryan sits down with James Gosling, creator of Java at Sun Microsystems, to talk about the early networking friction that drove the need for interconnectedness, the stringent reliability requirements of consumer electronics companies that inspired the Java virtual machine, and the evolution of garbage collectors that allow Java to handle large-scale concurrent memory management.",
       "imageURL": null
     },
     {
@@ -1502,15 +1511,6 @@
       "publishedAt": "2026-10-13T17:01:02Z",
       "summary": "How we addressed the cold-start problem for Airbnb’s natural language search by jointly generating synthetic training data — queries and relevance labels — from de-identified booking and search signals. By : Wendy Ran Wei , Hao Li , Weiwei Guo , Xiaowei Liu , Xueyin Chen , Chun How Tan , Malay Haldar , Soumyadip Banerjee , Kedar Bellare , Huiji Gao , Sanjeev Katariya , and Stephanie Moyerman Intro",
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*EsZaupfNPaIk04Xh5whb5A.jpeg"
-    },
-    {
-      "id": "51e4af8dc20880899cb3",
-      "title": "The “alien” economics of AI monetization",
-      "sourceName": "Stripe Blog",
-      "url": "https://stripe.com/blog/economics-of-ai-monetization",
-      "publishedAt": "2026-10-13T00:00:00Z",
-      "summary": "As usage, costs, and customer expectations change, AI companies are moving beyond traditional SaaS pricing. Leaders at Monetize 2026 shared how they’re combining subscriptions with usage-based billing, building spend controls into products, adapting packaging and value metrics, and making pricing readable for both human and AI buyers.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/6kxvuJDHvg9cCTNLuACl0o/64b5443480f21fa7ea93c3aded30b8ee/Index_image__-_Kyle.png"
     },
     {
       "id": "ab721634e173bff1d5bd",
