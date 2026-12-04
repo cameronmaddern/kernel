@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "b40174b64b93fe5a1fbe",
+      "title": "Escaping the \"large language molasses\" of the agentic web",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+      "publishedAt": "2026-12-04T08:40:00Z",
+      "summary": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design agentic experiences that don't trap humans in babysitting loops.",
+      "imageURL": null
+    },
+    {
+      "id": "812f7d5f210809de9987",
+      "title": "Making an AI agent cite a source for every claim",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
+      "publishedAt": "2026-12-03T23:07:14Z",
+      "summary": null,
+      "imageURL": null
+    },
+    {
+      "id": "ec7310aae10d9a16fd44",
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "publishedAt": "2026-12-03T12:13:29Z",
+      "summary": "Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png"
+    },
+    {
+      "id": "dc4cb3f87d8d8730b915",
+      "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+      "sourceName": "Stripe Blog",
+      "url": "https://stripe.com/blog/pqc",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks. Stripe expects to support post-quantum key exchange algorithms for compatible clients across our customer-facing dashboard and API by December 31, 2026.",
+      "imageURL": null
+    },
+    {
       "id": "4fd6d17e781882081fe2",
       "title": "How do you build securely when AI is writing more of the code?",
       "sourceName": "GitHub Engineering",
@@ -17,6 +53,15 @@
       "publishedAt": "2026-12-02T18:19:00Z",
       "summary": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.",
       "imageURL": null
+    },
+    {
+      "id": "339e8bc1f3794bdd34b0",
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "sourceName": "Meta Engineering",
+      "url": "https://engineering.fb.com/?p=25140",
+      "publishedAt": "2026-12-02T18:00:15Z",
+      "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly simple: Where you change the input matters, not just how much of it ",
+      "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/12/Using-AI-to-Expand-the-Cryptanalytic-Frontiers-of-AGEIS-128L-image-1.jpg"
     },
     {
       "id": "3b737076aa85219aa26e",
@@ -96,7 +141,7 @@
       "sourceName": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/pq-is-still-safe/",
       "publishedAt": "2026-12-01T01:04:14Z",
-      "summary": "On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization. The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM. This research is purely theoretical, and does not impact the security of deployed cryptosystems. You",
+      "summary": "Dec. 3, 2026: Based on our own risk analysis and the NSA’s joint statement, we have accelerated our timeline to be fully post-quantum from 2029 to 2027. The results we discuss below are still accurate. On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization. The main paper uncovers new strategies that may help tackle the lattice-b",
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp"
     },
     {
@@ -1126,15 +1171,6 @@
       "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/10/Meta-F3-Lightning-Figure-1.png"
     },
     {
-      "id": "e581154108f523de51d2",
-      "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/zero-wire/",
-      "publishedAt": "2026-11-03T14:00:00Z",
-      "summary": "You run security at your organization. It’s 7:00 am, and you’re having breakfast. You receive a ping: a new critical vulnerability has been disclosed. Your team scrambles to compare vendor advisories, read technical research, check which systems run the affected software, and answer familiar questions from the business: are we affected, and what are we doing about it? Another disclosure arrives be",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M6GJ6AY4JP65PWEN7N433797.01M6GJ6BBQ9P5FYVNPWDVKT2EY.png"
-    },
-    {
       "id": "50ebb4fcacfd5dc1c694",
       "title": "The cryptography behind electronic voting (and why paper ballots are still essential)",
       "sourceName": "Trail of Bits",
@@ -1243,24 +1279,6 @@
       "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/1x8frf1UltiAXw1qMcAwix/13d61cb5340a488872e3d5603542a973/Index_image__appears_on_the_blog_index_page_._Specs__1250x1250px_with_padding.jpg"
     },
     {
-      "id": "654cfa1bd96a8558f308",
-      "title": "The reports of Stack Overflow's death are greatly exaggerated",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/10/29/reports-greatly-exaggerated/",
-      "publishedAt": "2026-10-29T22:30:00Z",
-      "summary": "I’ve seen the recent predictions about Stack Overflow’s demise. They make for compelling headlines, but they confuse a change in how people access knowledge with the disappearance of the knowledge—and the company—behind it.",
-      "imageURL": null
-    },
-    {
-      "id": "d6038e448d537aac2d32",
-      "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale",
-      "sourceName": "Meta Engineering",
-      "url": "https://engineering.fb.com/?p=24907",
-      "publishedAt": "2026-10-29T16:00:12Z",
-      "summary": "Over the last year we’ve been sharing our work leveraging large language models to catch bugs on the fly — a novel approach we call Catching Just-in-Time Tests (JiTTests). Now, we’re sharing the results and positive impact we’ve seen with Catching JiTTests deployed into production. Our paper, “ Just-in-Time Catching Test Generation at Meta ,” fully details our initial deployment and testing with C",
-      "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/10/Catching-JiTTests-Table-1.png"
-    },
-    {
       "id": "5e60471476735c37ea27",
       "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
       "sourceName": "Kubernetes Blog",
@@ -1276,15 +1294,6 @@
       "url": "http://notes.eatonphil.com/2026-10-29-nyc.html",
       "publishedAt": "2026-10-29T00:00:00Z",
       "summary": "The apartment is packed up and empty and I'm leaving New York for Durham this Saturday. Just short of my 9th full year here. People, visitors mostly I guess, seem to associate New York with skyscrapers and traffic and concrete. To me New York is the water. Looking out from Astoria Park, Brooklyn Bridge Park, Fort Totten Park, Orchard Beach, the parks on both sides of the Hudson, (JFK) Boulevard Ea",
-      "imageURL": null
-    },
-    {
-      "id": "35b329be88b900f8c2aa",
-      "title": "A JSON schema Is not an AI governance layer",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/10/28/a-json-schema-is-not-an-ai-governance-layer/",
-      "publishedAt": "2026-10-28T19:27:07Z",
-      "summary": "The AI governance argument is happening one layer above the code that actually stops your agent.",
       "imageURL": null
     },
     {
@@ -1457,15 +1466,6 @@
       "publishedAt": "2026-10-15T15:00:00Z",
       "summary": "Key Takeaways TiDB Cloud Premium is announced for general availability, with customer availability in November 2026. BYOC and TiDB Cloud Filesystem enter public preview: managed TiDB Cloud in your own cloud account, and a persistent workspace for AI agents. PostgreSQL support on TiDB Cloud Starter opens in public preview to anyone, with no eligibility gate. PingCAP plans to open source the core co",
       "imageURL": null
-    },
-    {
-      "id": "6a9a2c4c2265c78fe9d3",
-      "title": "Sync real-time Stripe data to Postgres with Stripe Data Pipeline",
-      "sourceName": "Stripe Blog",
-      "url": "https://stripe.com/blog/real-time-stripe-data-postgres",
-      "publishedAt": "2026-10-15T00:00:00Z",
-      "summary": "Applications rely on current Stripe data to fulfill orders, update customer accounts, and manage access to paid features. Until now, developers have had to build and maintain custom integrations to keep application databases in sync with Stripe. We’re introducing real-time sync to Postgres for Stripe Data Pipeline, which lets them keep databases current without having to build custom integrations.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/7BvPW4nQ9gdzqnXQNUaKbw/4d4152e6698fbe360fb753ff31ace6c2/Index_image__appears_on_the_blog_index_page_._Specs__1250x1250px_with_padding.png"
     },
     {
       "id": "96cef2a786dd2aede099",
