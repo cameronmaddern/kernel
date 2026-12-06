@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "72b078477ff2ff8f90ff",
+      "title": "Please excuse our mess",
+      "sourceName": "Dave Cheney",
+      "url": "https://dave.cheney.net/2026/12/06/please-excuse-our-mess",
+      "publishedAt": "2026-12-06T01:00:00Z",
+      "summary": null,
+      "imageURL": "https://dave.cheney.net/images/please-excuse-our-mess.jpg"
+    },
+    {
       "id": "c2a867d630502b1405ba",
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
       "sourceName": "Meta Engineering",
@@ -109,6 +118,15 @@
       "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/1rhPlL7zhWbW9vrbYHfYfJ/93010cb7a0bc102f092b87227534c60a/INDEX_-Graphic_concept__UI_image___Prebuilt_card_capabilities_and_digital_wallet_design-__1_.png"
     },
     {
+      "id": "5007cc0c71dacdf4636c",
+      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
+      "sourceName": "Eaton Phil",
+      "url": "http://notes.eatonphil.com/2026-12-02-interview-with-dov-alperin-of-materialize.html",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "This is an external post of mine. Click here if you are not redirected.",
+      "imageURL": null
+    },
+    {
       "id": "86ca31558f40dad98b09",
       "title": "Answering your questions about Anthropic's lattice cryptography results",
       "sourceName": "Trail of Bits",
@@ -196,6 +214,15 @@
       "url": "http://brooker.co.za/blog/2026/11/30/correctness",
       "publishedAt": "2026-11-30T00:00:00Z",
       "summary": "Building Correct Systems Software In 2026. Next year, who knows? When I speak to AWS customers, especially developers and technology leaders, the most common question I get is: how do I ship high quality code now? Or it’s variants: how do I avoid shipping slop? What does testing look like now? Do I still need code review for quality? This is an important question for software of all kinds, but mos",
+      "imageURL": null
+    },
+    {
+      "id": "c462a60f264bca5ac9bf",
+      "title": "Who contributed to Postgres 19",
+      "sourceName": "Eaton Phil",
+      "url": "http://notes.eatonphil.com/2026-11-29-who-contributed-to-postgres-19.html",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "summary": "This is an external post of mine. Click here if you are not redirected.",
       "imageURL": null
     },
     {
@@ -1018,6 +1045,15 @@
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6af1efa6b3b5b3674c076583_DiscordBadges2.0_Blog_01.png"
     },
     {
+      "id": "abf91fed4ef725a0818d",
+      "title": "Memory management in 40 major C projects, a survey",
+      "sourceName": "Eaton Phil",
+      "url": "http://notes.eatonphil.com/2026-11-08-c-memory-management-survey.html",
+      "publishedAt": "2026-11-08T00:00:00Z",
+      "summary": "This is an external post of mine. Click here if you are not redirected.",
+      "imageURL": null
+    },
+    {
       "id": "a4dbacf967e62059cd42",
       "title": "The post-quantum future of web privacy",
       "sourceName": "Cloudflare Blog",
@@ -1342,6 +1378,15 @@
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*4BdXCRIW5WXopLnt2qOBmg.jpeg"
     },
     {
+      "id": "3245c6d1cddb484c4d82",
+      "title": "Open and closed loop benchmarking",
+      "sourceName": "Eaton Phil",
+      "url": "http://notes.eatonphil.com/2026-10-25-open-and-closed-loop-benchmarking.html",
+      "publishedAt": "2026-10-25T00:00:00Z",
+      "summary": "This is an external post of mine. Click here if you are not redirected.",
+      "imageURL": null
+    },
+    {
       "id": "42532ee811b2ffa8d89a",
       "title": "“We should be more ambitious with the software we build”",
       "sourceName": "Dan Luu",
@@ -1432,6 +1477,15 @@
       "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/3PIdC4MKe2BXnn4EY4vVNk/d461ea6886dd076a35f1313419f19f4d/4_ways_SaaS_platforms_are_evolving_in_the_age_of_AI_-_INDEX.png"
     },
     {
+      "id": "198c020d0b6aa5e57fda",
+      "title": "Playing in the sandbox",
+      "sourceName": "Eaton Phil",
+      "url": "http://notes.eatonphil.com/2026-10-18-playing-in-the-sandbox.html",
+      "publishedAt": "2026-10-18T00:00:00Z",
+      "summary": "This is an external post of mine. Click here if you are not redirected.",
+      "imageURL": null
+    },
+    {
       "id": "2509b1abca5e6431181e",
       "title": "TiDB Cloud BYOC Public Preview: Fully Managed Distributed SQL in Your AWS Account",
       "sourceName": "PingCAP / TiDB",
@@ -1502,6 +1556,15 @@
       "publishedAt": "2026-10-14T11:00:00Z",
       "summary": "I tested 25 of the most popular package managers to check whether they detect a compromised package repository injecting malicious code into legitimate packages. This code integrity problem could be solved using cryptographic hashes or signatures, but many package managers are still vulnerable to this threat. Of the 25 package managers reviewed 1 , fewer than half used lockfiles that checked for t",
       "imageURL": "https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/package-manager-integrity-banner-figure-1_hu_c095267cc912b4da.webp"
+    },
+    {
+      "id": "6afaa325dedd2af9f7c4",
+      "title": "Has AI tells",
+      "sourceName": "Eaton Phil",
+      "url": "http://notes.eatonphil.com/2026-10-14-has-ai-tells.html",
+      "publishedAt": "2026-10-14T00:00:00Z",
+      "summary": "This is an external post of mine. Click here if you are not redirected.",
+      "imageURL": null
     },
     {
       "id": "06d3d32ab631321020d0",
@@ -1736,69 +1799,6 @@
       "publishedAt": "2026-09-21T18:30:00Z",
       "summary": "Kubernetes v1.37 promotes the PersistentVolumeClaimUnusedSinceTime feature gate to Beta (enabled by default). With this feature, the PersistentVolumeClaim (PVC) protection controller adds an Unused condition to each PVC, telling you whether any running pod currently references it — no custom tooling or cross-referencing required. For the API definition of PVC conditions, see the PersistentVolumeCl",
       "imageURL": null
-    },
-    {
-      "id": "03823605fd83df81c520",
-      "title": "Introducing our new Dropbox API documentation",
-      "sourceName": "Dropbox Tech",
-      "url": "https://dropbox.tech/developers/new-dropbox-api-documentation",
-      "publishedAt": "2026-09-21T14:30:00Z",
-      "summary": "We're excited to announce that our modernized Dropbox API documentation is now live at https://docs.dropboxapi.com . We've rebuilt our API reference to make integrating with Dropbox faster and more intuitive. What’s new Interactive API testing Test endpoints directly in the documentation. No more switching between docs and separate testing tools. You can set parameters, issue API calls, and see re",
-      "imageURL": "https://dropbox.tech/cms/content/dam/dropbox/tech-blog/en-us/developers/Developers-1-1440x305px-light.png"
-    },
-    {
-      "id": "070eb6728548fcc67835",
-      "title": "SAML: A fractal of bad design",
-      "sourceName": "Trail of Bits",
-      "url": "https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/",
-      "publishedAt": "2026-09-21T11:00:00Z",
-      "summary": "Born out of academia and raised in corporate IT departments, the Security Assertion Markup Language (SAML) authentication protocol continues to be a staple in these organizations. However, it’s time for it to retire. With the rise of software-as-a-service (SaaS) companies in the late aughts, IT departments needed a way for users to authenticate to many new web services. SAML and the burgeoning sin",
-      "imageURL": "https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/saml-a-fractal-of-bad-design-image-1.svg"
-    },
-    {
-      "id": "827736ff96e4a03685ea",
-      "title": "Auditing in the age of (good enough) AI",
-      "sourceName": "Trail of Bits",
-      "url": "https://blog.trailofbits.com/2026/09/18/auditing-in-the-age-of-good-enough-ai/",
-      "publishedAt": "2026-09-18T11:00:00Z",
-      "summary": "Security firms have published numerous blog posts describing how they pointed their agent harness at a codebase and found dozens of bugs ( we’re one of them ). However, these posts tend to focus on agentic code review, which is just one aspect of how we use AI in our security reviews. We want to give a different perspective: before code review even starts, agents now allow us to build custom tooli",
-      "imageURL": "https://blog.trailofbits.com/2026/09/18/auditing-in-the-age-of-good-enough-ai/auditing-ai-figure-1_hu_e9e13470729ab3cb.webp"
-    },
-    {
-      "id": "061cd298eb9b62ee8f1f",
-      "title": "There's no point at which turning your brain off will work",
-      "sourceName": "Dan Luu",
-      "url": "https://danluu.com/brain-off/",
-      "publishedAt": "2026-09-18T00:00:00Z",
-      "summary": "In early 2025, I started seeing people turn off their brain as they use LLMs 1 . They would have an LLM take an action (summarize text, write some code, etc.), and just assume that it worked 2 . This generally didn't work in early 2025 and the result was often quite silly. As LLMs have gotten better, I've seen more of this. Sometimes, people will try to get the LLM to write some code for them and ",
-      "imageURL": null
-    },
-    {
-      "id": "398330dda4ec291ebddd",
-      "title": "The guest journey, updated in real time: extending Airbnb’s sequence recommender with Chronon",
-      "sourceName": "Airbnb Engineering (Medium)",
-      "url": "https://medium.com/p/8f1582578553",
-      "publishedAt": "2026-09-17T17:01:02Z",
-      "summary": "How two new Chronon capabilities, Push Mode and NRT Model Transform, allows us to provide more relevant search results instantly as a guest explores, rather than waiting for the next batch run. By : Pengyu Hou , Yuli Han , Daochen Zha , Haozhen Ding , Xin Liu , Sophie Wang , Pallavi Adusumilli , Sherry Li , Henry Saputra , Chun How Tan , Huiji Gao , Yan Zhang , Stephanie Moyerman , Yi Li , and San",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*PB9ohGH_82OBz6yYLkqPWQ.jpeg"
-    },
-    {
-      "id": "b402f515f974f7c95e16",
-      "title": "Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions",
-      "sourceName": "Kubernetes Blog",
-      "url": "https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/",
-      "publishedAt": "2026-09-16T18:30:00Z",
-      "summary": "Kubernetes v1.37 brings important storage security features: emptyDir permission modes and bind mount options. They help application programmers and security professionals implement rigorous security policies, for example, prohibiting deletion of files across containers or execution of arbitrary binaries from writable volumes, directly in Kubernetes without any complicated circumvention. Linux sto",
-      "imageURL": null
-    },
-    {
-      "id": "cc3551627c11d53b9d23",
-      "title": "Adding the Discord Updates YOU Want to See",
-      "sourceName": "Discord Blog",
-      "url": "https://discord.com/blog/adding-the-discord-updates-you-want-to-see",
-      "publishedAt": "2026-09-16T00:00:00Z",
-      "summary": "For Discord’s birthday, we wanted to celebrate YOU, so we asked you what you wanted to see… and we cooked up new things that you all asked for!",
-      "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6aa986373f113ee272c4c1c8_image4.png"
     }
   ]
 }
