@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "40c778ee80abf95a73c0",
+      "title": "How to Use Docker Sandboxes with Aider",
+      "sourceName": "Docker Blog",
+      "url": "https://www.docker.com/?p=96590",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "summary": "To run Aider in Docker Sandboxes , create a shell sandbox with the docker.io/sbx/shell-credentials kit, approve its credential request, and store an Anthropic API key with sbx secret set ; the key itself never enters the sandbox. Create the sandbox with --clone , so nothing Aider writes, Git hooks included, lands in the repository on your machine. The second sentence matters because Docker Sandbox",
+      "imageURL": "https://www.docker.com/app/uploads/2026/12/image1.png"
+    },
+    {
+      "id": "36c77eddb00c18479dca",
+      "title": "A patching playbook built from 500+ merged fixes",
+      "sourceName": "Trail of Bits",
+      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playbook using lessons we’ve learned from our work on Patch the Planet, which has produced over 500 merged fixes for critical ",
+      "imageURL": null
+    },
+    {
+      "id": "25b1fb317bcbbcec9438",
+      "title": "The real economics of AI inference",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
+      "publishedAt": "2026-12-08T08:40:00Z",
+      "summary": "Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the work of reading prompts and writing answers, and how smart shortcuts—like shrinking data, guessing upcoming words, and having AI tune its own code—help bring those costs down.",
+      "imageURL": null
+    },
+    {
+      "id": "167c5e99af3c6d21abb2",
+      "title": "Discover the Checkpoint Lab: Discover Your 2026 Stats & Cook Up a Unique Character",
+      "sourceName": "Discord Blog",
+      "url": "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "Get cooking in the Checkpoint Lab! Discover your stats and assemble a unique character with unlockable traits like hats, outfits, and auras! Available until January 15, 2027.",
+      "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6b131d54ab06dfb2cb42aafd_image3.png"
+    },
+    {
+      "id": "bbd1d6cd64ee75c4d46e",
+      "title": "Why git blame is not enough to trace a production bug",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+      "publishedAt": "2026-12-07T21:39:08Z",
+      "summary": null,
+      "imageURL": null
+    },
+    {
       "id": "23ca3febb13a17597003",
       "title": "AI won't replace project managers, but it is reshaping how work gets done",
       "sourceName": "Stack Overflow Blog",
@@ -33,7 +78,7 @@
       "sourceName": "Meta Engineering",
       "url": "https://engineering.fb.com/?p=25214",
       "publishedAt": "2026-12-07T17:06:43Z",
-      "summary": "Today, we’re announcing that Velox , Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term development. We are also announcing the intent to launch a Velox Foundation, a vendor-neutral home to promote t",
+      "summary": "Today, we’re announcing that Velox , Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term development. We are also announcing the intent to launch the Velox Foundation, a vendor-neutral home to promote",
       "imageURL": null
     },
     {
@@ -1198,24 +1243,6 @@
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M6HXVQ0MH26TMB3HFFHA31DK.png"
     },
     {
-      "id": "74c37bfd857197fc624f",
-      "title": "Don’t Build the Reusable Component Yet",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/05/don-t-build-the-reusable-component-yet/",
-      "publishedAt": "2026-11-05T16:02:13Z",
-      "summary": null,
-      "imageURL": null
-    },
-    {
-      "id": "b8abed54f5bce3420dc3",
-      "title": "Docker and ActiveState Extending Secure Defaults to the Packages Developers Install",
-      "sourceName": "Docker Blog",
-      "url": "https://www.docker.com/?p=95875",
-      "publishedAt": "2026-11-05T15:28:22Z",
-      "summary": "Trusted content is the foundation security-conscious organizations expect all builds to start from. Docker has made that possible for everyone by providing the foundation free. Docker Hardened Images (DHI) are open source under Apache 2.0, with a catalog of 4,000+ minimal images (and growing) built from source and continuously maintained by Docker. The catalog also carries customizable Helm charts",
-      "imageURL": "https://www.docker.com/app/uploads/2026/11/DHI-x-ActiveState-Reference-Architecture-selection-1-2320x1095.png"
-    },
-    {
       "id": "e29e4fc02079a190903e",
       "title": "How two engineer side projects became the agent taking action inside Dropbox",
       "sourceName": "Dropbox Tech",
@@ -1250,15 +1277,6 @@
       "publishedAt": "2026-11-05T00:00:00Z",
       "summary": "Nitro had a big year. Catch up on everything Nitro added in 2026, from new in-app perks like 1GB file uploads and Display Name Styles, to partner rewards like access to 50 games with XBOX Game Pass.",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6aeba0dfde14699549b06e95_BlogBanner_1540x616.png"
-    },
-    {
-      "id": "e46f4b4adf27810f2196",
-      "title": "Your .NET parallel loop can become serial in a one-CPU container",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container/",
-      "publishedAt": "2026-11-04T16:34:13Z",
-      "summary": "CPU-based defaults can leave an I/O-heavy loop processing one record at a time. Raising the limit helps, but each downstream service still needs a concurrency budget it can handle.",
-      "imageURL": null
     },
     {
       "id": "d13fbfe75d78ae195ccf",
@@ -1781,24 +1799,6 @@
       "publishedAt": "2026-09-23T07:00:00Z",
       "summary": "As AI becomes a starting point for more kinds of work, its usefulness depends on access to an organization’s trusted knowledge and context, including the files, research, feedback, decisions, and project history that give the work meaning. Dropbox helps people bring that context into the supported AI tools they choose while preserving the permissions and controls they expect, so they can spend les",
       "imageURL": "https://dropbox.tech/cms/content/dam/dropbox/tech-blog/en-us/2026/september/ali-and-uma-interview/Culture-AliDasdan-StateofAITooling-1440x305-light.png"
-    },
-    {
-      "id": "ad7c514d2355adee8140",
-      "title": "Spotlight on SIG Apps",
-      "sourceName": "Kubernetes Blog",
-      "url": "https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/",
-      "publishedAt": "2026-09-22T18:00:00Z",
-      "summary": "As Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex application lifecycles. Modern platforms support stateless web services, stateful databases, batch processing, AI workloads, and platform services. At the same time, they must remain reliable during upgrades, scaling events, and infrastructure failures. Every Kubernetes user re",
-      "imageURL": null
-    },
-    {
-      "id": "d698dba71ba70b11817b",
-      "title": "Safer for Teens, Same Discord for Adults",
-      "sourceName": "Discord Blog",
-      "url": "https://discord.com/blog/safer-for-teens-same-discord-for-adults",
-      "publishedAt": "2026-09-22T00:00:00Z",
-      "summary": "We’re launching a revamped, privacy-focused age assurance solution including methods that won’t require an ID or selfie. Here’s how it works.",
-      "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67d0c4e0932bb59c7f6271e5_2024_10_DiscordBlog_UsingDiscord-1.png"
     }
   ]
 }
