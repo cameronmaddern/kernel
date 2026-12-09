@@ -1,6 +1,105 @@
 {
   "articles": [
     {
+      "id": "ab5ee5bf318a8b01265e",
+      "title": "Battery Life Engineering for AI Glasses",
+      "sourceName": "Meta Engineering",
+      "url": "https://engineering.fb.com/?p=25239",
+      "publishedAt": "2026-12-09T18:45:05Z",
+      "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses . On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii from Meta’s Wearables team to discuss the software side of battery life for smart glasses. How do you create reliable power metrics for AI glasses that can bisect regressions, guide engineers towards po",
+      "imageURL": null
+    },
+    {
+      "id": "b80e238eef2b7c093837",
+      "title": "Creative coding from algoraves to quantum computing",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/podcast-from-algoraves-to-quantum-computing",
+      "publishedAt": "2026-12-09T18:29:37Z",
+      "summary": "In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away. That is why I felt refreshed when I recently entered a space that oozed authentic creativity: an algorave. It was one of the most inspiring live events I've ever been to. At an algorave, artists wri",
+      "imageURL": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
+    },
+    {
+      "id": "83933fdaac664668a6ec",
+      "title": "Speck: We moved the agent, not the work",
+      "sourceName": "Slack Engineering",
+      "url": "https://slack.engineering/?p=17945",
+      "publishedAt": "2026-12-09T18:24:35Z",
+      "summary": "Take a typical bug fix with a terminal coding agent. A customer reported the bug, the feedback channel filled with replies, and someone filed a Jira ticket. We pasted the context into the terminal. When the agent needed a decision from a teammate, we went back to Slack to ask, then passed the answer to the agent through Slack’s MCP server or by copy-paste. Relaying questions and decisions by hand ",
+      "imageURL": "https://slack.engineering/wp-content/uploads/sites/7/2026/12/Frame-2055252713.png?w=1020"
+    },
+    {
+      "id": "9c8cd30b5955435044d4",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "publishedAt": "2026-12-09T17:01:50Z",
+      "summary": "Every year, we celebrate the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. This year marks 12 years of the GitHub Security Bug Bounty program , and it was one of our most eventful yet. The idea behind the program hasn't changed since we launched it in 2014 : security researchers find and report vulnerabilit",
+      "imageURL": null
+    },
+    {
+      "id": "e2083a2009091f829c1e",
+      "title": "Ito.ai is Joining Docker",
+      "sourceName": "Docker Blog",
+      "url": "https://www.docker.com/?p=96703",
+      "publishedAt": "2026-12-09T15:00:00Z",
+      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands. They know what keeps developers up at night, often because it’s the same thing that keeps them up at night, too. Docker was",
+      "imageURL": null
+    },
+    {
+      "id": "fa7e40b3a32c5d9abd29",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "summary": "Your website may load quickly on your laptop, but what do your visitors experience? A different device or browser, a slower connection, or a visitor on another continent can produce a very different result. Real User Monitoring (RUM) tools such as Cloudflare RUM answer that question with performance measurements taken from real visits. Cloudflare RUM is designed to be privacy-first : it sets no co",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png"
+    },
+    {
+      "id": "a17d48707c4f266df6de",
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "summary": "Today, Cloudflare is announcing a new strategic partnership with Freedom House , the oldest American organization devoted to supporting and defending democracy around the world. Beginning in 2027, as part of a multi-year agreement, Cloudflare will serve as lead sponsor of Freedom House's Freedom on the Net , an annual assessment of human rights online, backed by a global network of researchers, le",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png"
+    },
+    {
+      "id": "130f3f04222ab4578deb",
+      "title": "Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them",
+      "sourceName": "PingCAP / TiDB",
+      "url": "https://www.pingcap.com/?p=35774",
+      "publishedAt": "2026-12-09T09:40:52Z",
+      "summary": "Key Takeaways Agents created more than 99% of the 3 million+ database instances now running on TiDB Cloud Starter. Six months earlier, the count was in the tens of thousands. Agent platforms multiply users by projects by agents, so instance count is now a scale dimension in its own right, next to data volume, throughput, and table count. TiDB X separates compute from storage and heavy background w",
+      "imageURL": "https://static.pingcap.com/files/2026/12/09000240/image-1024x462.png"
+    },
+    {
+      "id": "168d37ec3ac8350387b0",
+      "title": "Secure your repository in two minutes with gh secure",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
+      "publishedAt": "2026-12-08T20:06:26Z",
+      "summary": "Maintainers care about security, but we hear again and again they often aren’t sure where to get started. You shouldn’t need a tour of repository settings to turn on basic security protections. gh secure , a free GitHub CLI extension from the GitHub Security Lab, checks what’s enabled and helps you configure what’s missing. Getting started With administrator access to a public repository, you can ",
+      "imageURL": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/image-gh-secure-features.png"
+    },
+    {
+      "id": "70b5f85577803d02bb3d",
+      "title": "Making sites using Cloudflare easier to find",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "publishedAt": "2026-12-08T19:06:08Z",
+      "summary": "In October, we shared early results from our research pilot. Using insights from sites that made up only about 1% of Cloudflare's network, OpenAI discovered and indexed hundreds of millions of web pages it hadn't seen before. Those pages were public — they were just hard to find. The other 99% of our network wasn't part of the pilot. Starting January 15, 2027, we're extending this to every site on",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BARZNR2915GD421HBAZJQ5.png"
+    },
+    {
+      "id": "0b39f61a8fbb2848ce73",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready. Kueue v0.21 adds a CapacityBuffer admission che",
+      "imageURL": null
+    },
+    {
       "id": "40c778ee80abf95a73c0",
       "title": "How to Use Docker Sandboxes with Aider",
       "sourceName": "Docker Blog",
@@ -28,6 +127,15 @@
       "imageURL": null
     },
     {
+      "id": "2e5b69692c7cf4f58c47",
+      "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+      "sourceName": "Stripe Blog",
+      "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "OpenRouter analyzed quadrillions of tokens used across 209 billion requests from December 2025 through November 30, 2026 to track which models people used, what they used them for, and how token prices changed.",
+      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/2RgY7VjArtJEZGRD7oWvqx/2d80ebb093eaf0d3e03bc2be411b976f/openrouter-index.jpg"
+    },
+    {
       "id": "167c5e99af3c6d21abb2",
       "title": "Discover the Checkpoint Lab: Discover Your 2026 Stats & Cook Up a Unique Character",
       "sourceName": "Discord Blog",
@@ -35,6 +143,15 @@
       "publishedAt": "2026-12-08T00:00:00Z",
       "summary": "Get cooking in the Checkpoint Lab! Discover your stats and assemble a unique character with unlockable traits like hats, outfits, and auras! Available until January 15, 2027.",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6b131d54ab06dfb2cb42aafd_image3.png"
+    },
+    {
+      "id": "ef2e6a8900ac62026a3e",
+      "title": "Correct Software II: What Went Wrong",
+      "sourceName": "Marc Brooker",
+      "url": "http://brooker.co.za/blog/2026/12/08/incorrectness",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "summary": "Correct Software II: What Went Wrong Liveness. In my last post on Building Correct Systems Software I described the work I’d done on testing and verifying lease client , a time-based lock client for DynamoDB and DSQL. In the post, I said this: This code is likely to have the lowest bug density of any code I’ve written in 30 years of writing software for money. And that’s despite me not having read",
+      "imageURL": null
     },
     {
       "id": "bbd1d6cd64ee75c4d46e",
@@ -87,7 +204,7 @@
       "sourceName": "Netflix TechBlog",
       "url": "https://medium.com/p/b5f3e838b56d",
       "publishedAt": "2026-12-07T17:01:02Z",
-      "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on k",
+      "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on k",
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*X77zbtWJydcVUqDspsbmxg.png"
     },
     {
@@ -98,15 +215,6 @@
       "publishedAt": "2026-12-07T17:00:57Z",
       "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one team launch ",
       "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents-figure-1.png"
-    },
-    {
-      "id": "77cfa076886296df5e1f",
-      "title": "How IBM automated IAM access key governance at enterprise scale",
-      "sourceName": "AWS Architecture Blog",
-      "url": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
-      "publishedAt": "2026-12-07T16:59:46Z",
-      "summary": "This post was co-written with Pandikumar Swamikrishnan, Pimmi Malhotra, and Shashidhar Prabhu from IBM. If your organization manages long-term AWS Identity and Access Management (IAM) access keys across hundreds of accounts, you know that keeping them compliant at scale is a persistent challenge. In this post, you learn how IBM built an automated governance lifecycle that brought access key compli",
-      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/05/ARCHBLOG-1663-fig1.jpg"
     },
     {
       "id": "bfb02061effd3d93eddb",
@@ -658,15 +766,6 @@
       "imageURL": "https://www.docker.com/app/uploads/2026/11/blog-frame-2320x957.png"
     },
     {
-      "id": "cd8e5f248ef51f08363e",
-      "title": "The best things in open source are built together",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/the-best-things-in-open-source-are-built-together",
-      "publishedAt": "2026-11-19T16:00:00Z",
-      "summary": "In 2026, public contributions on GitHub soared to 2.5 billion , more than double last year’s total of 1.12 billion. It goes to show how open source remains a powerful mechanism for developers to build, share, and grow communities. Open source is how I began my GitHub journey. I contributed to Processing Foundation by adding alt-text to images on the p5.js website. This was the first time I felt in",
-      "imageURL": "https://i.ytimg.com/vi/dcLy_Tq8LO4/hqdefault.jpg"
-    },
-    {
       "id": "32c1e05692d04a88fbfb",
       "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
       "sourceName": "Cloudflare Blog",
@@ -800,24 +899,6 @@
       "publishedAt": "2026-11-17T20:24:27Z",
       "summary": "Last month, the Swiss non-profit foundation Quad9 announced that it will withdraw its free public DNS resolver from France. This difficult decision followed months of litigation and a French court ruling that imposed daily financial penalties on Quad9 for failing to block domains associated with alleged copyright infringement. Quad9’s departure from France is both disheartening and understandable.",
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7NJ9YQG0JNP2HSE7YEGCHJB.png"
-    },
-    {
-      "id": "d1da635187f5055faae7",
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
-      "publishedAt": "2026-11-17T18:29:29Z",
-      "summary": "AI has made finding potential vulnerabilities fast and cheap. Fixing them still takes human judgment, and in open source, that work falls to maintainers. Many are already flooded with AI-generated security findings, including duplicates and reports that aren’t vulnerabilities at all. Another raw scan doesn’t help them. Anyone pointing a new model at a project should ask its maintainers first and c",
-      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/01-participating-projects.png"
-    },
-    {
-      "id": "f2d1afbd1c00f7accacc",
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-      "publishedAt": "2026-11-17T18:20:40Z",
-      "summary": "Models are now good enough to work for hours or even days on their own. You don’t have to watch over every thing they do, but you still need to be able to check in, no matter where you are. An agent can’t live only inside one application. The work should continue even If you close a window or switch devices. In GitHub Copilot you can start an agent session in one place and pick it up in another. T",
-      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/ahp-protocol-state.png"
     },
     {
       "id": "452fbe79dabfba163942",
@@ -1090,15 +1171,6 @@
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*i9VQTg4Bhru37QSCKqffeQ.png"
     },
     {
-      "id": "42a025413f33519622ff",
-      "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-      "sourceName": "Meta Engineering",
-      "url": "https://engineering.fb.com/?p=24976",
-      "publishedAt": "2026-11-10T17:00:49Z",
-      "summary": "Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more transparent and steerable, with a single editable view of the interests that shape Feed and Reels. We’re sharing how Your algorithm turns people’s natural language preferences into responsive recommendations, and how LLMs are tailored to specific tasks within the system. Traditionally, the recommendation systems",
-      "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/11/Your-algorithm-Figure-1.gif"
-    },
-    {
       "id": "5b61b1f22b8fd6f99d99",
       "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
       "sourceName": "AWS Architecture Blog",
@@ -1133,6 +1205,15 @@
       "publishedAt": "2026-11-09T20:34:35Z",
       "summary": "Fleet analytics sounds straightforward until you have thousands of vehicles streaming dashcam footage, driver alerts, GPS pings, and speed warnings across 10 countries, all at the same time. At that scale, no team can manually triage every drowsiness alert or investigate every over-speeding event before it becomes a real incident. With over 120 enterprise customers relying on their fleet, Novus Hi",
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/10/14/ARCHBLOG-1388-1-1.png"
+    },
+    {
+      "id": "28648da9dee10ae87371",
+      "title": "How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN",
+      "sourceName": "AWS Architecture Blog",
+      "url": "https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/",
+      "publishedAt": "2026-11-09T20:15:09Z",
+      "summary": "DeepL is a Language AI company that builds written and real-time AI voice translation products used by more than 200,000 business teams worldwide. Its infrastructure spans multiple AWS Regions across Europe, North America and Asia, with hybrid connectivity back to two European data centers. Taking a single AWS Direct Connect link out of service for planned maintenance is a routine task, but in a m",
+      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/10/29/ARCHBLOG-1591-1.png"
     },
     {
       "id": "d1667f896928204e5e06",
@@ -1180,15 +1261,6 @@
       "imageURL": null
     },
     {
-      "id": "a4dbacf967e62059cd42",
-      "title": "The post-quantum future of web privacy",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/vole-mole/",
-      "publishedAt": "2026-11-06T14:00:00Z",
-      "summary": "The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS. Pr",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M6RNKQ9RKEJ9CKY6DGNF44RV.01M6RNKRJAQTN05BV66646AM7Z.png"
-    },
-    {
       "id": "723c8043ff185c0dd871",
       "title": "After Binance, check what your signing systems can approve",
       "sourceName": "Trail of Bits",
@@ -1207,15 +1279,6 @@
       "imageURL": null
     },
     {
-      "id": "3b074063f28cf5ad1cfc",
-      "title": "Docker Sandboxes vs. Containers: Choosing the Right Isolation for AI Agents",
-      "sourceName": "Docker Blog",
-      "url": "https://www.docker.com/?p=96008",
-      "publishedAt": "2026-11-06T03:17:04Z",
-      "summary": "If you’ve used Docker for a while, “Docker Sandboxes” might read as “a container with an AI agent inside.” Containers have been the unit of nearly everything Docker ships for over a decade, and a sandbox might sound like one more way to package a workload. They’re actually different technologies. A container is an isolated process that shares the host kernel with everything else on the machine. Do",
-      "imageURL": "https://www.docker.com/app/uploads/2026/11/docker_sandboxes-vs-containers_110226_v1_DARK-2320x1218.jpg"
-    },
-    {
       "id": "0fd112d92ef380e5e7fe",
       "title": "Well, That Wasn't Fun: October 16 '26",
       "sourceName": "Fly.io Blog",
@@ -1232,15 +1295,6 @@
       "publishedAt": "2026-11-06T00:00:00Z",
       "summary": null,
       "imageURL": null
-    },
-    {
-      "id": "7303cf34c367e5457bd8",
-      "title": "Agents aren’t humans (but they kinda are)",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/trusted-agent-delegation/",
-      "publishedAt": "2026-11-05T17:03:04Z",
-      "summary": "AI Agents now act on the web for millions of people. To a Site, an Agent can take many forms. It may be indistinguishable from a human user carrying out a task, or it might look like one visitor carrying many Users. This removes the ability for the Site to recognize, serve, and hold accountable the user or users behind the Agent, and causes the Site to face the costs when something goes wrong. Thi",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M6HXVQ0MH26TMB3HFFHA31DK.png"
     },
     {
       "id": "e29e4fc02079a190903e",
@@ -1277,15 +1331,6 @@
       "publishedAt": "2026-11-05T00:00:00Z",
       "summary": "Nitro had a big year. Catch up on everything Nitro added in 2026, from new in-app perks like 1GB file uploads and Display Name Styles, to partner rewards like access to 50 games with XBOX Game Pass.",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6aeba0dfde14699549b06e95_BlogBanner_1540x616.png"
-    },
-    {
-      "id": "d13fbfe75d78ae195ccf",
-      "title": "See the agents, set the terms: New visibility and control for personal agents",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-      "publishedAt": "2026-11-04T14:00:00Z",
-      "summary": "Personal agents are the intermediary between humans and the Internet, turning a person’s instructions into requests and actions on websites. A customer might ask a personal agent to compare products across your site, find support articles, or complete a purchase. To a site owner, all three interactions show up as automated traffic — and without a clear view of which agents are visiting and what th",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M6HZ1ZE3ZTGF9NEGGPF8SZNS.png"
     },
     {
       "id": "50ebb4fcacfd5dc1c694",
@@ -1540,15 +1585,6 @@
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*oFq_6JphuwR2l1zG6i8J5A.png"
     },
     {
-      "id": "4a3f737f366f9cf1aad6",
-      "title": "New ways for fintechs to move money and expand globally",
-      "sourceName": "Stripe Blog",
-      "url": "https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally",
-      "publishedAt": "2026-10-16T00:00:00Z",
-      "summary": "We’re introducing three updates to help fintechs launch products and grow internationally more easily: simpler payout management with Stripe Global Payouts, support for stablecoin cards in more countries, and unified APIs for building global financial products.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/eKftRVNsIvc86x4rTK06w/9f89d806876c97cb253098c787818baf/Index_image__appears_on_the_blog_index_page_._Specs__1250x1250px_with_padding__2_.png"
-    },
-    {
       "id": "71b074246bff4475e655",
       "title": "Different Starting Points, One Data Foundation: What’s New in TiDB Cloud",
       "sourceName": "PingCAP / TiDB",
@@ -1720,15 +1756,6 @@
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6abd7a1923e7e893b8cecd7d_image4.png"
     },
     {
-      "id": "45b8038dfbdff015617e",
-      "title": "Vector and Full-Text Search Explained: Why AI Agents Need Both",
-      "sourceName": "PingCAP / TiDB",
-      "url": "https://www.pingcap.com/?p=35129",
-      "publishedAt": "2026-09-30T00:03:48Z",
-      "summary": "Key Takeaways Hybrid retrieval catches the identifiers embeddings miss and the paraphrased questions keyword search misses. Reciprocal rank fusion merges keyword and semantic results by rank, without reconciling incompatible scores. Agent retrieval depends on tenant filters, permissions, and fresh transactional data as much as on document similarity. Unifying SQL and vector data removes index sync",
-      "imageURL": null
-    },
-    {
       "id": "8dbf75dd8fc7e7e068b1",
       "title": "Personalization without user identity",
       "sourceName": "Airbnb Engineering (Medium)",
@@ -1772,33 +1799,6 @@
       "publishedAt": "2026-09-27T00:00:00Z",
       "summary": "This is an external post of mine. Click here if you are not redirected.",
       "imageURL": null
-    },
-    {
-      "id": "3c908d4f959ad715bc86",
-      "title": "Don't let TEEs break your MPC",
-      "sourceName": "Trail of Bits",
-      "url": "https://blog.trailofbits.com/2026/09/25/dont-let-tees-break-your-mpc/",
-      "publishedAt": "2026-09-25T11:00:00Z",
-      "summary": "Threshold signature schemes, a form of multi-party computation (MPC) that lets a set of parties sign together without any one of them holding the key, are increasingly deployed inside trusted execution environments (TEEs). The combination is intended to amplify security for sensitive computations: MPC distributes trust across multiple independent parties, while TEEs root trust in the hardware manu",
-      "imageURL": "https://blog.trailofbits.com/2026/09/25/dont-let-tees-break-your-mpc/tee-mpc-figure1_hu_dedf906638555a09.webp"
-    },
-    {
-      "id": "d0cbd82fb31cde1885c9",
-      "title": "Discord Update: September 25, 2026",
-      "sourceName": "Discord Blog",
-      "url": "https://discord.com/blog/discord-update-september-25-2026",
-      "publishedAt": "2026-09-25T00:00:00Z",
-      "summary": "Here's the Discord Changelog from September 25, 2026, so you can stay informed on what’s new in recent app updates!",
-      "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/66ecb1eaa5561774cf2c00d5_650233ad5dcf4b6825522e09_Fall_September.png"
-    },
-    {
-      "id": "875978a4e34766131073",
-      "title": "Dropbox CTO Ali Dasdan on moving from AI adoption to transformation",
-      "sourceName": "Dropbox Tech",
-      "url": "https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale",
-      "publishedAt": "2026-09-23T07:00:00Z",
-      "summary": "As AI becomes a starting point for more kinds of work, its usefulness depends on access to an organization’s trusted knowledge and context, including the files, research, feedback, decisions, and project history that give the work meaning. Dropbox helps people bring that context into the supported AI tools they choose while preserving the permissions and controls they expect, so they can spend les",
-      "imageURL": "https://dropbox.tech/cms/content/dam/dropbox/tech-blog/en-us/2026/september/ali-and-uma-interview/Culture-AliDasdan-StateofAITooling-1440x305-light.png"
     }
   ]
 }
