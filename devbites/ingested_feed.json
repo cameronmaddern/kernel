@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "f7ece6f77bf3320cdf74",
+      "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+      "sourceName": "Netflix TechBlog",
+      "url": "https://medium.com/p/28ba6b9b08f1",
+      "publishedAt": "2026-12-11T17:01:03Z",
+      "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple.",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*XiCUhwch_csf7qKEmb0XOA.png"
+    },
+    {
+      "id": "ada29901c1907e5efa02",
+      "title": "Dispatches from O'Reilly: The interfaces are arriving",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
+      "publishedAt": "2026-12-11T16:26:38Z",
+      "summary": "What agent interoperability standards change.",
+      "imageURL": null
+    },
+    {
+      "id": "136ecec649a432d2f41b",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "publishedAt": "2026-12-11T15:59:41Z",
+      "summary": "You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now. Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-ma",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png"
+    },
+    {
+      "id": "2facd0b0efac07860a7c",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "summary": "Last year, we introduced Infire , Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they still are. Our team was tasked with coming up with ideas to improve efficiency. Some projects that we’ve already blogged about came out of t",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png"
+    },
+    {
+      "id": "7ea9f4844cb6fa2656bf",
+      "title": "Turning watts into tokens without melting the rack",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+      "publishedAt": "2026-12-11T08:40:00Z",
+      "summary": "Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bottlenecks and reindustrialization are shaping AI infrastructure, and why real-time industrial telemetry requires operational databases built for speed.",
+      "imageURL": null
+    },
+    {
       "id": "b72ff5fbf35ed6b45f0a",
       "title": "Update on the May 2026 GitHub security incident",
       "sourceName": "GitHub Engineering",
@@ -88,7 +133,7 @@
       "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
       "publishedAt": "2026-12-10T00:00:00Z",
       "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5PuFziasclXj5Khyhc9wae/bd0ddc8074f74a90a51b264b0b0c625a/index-9.jpg"
+      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5PuFziasclXj5Khyhc9wae/3b4360f7c0b89e83381030c14db2b1d5/10-index.jpg"
     },
     {
       "id": "cf2fc399bf39539375f5",
@@ -195,8 +240,8 @@
       "sourceName": "PingCAP / TiDB",
       "url": "https://www.pingcap.com/?p=35774",
       "publishedAt": "2026-12-09T09:40:52Z",
-      "summary": "Key Takeaways Agents created more than 99% of the 3 million+ database instances now running on TiDB Cloud Starter. Six months earlier, the count was in the tens of thousands. Agent platforms multiply users by projects by agents, so instance count is now a scale dimension in its own right, next to data volume, throughput, and table count. TiDB X separates compute from storage and heavy background w",
-      "imageURL": "https://static.pingcap.com/files/2026/12/09000240/image-1024x462.png"
+      "summary": "Key Takeaways Agents created 99%+ of TiDB Cloud Starter’s 3M+ instances, up from tens of thousands six months ago. Agent platforms multiply users × projects × agents, making instance count its own scale dimension. TiDB X decouples compute, storage, and background work; production P999 latency fell from 51.93 ms to 14.23 ms. TiDB Cloud Zero: a live database in ~1 second, no signup. TiDB Cloud Files",
+      "imageURL": "https://static.pingcap.com/files/2026/12/09000324/Unknown-1024x544.png"
     },
     {
       "id": "168d37ec3ac8350387b0",
@@ -991,15 +1036,6 @@
       "imageURL": null
     },
     {
-      "id": "9fd23e018da5cf4fc36c",
-      "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-      "publishedAt": "2026-11-17T20:24:27Z",
-      "summary": "Last month, the Swiss non-profit foundation Quad9 announced that it will withdraw its free public DNS resolver from France. This difficult decision followed months of litigation and a French court ruling that imposed daily financial penalties on Quad9 for failing to block domains associated with alleged copyright infringement. Quad9’s departure from France is both disheartening and understandable.",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7NJ9YQG0JNP2HSE7YEGCHJB.png"
-    },
-    {
       "id": "452fbe79dabfba163942",
       "title": "De-identifying text at scale: How Airbnb protects personal data in AI training",
       "sourceName": "Airbnb Engineering (Medium)",
@@ -1097,15 +1133,6 @@
       "publishedAt": "2026-11-13T20:26:58Z",
       "summary": "Clinical trial recruitment is often described as a patient-matching challenge. In practice, it is much broader. Patient Recruitment teams need to understand where potential participants are in the recruitment journey, how sites are performing, which geographies may offer the strongest opportunities, and whether enough patients may meet increasingly complex study criteria. The answers often sit acr",
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/10/ARCHBLOG-1669-1.png"
-    },
-    {
-      "id": "5ab783dcdbdb11e34d6e",
-      "title": "Kitesurf is now open source",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/kitesurf-open-source/",
-      "publishedAt": "2026-11-13T20:20:21Z",
-      "summary": "We introduced Kitesurf , our stateless browser for AI agents that runs entirely on top of Workers, in August and followed up in September with WebMCP support, new APIs, and improved compatibility. On every occasion, we mentioned our commitment to open sourcing it so that developers could run their own browser engine on their own Cloudflare accounts if they want to. That promise is now real. Kitesu",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7B8M53647Q1KNRABY8VM2G7.png"
     },
     {
       "id": "fac0c5435078260433cd",
@@ -1241,24 +1268,6 @@
       "publishedAt": "2026-11-10T16:48:09Z",
       "summary": "In highly regulated industries such as financial services, healthcare, and government, security isn’t negotiable. Compliance frameworks require defense in depth strategies where incoming requests are inspected against security policy to confirm they are safe before reaching applications. Organizations typically solve this challenge by implementing centralized ingress proxy fleets: hardened entry p",
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/03/ARCHBLOG-1600-1.png"
-    },
-    {
-      "id": "b9f0b2f83c89be26a843",
-      "title": "Customer support is the gnarliest AI problem",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/10/customer-support-is-the-gnarliest-ai-problem/",
-      "publishedAt": "2026-11-10T08:40:00Z",
-      "summary": "Ryan chats with Ahmad Al-Dahle, CTO at Airbnb, about deploying multi-party AI agents to tackle the uniquely gnarly problem of customer support, how a moving target of rigorous evaluations helps engineers balance latency against accuracy, and the ways in which AI coding tools demand an even higher level of judgment from software engineering teams.",
-      "imageURL": null
-    },
-    {
-      "id": "c664130353f2b1ae5cfd",
-      "title": "Never Share Your Password Again — The OAuth 2.0 Solution",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/09/never-share-your-password-again-the-oauth-2-0-solution/",
-      "publishedAt": "2026-11-09T20:50:38Z",
-      "summary": null,
-      "imageURL": null
     },
     {
       "id": "47f2bab25b89d6df9cd7",
@@ -1619,15 +1628,6 @@
       "publishedAt": "2026-10-15T15:00:00Z",
       "summary": "Key Takeaways TiDB Cloud Premium is announced for general availability, with customer availability in November 2026. BYOC and TiDB Cloud Filesystem enter public preview: managed TiDB Cloud in your own cloud account, and a persistent workspace for AI agents. PostgreSQL support on TiDB Cloud Starter opens in public preview to anyone, with no eligibility gate. PingCAP plans to open source the core co",
       "imageURL": null
-    },
-    {
-      "id": "96cef2a786dd2aede099",
-      "title": "Integrating Netflix’s Foundation Model into Personalization applications",
-      "sourceName": "Netflix TechBlog",
-      "url": "https://medium.com/p/cf176b5860eb",
-      "publishedAt": "2026-10-14T20:02:22Z",
-      "summary": "Authors: Divya Gadde , Ko-Jen Hsiao , Dhaval Patel and Moumita Bhattacharya The motivation for building the Netflix Foundation Model for personalization was laid out in this previous blog post. The Netflix homepage is powered by several specialized models and it requires significant time and resources to maintain and continue innovating on these individual models. Therefore, we decided to centrali",
-      "imageURL": "https://cdn-images-1.medium.com/max/960/1*9xBaz1zkvALNwB3iT3xK8g.png"
     },
     {
       "id": "4622528705e7449b29d9",
