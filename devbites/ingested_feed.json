@@ -1,6 +1,69 @@
 {
   "articles": [
     {
+      "id": "2ca903797ef5ba5e969e",
+      "title": "Isolating, observing and controlling AI agents",
+      "sourceName": "Netflix TechBlog",
+      "url": "https://medium.com/p/c8f6e4c505e7",
+      "publishedAt": "2026-12-15T18:05:53Z",
+      "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers. When agents act on a developer’s behalf, they inherit that trust without the judgment the developer would bring. To make the p",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*Ch6SRq7YTRXlLZ0Jt3sVuw.png"
+    },
+    {
+      "id": "33b451ea8ab26433f069",
+      "title": "How Netflix Sees Inside GenAI Requests",
+      "sourceName": "Netflix TechBlog",
+      "url": "https://medium.com/p/09a835d6335a",
+      "publishedAt": "2026-12-15T18:05:43Z",
+      "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our centralized gateways provide a common place to observe those exchanges, but turning them into analytical records introduces work that competes with s",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*hHcY9pOYDNEkuLuu11gwRw.png"
+    },
+    {
+      "id": "e329233cc38e60b6a458",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "publishedAt": "2026-12-15T16:00:00Z",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Here's what we found and how we measured it. GitHub Copilot Fusion delivers frontier-level coding performance at a lower cost, as demonstrated by recently published benchmarks on Artificial Analysis and Terminal-Bench 4.1 . [1] [5] New analysis ",
+      "imageURL": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png"
+    },
+    {
+      "id": "77f8c23ff1a7fbd2a5bf",
+      "title": "Data is a civil liberties issue",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+      "publishedAt": "2026-12-15T08:40:00Z",
+      "summary": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and individual surveillance, and why protecting civil liberties in technology requires friction and human oversight.",
+      "imageURL": null
+    },
+    {
+      "id": "0239fec954fb1a795c74",
+      "title": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
+      "sourceName": "Stripe Blog",
+      "url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "More than 3.5 million donors gave to 157,000 organizations on Stripe this Giving Tuesday. We’ve also added new features to help nonprofits accept agentic donations, distribute money globally, and expand their impact.",
+      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/20A03FG62zAT5wEmLXpkNw/007200006e6ed2531af5d1da0d993684/GivingTuesday_index.png"
+    },
+    {
+      "id": "552061daa0e59475c805",
+      "title": "Sprites 2.0",
+      "sourceName": "Fly.io Blog",
+      "url": "https://fly.io/blog/sprites-2/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "In just a few days, it will be a year since we revealed our computers-for-agents ambitions with the launch of Sprites. We were already firm in our belief that agents were going to need more than sandboxes. What we didn’t know is that you were all about to show us exactly how much more. Sprites enthusiasm cut both ways. We became more excited with every brilliant new application people found for th",
+      "imageURL": "/static/images/cta-cat.webp"
+    },
+    {
+      "id": "7d1cdba7924a167df817",
+      "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee",
+      "imageURL": null
+    },
+    {
       "id": "44f76aa0187c8dc9c485",
       "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
       "sourceName": "Cloudflare Blog",
@@ -70,7 +133,7 @@
       "url": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
       "publishedAt": "2026-12-14T00:00:00Z",
       "summary": "You can now more easily add abuse checks to your sign-up and login flows and block abuse across more payment methods and checkout surfaces. You can also evaluate a customer’s overall risk of fraud and abuse for the first time rather than assessing risk at the payment level alone.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5c8ZheOwchzhXohNlhW9Eb/4f08bc07cedd62819c1254b758fc9ac9/alt_recommendation.jpg"
+      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5c8ZheOwchzhXohNlhW9Eb/c536efe15213026303aee1434a41be67/final-radar-index.jpg"
     },
     {
       "id": "f9bb17b69f884e7452cf",
@@ -195,7 +258,7 @@
       "sourceName": "Cloudflare Blog",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
       "publishedAt": "2026-12-10T10:00:00Z",
-      "summary": "On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium. That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access website",
+      "summary": "Update: An earlier version of this blog stated that Cloudflare would withdraw 1.1.1.1 from Belgium on January 2, 2027. In order to allow users of 1.1.1.1 more time to prepare, and following discussions with DAZN, we have moved the date of withdrawal to January 9, 2027. On January 9, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order ",
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png"
     },
     {
@@ -208,15 +271,6 @@
       "imageURL": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
     },
     {
-      "id": "e1232047b479e722bd9d",
-      "title": "Launch and grow your business faster with Stripe in Claude Duet",
-      "sourceName": "Stripe Blog",
-      "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5PuFziasclXj5Khyhc9wae/3b4360f7c0b89e83381030c14db2b1d5/10-index.jpg"
-    },
-    {
       "id": "cf2fc399bf39539375f5",
       "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
       "sourceName": "Stripe Blog",
@@ -224,6 +278,15 @@
       "publishedAt": "2026-12-10T00:00:00Z",
       "summary": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
       "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5zGvou6yk2UyuBtYRdDKAy/d4e894a50b9e0f673355874e7a87b0d2/Index.png"
+    },
+    {
+      "id": "e1232047b479e722bd9d",
+      "title": "Launch and grow your business faster with Stripe in Claude Duet",
+      "sourceName": "Stripe Blog",
+      "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
+      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5PuFziasclXj5Khyhc9wae/3b4360f7c0b89e83381030c14db2b1d5/10-index.jpg"
     },
     {
       "id": "32b44e32a74b825cc315",
@@ -766,15 +829,6 @@
       "imageURL": "https://www.docker.com/app/uploads/2026/11/Figure1.png"
     },
     {
-      "id": "71b4c5f182d06c27967b",
-      "title": "Art of play in the age of AI",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/art-of-play-in-the-age-of-ai",
-      "publishedAt": "2026-11-25T16:00:00Z",
-      "summary": "As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it’s probably not a stretch to say it was good for our early engineering skills. In this era of development now, we’re starting to get a taste ",
-      "imageURL": "https://i.ytimg.com/vi/FAjvVlHRfy8/hqdefault.jpg"
-    },
-    {
       "id": "615a9f952e413040560d",
       "title": "When AI Writes the Code, What Counts as Evidence?",
       "sourceName": "Stack Overflow Blog",
@@ -1198,15 +1252,6 @@
       "imageURL": null
     },
     {
-      "id": "d35e15dc0b6f0da8cfd6",
-      "title": "Agentic search doesn't find pages, it assembles answers",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/13/agentic-doesn-t-find-pages-it-assembles-answers/",
-      "publishedAt": "2026-11-13T08:40:00Z",
-      "summary": "Ryan sits down with Jeff Wang, co-founder at EXA, to talk about the huge scale required to support trillions of agentic searches, the technical complexities of building custom embeddings and performant vector databases from scratch, and the need to dedupe the massive amounts of redundant content on the web to deliver high-trust answers.",
-      "imageURL": null
-    },
-    {
       "id": "49b5e0d64e6ee846ee4a",
       "title": "Throwing Out The Phonebook",
       "sourceName": "Fly.io Blog",
@@ -1477,15 +1522,6 @@
       "imageURL": null
     },
     {
-      "id": "e72d79c0a899ffe6e528",
-      "title": "Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts",
-      "sourceName": "Stripe Blog",
-      "url": "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
-      "publishedAt": "2026-10-30T00:00:00Z",
-      "summary": "In early 2026, we began moving our vendor payments to Global Payouts, Stripe’s product for paying recipients in 160+ countries. New-market setup fell from six weeks to one, with a 99.9% payout success rate. Here’s what we learned.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/1x8frf1UltiAXw1qMcAwix/13d61cb5340a488872e3d5603542a973/Index_image__appears_on_the_blog_index_page_._Specs__1250x1250px_with_padding.jpg"
-    },
-    {
       "id": "5e60471476735c37ea27",
       "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
       "sourceName": "Kubernetes Blog",
@@ -1585,15 +1621,6 @@
       "imageURL": null
     },
     {
-      "id": "0c76da306907c047efc2",
-      "title": "Single-tenant Titus: VM-level isolation on a multi-tenant container platform",
-      "sourceName": "Netflix TechBlog",
-      "url": "https://medium.com/p/6d8b1909d163",
-      "publishedAt": "2026-10-22T22:19:12Z",
-      "summary": "Samartha Chandrashekar & Nick Parker You click play on a Friday night, and in the second that follows, dozens of services answer in milliseconds. Most of them run on Titus, our internal container platform. Titus is, in essence, a Kubernetes-based container hosting platform: we keep both the control plane and the data plane (the container hosts that actually run containers) patched and up to date, ",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/0*4IREcZPdQdbU43hA.png"
-    },
-    {
       "id": "36eea2b0e1d9e13303de",
       "title": "Discord Update: October 22, 2026",
       "sourceName": "Discord Blog",
@@ -1637,15 +1664,6 @@
       "publishedAt": "2026-10-16T20:02:03Z",
       "summary": "Key Takeaways Run your TiDB data plane in your own AWS account. TiDB Cloud BYOC handles deployment and ongoing operations. Keep control of access. TiDB Cloud uses scoped permissions, data is encrypted, and every operational session is audited. Scale on TiDB X. BYOC adds elastic scaling, workload isolation, and efficient native backup and recovery. Apply your existing AWS discounts to eligible infr",
       "imageURL": "https://static.pingcap.com/files/2026/10/15235547/20261016-122353.gif"
-    },
-    {
-      "id": "5de3d6983a60374ffac0",
-      "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
-      "sourceName": "Netflix TechBlog",
-      "url": "https://medium.com/p/421392cf5adf",
-      "publishedAt": "2026-10-16T16:01:02Z",
-      "summary": "Prasanna Vijayanathan , Renzo Sanchez-Silva When Jake Paul and Mike Tyson stepped into the ring in November 2024, we delivered the fight to roughly 65 million concurrent streams. On an ordinary day our infrastructure takes in more than 2 billion requests and handles upwards of 38 million real-time logging events every second. At that scale, the whole picture doesn’t fit into a single engineering t",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*oFq_6JphuwR2l1zG6i8J5A.png"
     },
     {
       "id": "71b074246bff4475e655",
@@ -1781,24 +1799,6 @@
       "publishedAt": "2026-10-04T00:00:00Z",
       "summary": "Strands Decider: Why Not an Encoder? Expertise level: exhausted. MathJax = { tex: {inlineMath: [['\\\\(', '\\\\)'], ['$', '$']]} }; As I admitted in my last post , I am very much not an expert model developer. What follows is likely to be, at least partially, inaccurate. I have tried to be careful and quantitative, to partially balance a lack of deep expertise. Since we launched strands-decider-2B las",
       "imageURL": "/blog/images/bidi_jevbench_accuracy_brier.svg"
-    },
-    {
-      "id": "f8144ece9a9d92cec2fa",
-      "title": "SequenceHash: multihashing for the rest of us",
-      "sourceName": "Trail of Bits",
-      "url": "https://blog.trailofbits.com/2026/10/02/sequencehash-multihashing-for-the-rest-of-us/",
-      "publishedAt": "2026-10-02T11:00:00Z",
-      "summary": "Multihashing is one of those cryptographic tasks that’s easy not to think about too much. This is unfortunate, because multihashing is a common stumbling point when cryptographers try to use hashes. As part of our goal to “fix software, not bugs,” Trail of Bits is introducing SequenceHash and its sister function SequenceMAC , a pair of related hash constructions that bring secure multihashing to d",
-      "imageURL": null
-    },
-    {
-      "id": "448ec9701cf56bb449d7",
-      "title": "The Database Is the Product: What Breaks When Memory Devices Scale",
-      "sourceName": "PingCAP / TiDB",
-      "url": "https://www.pingcap.com/?p=35216",
-      "publishedAt": "2026-10-01T20:06:50Z",
-      "summary": "Editor’s note: This post originally appeared on The New Stack and is republished with permission. The original version is available here . Key Takeaways Splitting metadata (MySQL) from content (S3) with no shared transaction boundary pushes consistency problems into the application layer. At around 300 million rows, schema changes required maintenance windows, letting the database dictate the rele",
-      "imageURL": null
     }
   ]
 }
