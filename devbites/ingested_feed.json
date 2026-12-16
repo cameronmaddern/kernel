@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "5b5a97fd8aed472f4f9f",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "publishedAt": "2026-12-16T14:01:07Z",
+      "summary": "A lot can happen in a year, particularly when measured in milliseconds. At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed. The answer is never quite simple. In 2026, the Internet was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XX5C0TG4M506VGWSYYBA3F.png"
+    },
+    {
+      "id": "5f9ed9728d5f8b83c8c7",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "summary": "Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it. OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tokens. But OIDC still leaves two secrets in your application's hands — the OIDC token your platform signs, and the short-lived credential the external service returns. If either token leaks, an attacke",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y4A19P58G7A74QPKAJRWP2.png"
+    },
+    {
+      "id": "02ad8e7066738cfb3523",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "summary": "Somewhere right now, a crawler is asking a website for a page it fetched an hour ago. Nothing on the page has changed, but the crawler has no way to know that without asking. The site’s server builds it again and sends it again, and the crawler receives a copy identical to the one it already had. Tomorrow the crawler may come back and do the same thing. Nobody gains from a request like that. When ",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXT700C6Y8ZSFKMQMM16J.png"
+    },
+    {
+      "id": "17a9e9b17e4c1dd31ac6",
+      "title": "Raising Agents With Nous Research",
+      "sourceName": "Fly.io Blog",
+      "url": "https://fly.io/blog/raising-agents-with-nous-research/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "Sprites 2.0 is the latest update to our computers-for-agents platform. That platform now gives every agent a Sprite, a fast, forkable computer of its own, alongside Fly Machines for services that need to run around the clock and Managed Postgres for the data agents share. We figured the best way to show how this whole thing hooks together would be to look at a customer who’s already using it to bu",
+      "imageURL": "/blog/raising-agents-with-nous-research/assets/hermes-cloud-today.png"
+    },
+    {
+      "id": "7e435f167e720cf535e7",
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and the vibrant support from our community. This release consists of 69 enhancements. Of t",
+      "imageURL": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/k8s-v1.38.svg"
+    },
+    {
       "id": "2ca903797ef5ba5e969e",
       "title": "Isolating, observing and controlling AI agents",
       "sourceName": "Netflix TechBlog",
@@ -964,15 +1009,6 @@
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X91CB1DQF7DRZ96WG5VETW.png"
     },
     {
-      "id": "dee94a929dea9fb9f0b9",
-      "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-      "publishedAt": "2026-11-20T20:00:45Z",
-      "summary": "On November 19, 2026, the security research company depthfirst disclosed phpAfterShell (CVE-2026-126714) , a vulnerability in PHP's default file-based session handler that can lead to remote code execution. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The PHP project fixed it the same day in versions 8.2.36, 8.3.37, 8.4.28, 8.5.13, and 8.6.0. These ",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X76DTFTZ4PHVTH5XWJ37KT.png"
-    },
-    {
       "id": "b10021ddbbd81a1be2d0",
       "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
       "sourceName": "AWS Architecture Blog",
@@ -998,15 +1034,6 @@
       "publishedAt": "2026-11-20T08:40:00Z",
       "summary": "Ryan sits down with Alex Spinelli, Senior Vice President of AI and Developer Platforms at Arm, for a conversation about bringing ML capabilities to edge devices, adapting software tools to meet the unique demands of autonomous agents, and the critical importance of prioritizing functional safety as artificial intelligence transitions into the physical world of robotics.",
       "imageURL": null
-    },
-    {
-      "id": "17fab3637860c9a7ef34",
-      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/nginx2root/",
-      "publishedAt": "2026-11-20T01:58:29Z",
-      "summary": "On November 18, 2026, F5 and nginx.org disclosed ten vulnerabilities in nginx. Five of them, detailed by the Xint research team and published under the name nginx2root , are memory corruption flaws that an unauthenticated attacker can use to crash an nginx worker or, per Xint's research, run commands on the server. Xint also found a Linux kernel bug that turns that foothold into root on the host, ",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7V6N9XSHCT1GMC5KHVYE692.01M7V6NAA3FDH1YV1552W4P5P7.png"
     },
     {
       "id": "49ff5209e579470422e8",
@@ -1052,15 +1079,6 @@
       "publishedAt": "2026-11-19T17:00:00Z",
       "summary": "Evolving an iconic brand for the agentic era Today, Docker is officially launching its new brand, and I’m excited to tell you what it’s all about and why we think now is the time for change. Let’s start with the big picture. We’re living through a transformative moment: for Docker, for developers, for the industry, and quite possibly, for humanity itself. AI is creating possibilities that would ha",
       "imageURL": "https://www.docker.com/app/uploads/2026/11/blog-frame-2320x957.png"
-    },
-    {
-      "id": "32c1e05692d04a88fbfb",
-      "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-      "publishedAt": "2026-11-19T14:00:00Z",
-      "summary": "Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026. Unlike what we saw in other recent elections, attackers focused on gaining access to internal systems and data, rather than kno",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R61QF048WWQ6F9XZ3TXEG9.01M7R61R40AS8MPD7CDPFJVBQG.png"
     },
     {
       "id": "26b77258c1251852a20e",
@@ -1781,24 +1799,6 @@
       "publishedAt": "2026-10-05T18:00:00Z",
       "summary": "Memory is often the first hard limit a Kubernetes cluster hits. Nodes run out of RAM long before they run out of CPU, and the new wave of agentic AI workloads makes this worse. These workloads demand large memory footprints to start up and run untrusted code, then sit idle waiting for the next prompt. That idle but resident memory is expensive, and it caps how many pods a node can hold. This is wh",
       "imageURL": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/node-swap-chart.svg"
-    },
-    {
-      "id": "3abd86735586859d867f",
-      "title": "Compression and concatenation on the web",
-      "sourceName": "Eaton Phil",
-      "url": "http://notes.eatonphil.com/2026-10-04-compression-and-concatenation-on-the-web.html",
-      "publishedAt": "2026-10-04T00:00:00Z",
-      "summary": "This is an external post of mine. Click here if you are not redirected.",
-      "imageURL": null
-    },
-    {
-      "id": "c93a954454e459c13c04",
-      "title": "Strands Decider: Why Not an Encoder?",
-      "sourceName": "Marc Brooker",
-      "url": "http://brooker.co.za/blog/2026/10/04/encoders",
-      "publishedAt": "2026-10-04T00:00:00Z",
-      "summary": "Strands Decider: Why Not an Encoder? Expertise level: exhausted. MathJax = { tex: {inlineMath: [['\\\\(', '\\\\)'], ['$', '$']]} }; As I admitted in my last post , I am very much not an expert model developer. What follows is likely to be, at least partially, inaccurate. I have tried to be careful and quantitative, to partially balance a lack of deep expertise. Since we launched strands-decider-2B las",
-      "imageURL": "/blog/images/bidi_jevbench_accuracy_brier.svg"
     }
   ]
 }
