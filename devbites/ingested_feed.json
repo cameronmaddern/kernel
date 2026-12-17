@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "11becf787e9ee0a31d06",
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "sourceName": "Meta Engineering",
+      "url": "https://engineering.fb.com/?p=25315",
+      "publishedAt": "2026-12-17T00:30:37Z",
+      "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post outlines our motivation for building thes",
+      "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Anonymizing-Unstructured-Data-image-1.png"
+    },
+    {
+      "id": "34c249545b18382e7fa6",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
+      "publishedAt": "2026-12-16T17:31:44Z",
+      "summary": "You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks that. It runs your task and compares the results to what you expect. In this walkthrough, you'll pick a task from your own work, or use our example, and decide what a good result looks like. You'll use",
+      "imageURL": null
+    },
+    {
+      "id": "ee7f535cdfcd555fda36",
+      "title": "The Long Way Back to Industry",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/ac6a1aa221b7",
+      "publishedAt": "2026-12-16T17:17:24Z",
+      "summary": "Most career stories move in one direction. Someone finishes school, enters the workforce, and discovers what the “real world” is like. Mine took a longer route, following Joseph Campbell’s hero’s journey : leaving the ordinary world, crossing into the unknown, enduring six years of trials disguised as graduate education, and eventually returning to where I began, older and wiser. My ordinary world",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*nx6FDQz8HSfe_E_vuRRuGQ.png"
+    },
+    {
       "id": "5b5a97fd8aed472f4f9f",
       "title": "A year in milliseconds: 2026 Radar Year in Review",
       "sourceName": "Cloudflare Blog",
@@ -25,7 +52,7 @@
       "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "publishedAt": "2026-12-16T14:00:00Z",
       "summary": "Somewhere right now, a crawler is asking a website for a page it fetched an hour ago. Nothing on the page has changed, but the crawler has no way to know that without asking. The site’s server builds it again and sends it again, and the crawler receives a copy identical to the one it already had. Tomorrow the crawler may come back and do the same thing. Nobody gains from a request like that. When ",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXT700C6Y8ZSFKMQMM16J.png"
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MA0830F64FT4GD50V0G3RP2V.01MA0830RK6H82HGS7W3FN2D1E.png"
     },
     {
       "id": "17a9e9b17e4c1dd31ac6",
@@ -829,15 +856,6 @@
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg"
     },
     {
-      "id": "587f2c3561d12944aa00",
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-      "publishedAt": "2026-11-30T16:00:00Z",
-      "summary": "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage. Private vulnerability reporting (PVR) supports this coordination, giving security",
-      "imageURL": "https://blog.github.com/wp-content/uploads/2026/11/pvr-adoption-over-time.png"
-    },
-    {
       "id": "65f88e5425c7a4ed0087",
       "title": "Building Correct Systems Software",
       "sourceName": "Marc Brooker",
@@ -1133,15 +1151,6 @@
       "publishedAt": "2026-11-18T18:35:14Z",
       "summary": "Blocking DNS threats at the lookup stage helps you interrupt malware delivery, command-and-control channels, and data exfiltration. Attackers use domain names to reach your network and to move data out of it. With Amazon Route 53 Resolver DNS Firewall (DNS Firewall), you can already filter outbound DNS queries from your Amazon Virtual Private Cloud (Amazon VPC) resources, but keeping domain lists ",
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/13/ARCHBLOG-1774-1.png"
-    },
-    {
-      "id": "9d48c334ebe58b9a8dc5",
-      "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-      "sourceName": "Meta Engineering",
-      "url": "https://engineering.fb.com/?p=25068",
-      "publishedAt": "2026-11-18T17:00:00Z",
-      "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA) , an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we’re sharing how we propagate ranking model improvements like architectural advancements and training optimizations efficiently across a large and diverse fleet of ads ranking",
-      "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/11/Meta-Scaling-Techniques-image-2-3.png"
     },
     {
       "id": "ba6cc7eb4543ca4158e5",
@@ -1790,15 +1799,6 @@
       "publishedAt": "2026-10-06T00:00:00Z",
       "summary": null,
       "imageURL": null
-    },
-    {
-      "id": "ce7097e55616b5f41aea",
-      "title": "Scaling Kubernetes Workloads with Node Swap",
-      "sourceName": "Kubernetes Blog",
-      "url": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/",
-      "publishedAt": "2026-10-05T18:00:00Z",
-      "summary": "Memory is often the first hard limit a Kubernetes cluster hits. Nodes run out of RAM long before they run out of CPU, and the new wave of agentic AI workloads makes this worse. These workloads demand large memory footprints to start up and run untrusted code, then sit idle waiting for the next prompt. That idle but resident memory is expensive, and it caps how many pods a node can hold. This is wh",
-      "imageURL": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/node-swap-chart.svg"
     }
   ]
 }
