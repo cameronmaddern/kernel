@@ -1,13 +1,94 @@
 {
   "articles": [
     {
+      "id": "7a78187eccf5ad45003b",
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "sourceName": "Netflix TechBlog",
+      "url": "https://medium.com/p/8626c8d802f4",
+      "publishedAt": "2026-12-19T11:16:31Z",
+      "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history. For a recommender, that makes findi",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*1M8jOLbOfP4tG3IfWwV1GQ.png"
+    },
+    {
+      "id": "d4cf6d9f914c009c8866",
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "publishedAt": "2026-12-18T18:30:00Z",
+      "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation crea",
+      "imageURL": null
+    },
+    {
+      "id": "976f40470e2426809fab",
+      "title": "Fluid Storage: Branching Postgres at the Block Layer",
+      "sourceName": "Timescale",
+      "url": "https://www.tigerdata.com/blog/fluid-storage-architecture-part2",
+      "publishedAt": "2026-12-18T18:21:24Z",
+      "summary": "Last week, Tiger Data announced Fluid Services , which lets users branch a full, writable copy of a production Postgres database in under a minute, regardless of size. These services run on Fluid Storage, a new disaggregated block storage layer, rather than on a modified database engine. Postgres sees an ordinary block device, and branches share the parent's shards until either side writes. This i",
+      "imageURL": "https://assets.tigerdata.com/blog/2026/12/Fluid-Storage-part02-shard-map.png"
+    },
+    {
+      "id": "26f2a372fbab81606f20",
+      "title": "What we shipped on Docker Hub in 2026",
+      "sourceName": "Docker Blog",
+      "url": "https://www.docker.com/?p=96883",
+      "publishedAt": "2026-12-18T17:00:00Z",
+      "summary": "Docker Hub is the world’s largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building software. They can now make many of the decisions developers have traditionally made themselves, from choo",
+      "imageURL": null
+    },
+    {
+      "id": "60f468f820b84ff8a677",
+      "title": "Observing BGP during an RPKI outage",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "publishedAt": "2026-12-18T16:45:08Z",
+      "summary": "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre). On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s R",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5051ZK2Z7HG3N0AJFVK868.png"
+    },
+    {
+      "id": "02c589672dcadd2a78b3",
+      "title": "Prompts aren't guardrails: securing AI agents at the API layer",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+      "publishedAt": "2026-12-18T16:25:42Z",
+      "summary": null,
+      "imageURL": null
+    },
+    {
+      "id": "96d8fd6e588e43546dda",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "summary": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be beneficial to set up custom CodeQL queries. CodeQL finds vulnerabilities by taking the source code of a project, parsing that",
+      "imageURL": null
+    },
+    {
+      "id": "279128f522edfc29db86",
+      "title": "Understanding evals, Part 1: Machine learning evaluation",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/",
+      "publishedAt": "2026-12-18T15:02:28Z",
+      "summary": null,
+      "imageURL": null
+    },
+    {
       "id": "8816ac810420e593aba5",
       "title": "Harnessing the cache to make your favorite AI faster",
       "sourceName": "Stack Overflow Blog",
       "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
       "publishedAt": "2026-12-18T08:40:00Z",
-      "summary": "In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Phil Taye, members of the technical staff on the OpenAI inference team, about preserving prompt cache immutability and code mode in agent harnesses, balancing multi-layer KV caching and load balancing across the inference stack, and having models help optimize their own kernels and ",
+      "summary": "In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Philippe Tillet, members of the technical staff on the OpenAI inference team, about preserving prompt cache immutability and code mode in agent harnesses, balancing multi-layer KV caching and load balancing across the inference stack, and having models help optimize their own kernel",
       "imageURL": null
+    },
+    {
+      "id": "aee209b1bdd62dddacc7",
+      "title": "Store and protect payment credentials with Stripe Vault",
+      "sourceName": "Stripe Blog",
+      "url": "https://stripe.com/blog/introducing-stripe-vault",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "Stripe has run a vault for over a decade, helping you reduce the PCI burden by keeping sensitive card credentials in Stripe. Today, we’re introducing Stripe Vault for every transaction, human or agentic, whether you process on Stripe or elsewhere.",
+      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/3kkPsPjoi6oR3daNSHSIoA/f065f378e4ae9f25478076e38295201e/index-vault-blog-flow-v2--1250x1250.png"
     },
     {
       "id": "9df1b80a461cb03fb13b",
@@ -370,15 +451,6 @@
       "imageURL": null
     },
     {
-      "id": "1ed20d65a9822e036a1b",
-      "title": "Fluid Storage: The Architecture Behind Fluid Services",
-      "sourceName": "Timescale",
-      "url": "https://www.tigerdata.com/blog/fluid-storage-architecture-part1",
-      "publishedAt": "2026-12-10T14:30:36Z",
-      "summary": "This week we introduced Fluid Services , high-performance production Postgres databases with branching. With a Fluid service you can branch a multi-terabyte database in under a minute. Most of that time is spinning up Postgres, not copying data. On Scale and Enterprise plans, you can also adjust IOPS (input/output operations per second) within your compute size’s supported range, with no cooldown ",
-      "imageURL": "https://assets.tigerdata.com/blog/2026/12/image-2.png"
-    },
-    {
       "id": "09251f44e10f051b1d78",
       "title": "What we learned from scaling Git to 40 million repos in 3 months",
       "sourceName": "Cloudflare Blog",
@@ -424,15 +496,6 @@
       "imageURL": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
     },
     {
-      "id": "cf2fc399bf39539375f5",
-      "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
-      "sourceName": "Stripe Blog",
-      "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "summary": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5zGvou6yk2UyuBtYRdDKAy/d4e894a50b9e0f673355874e7a87b0d2/Index.png"
-    },
-    {
       "id": "e1232047b479e722bd9d",
       "title": "Launch and grow your business faster with Stripe in Claude Duet",
       "sourceName": "Stripe Blog",
@@ -440,6 +503,15 @@
       "publishedAt": "2026-12-10T00:00:00Z",
       "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
       "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5PuFziasclXj5Khyhc9wae/3b4360f7c0b89e83381030c14db2b1d5/10-index.jpg"
+    },
+    {
+      "id": "cf2fc399bf39539375f5",
+      "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+      "sourceName": "Stripe Blog",
+      "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
+      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/5zGvou6yk2UyuBtYRdDKAy/d4e894a50b9e0f673355874e7a87b0d2/Index.png"
     },
     {
       "id": "32b44e32a74b825cc315",
@@ -802,15 +874,6 @@
       "imageURL": null
     },
     {
-      "id": "4fd6d17e781882081fe2",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-      "publishedAt": "2026-12-02T18:30:34Z",
-      "summary": "Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure? AI agents are accelerating software development, but they can also unintentionally introduce vulnerable code, expose secrets, or suggest nonexistent dependencies. As AI-generated code scales across repositor",
-      "imageURL": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png"
-    },
-    {
       "id": "867827ac752e2ad9a12d",
       "title": "Closing the knowledge loop",
       "sourceName": "Stack Overflow Blog",
@@ -1090,15 +1153,6 @@
       "imageURL": null
     },
     {
-      "id": "c851a250df92def96949",
-      "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-      "publishedAt": "2026-11-20T20:24:38Z",
-      "summary": "On November 19, 2026, the Ruby team disclosed ruby2shell ( CVE-2026-132825 ), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and says it is aware of proofs of concept that achieve remote code execution in some scenarios. Fixes shipped in Ruby 3.3.14, 3.4.13, and 4.0.10 . The reach is wide. Veria Labs reports that Ruby on Rails and classic-style Sin",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X91CB1DQF7DRZ96WG5VETW.png"
-    },
-    {
       "id": "b10021ddbbd81a1be2d0",
       "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
       "sourceName": "AWS Architecture Blog",
@@ -1160,33 +1214,6 @@
       "publishedAt": "2026-11-19T17:38:08Z",
       "summary": "OpenJDK and Oracle disclosed Java4Shell (CVE-2026-114938) on November 17, and NGINX released fixes for two HTTP/2 flaws the next day. Docker began publishing fixed images for both in the Docker Hardened Images (DHI) catalog starting that same day. What we know about Java4Shell is that it’s a memory-corruption bug in the Java runtime that can let an attacker with no credentials run code inside a Ja",
       "imageURL": null
-    },
-    {
-      "id": "e686348412519bd5ff5c",
-      "title": "Meet the New Docker: Built to Run on Trust",
-      "sourceName": "Docker Blog",
-      "url": "https://www.docker.com/?p=96224",
-      "publishedAt": "2026-11-19T17:00:00Z",
-      "summary": "Evolving an iconic brand for the agentic era Today, Docker is officially launching its new brand, and I’m excited to tell you what it’s all about and why we think now is the time for change. Let’s start with the big picture. We’re living through a transformative moment: for Docker, for developers, for the industry, and quite possibly, for humanity itself. AI is creating possibilities that would ha",
-      "imageURL": "https://www.docker.com/app/uploads/2026/11/blog-frame-2320x957.png"
-    },
-    {
-      "id": "26b77258c1251852a20e",
-      "title": "Chaos, then control: the maturity model most AI rollouts skip over",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/19/chaos-then-control/",
-      "publishedAt": "2026-11-19T08:40:00Z",
-      "summary": "Every engineering org has rolled out AI coding tools by now, but far fewer have actually seen the outcomes they were hoping for.",
-      "imageURL": null
-    },
-    {
-      "id": "73764be2fc570728a547",
-      "title": "Give your agents controlled access to analyze your data and move funds",
-      "sourceName": "Stripe Blog",
-      "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-      "publishedAt": "2026-11-19T00:00:00Z",
-      "summary": "Stripe Treasury now lets agents transfer funds, convert currencies, and pay vendors within limits you set. Give agents the access they need to help run your business, with customizable controls and human approvals.",
-      "imageURL": "https://images.ctfassets.net/fzn2n1nzq965/10A3T8HQCDd7rLV6grrGb1/b0d613db23d292c18597f389b7ec44cd/index-image.png"
     },
     {
       "id": "52747d66570d479e030d",
@@ -1268,15 +1295,6 @@
       "publishedAt": "2026-11-17T14:27:11Z",
       "summary": "At Lyft, we want to ensure everyone on the Lyft platform is supported by smart, fair tools to improve their experience. This is the guiding principle behind Smooth Cruiser, our feature that provides Drivers with insights into their driving behavior. For a tool like this to truly help Drivers make informed decisions for themselves, it must excel in two areas: real-world scoring and increased transp",
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*js6trdJf6oOQgmCNP7XqGw.jpeg"
-    },
-    {
-      "id": "70254dc0345bb0d74268",
-      "title": "The pioneering coding tricks that built Doom and Quake",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/17/coding-tricks-that-built-doom-and-quake/",
-      "publishedAt": "2026-11-17T08:40:00Z",
-      "summary": "Ryan chats with John Romero, creator of the WAD file and the video game Doom, about the self-modifying code and blitting techniques that made Wolfenstein run so fast on early PCs, the mod-friendly architecture that turned Doom into a cultural phenomenon, and why the raw creative problem-solving of Quake proves that human ideas will always beat AI coding agents.",
-      "imageURL": null
     },
     {
       "id": "6855a53491ff6cc00aed",
@@ -1648,15 +1666,6 @@
       "imageURL": null
     },
     {
-      "id": "a77cbb96ed3e290b874b",
-      "title": "Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes",
-      "sourceName": "Netflix TechBlog",
-      "url": "https://medium.com/p/9474f2fd4f90",
-      "publishedAt": "2026-10-23T18:32:51Z",
-      "summary": "By Roberto Perez Alcolea , Java Platform Team Quasar connects a proposed API change with observed references in consumer repositories, giving the producer evidence for a release decision At Netflix, shared Java libraries support applications developed across a large, independently evolving repository ecosystem. A library change begins in one repository, but its impact can reach many others. Produc",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*K06WZmnRhhXBboIskWb8qg.png"
-    },
-    {
       "id": "d33515ad49ba21effc20",
       "title": "Feng Shui for Robots: The Fly MCP Server",
       "sourceName": "Fly.io Blog",
@@ -1790,15 +1799,6 @@
       "publishedAt": "2026-10-06T18:00:00Z",
       "summary": "In Linux, cgroups (control groups) are a kernel feature used for managing system resources. Kubernetes uses cgroups to allocate resources like CPU and memory to containers, ensuring that applications run smoothly without interfering with each other. With the release of Kubernetes v1.31, support for v1 cgroup management moved into maintenance mode . Support for v2 cgroup management has been stable ",
       "imageURL": null
-    },
-    {
-      "id": "20b7065275ccb54206af",
-      "title": "Beyond synthetic testing: Capturing and replaying real database workloads at Airbnb",
-      "sourceName": "Airbnb Engineering (Medium)",
-      "url": "https://medium.com/p/cea7ee9b1ab2",
-      "publishedAt": "2026-10-06T17:01:04Z",
-      "summary": "How we capture real production database traffic at Airbnb and replay it offline to load-test, plan capacity, and de-risk upgrades. By: Zuofei Wang , Erluo Li Introduction At Airbnb, MySQL-compatible databases are a critical backbone of our online database infrastructure: a fleet of hundreds of clusters supporting thousands of use cases at millions of queries per second (QPS). Operating databases a",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*iYpaqy9OLoB92atnd-0cEA.png"
     }
   ]
 }
