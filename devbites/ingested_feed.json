@@ -1,6 +1,60 @@
 {
   "articles": [
     {
+      "id": "e1ac2f73eb91cd742105",
+      "title": "Introducing global rate limiting",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "summary": "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage. Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency. Th",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png"
+    },
+    {
+      "id": "8b8db8e322ec4895abd6",
+      "title": "Time series vs. deep learning: how Lyft picks models for real-time forecasts",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/79ffa5239709",
+      "publishedAt": "2026-12-21T01:27:12Z",
+      "summary": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives. Lyft’s pricing and driver incentives depend on forecasts of what the marketplace will look like in the next few minutes. Picking the right kind of model for those forecasts is a real tradeoff. Josh weighed the options with host Demetrios Brin",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*UGtJm0s7QumeMSv6Dclb3g.png"
+    },
+    {
+      "id": "c9e9271067c3fc7c3815",
+      "title": "Every minute counts: inside Lyft’s real-time ML feature pipeline",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/521922ab7c57",
+      "publishedAt": "2026-12-21T01:26:00Z",
+      "summary": "Senior Staff Software Engineer Rakesh Kumar walks through how Lyft keeps marketplace data fresh to the minute for its ML models. Pricing, ETAs and matching all depend on what is happening in the marketplace right now. Data that is even a few minutes old can lead to worse decisions. Rakesh walked through how Lyft keeps up with host Demetrios Brinkmann. 🎧 Listen to the episode on MLOps Community (ai",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*VS6OexftaZ1BqCTW3HXhxQ.png"
+    },
+    {
+      "id": "7654fab3f8afd1e398e6",
+      "title": "Inside Lyft’s Driver team: data science where time and place are everything",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/bf431e5470c9",
+      "publishedAt": "2026-12-21T01:24:26Z",
+      "summary": "Data science manager Desmond Chan talks candidly about building data products when location and time are at the center of everything. Every Lyft ride happens at a specific place and a specific time. That makes the data behind the driver experience hard to work with, and it shapes how the team is built. Desmond talked through how the team works with host Kristen Kehrer. 🎧 Watch the episode on Maven",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*1cX0_0yekjBjEdYa-Y-5lw.png"
+    },
+    {
+      "id": "7a86d9e2978d17e48633",
+      "title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/6bd3125410b6",
+      "publishedAt": "2026-12-21T01:18:59Z",
+      "summary": "ML Engineer Akshay Sharma and Staff Applied Scientist Nick Ung explain how Lyft lets non-engineers build customer-facing AI agents safely. The people who understand customer problems best are often support and product experts, not engineers. Lyft built a platform so they can create the AI agents that help customers, while engineers supply the tools, guardrails and testing behind them. Akshay and N",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*Uxz5acBnOlASpPJsZE7UyA.png"
+    },
+    {
+      "id": "4910c6e505ef11459d87",
+      "title": "How Lyft turns sparse data into accurate pricing for every ride",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/930724add57a",
+      "publishedAt": "2026-12-21T01:00:19Z",
+      "summary": "Senior Applied Scientist Alban Zammit explains how Lyft predicts demand for very specific places and times, and how that keeps drivers out of the “wild goose chase.” When Lyft’s pricing model misjudges how many riders will request in one spot, drivers get pulled from farther away, riders cancel, and the drivers who did come end up chasing a moving target. Alban walked through how his team avoids t",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*-2r4QG5WyXF5rRLXjqos_g.png"
+    },
+    {
       "id": "7a78187eccf5ad45003b",
       "title": "Generative Recommendation at Netflix with Semantic IDs",
       "sourceName": "Netflix TechBlog",
@@ -1117,15 +1171,6 @@
       "imageURL": null
     },
     {
-      "id": "6c9e35ea9179d576f37e",
-      "title": "Probing DNS at Cloudflare",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-      "publishedAt": "2026-11-23T14:00:00Z",
-      "summary": "Imagine this: you’ve just pushed a release. All the unit tests passed and your dashboards are green. You sit back to relax but then suddenly your phone starts blowing up: prod is broken. This is something the Cloudflare DNS team has experienced firsthand. In one rollout of the service that publishes DNS records to our edge, a scheduling bug let some record changes sit unpublished for hours. The se",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M7XNSAD6F3PP947NHEMWKBFV.png"
-    },
-    {
       "id": "4e201812e638574988fc",
       "title": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
       "sourceName": "Stripe Blog",
@@ -1754,51 +1799,6 @@
       "publishedAt": "2026-10-14T11:00:00Z",
       "summary": "I tested 25 of the most popular package managers to check whether they detect a compromised package repository injecting malicious code into legitimate packages. This code integrity problem could be solved using cryptographic hashes or signatures, but many package managers are still vulnerable to this threat. Of the 25 package managers reviewed 1 , fewer than half used lockfiles that checked for t",
       "imageURL": "https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/package-manager-integrity-banner-figure-1_hu_c095267cc912b4da.webp"
-    },
-    {
-      "id": "6afaa325dedd2af9f7c4",
-      "title": "Has AI tells",
-      "sourceName": "Eaton Phil",
-      "url": "http://notes.eatonphil.com/2026-10-14-has-ai-tells.html",
-      "publishedAt": "2026-10-14T00:00:00Z",
-      "summary": "This is an external post of mine. Click here if you are not redirected.",
-      "imageURL": null
-    },
-    {
-      "id": "06d3d32ab631321020d0",
-      "title": "CASTLE: training natural language search before the first real query",
-      "sourceName": "Airbnb Engineering (Medium)",
-      "url": "https://medium.com/p/3818ef8b4828",
-      "publishedAt": "2026-10-13T17:01:02Z",
-      "summary": "How we addressed the cold-start problem for Airbnb’s natural language search by jointly generating synthetic training data — queries and relevance labels — from de-identified booking and search signals. By : Wendy Ran Wei , Hao Li , Weiwei Guo , Xiaowei Liu , Xueyin Chen , Chun How Tan , Malay Haldar , Soumyadip Banerjee , Kedar Bellare , Huiji Gao , Sanjeev Katariya , and Stephanie Moyerman Intro",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*EsZaupfNPaIk04Xh5whb5A.jpeg"
-    },
-    {
-      "id": "ab721634e173bff1d5bd",
-      "title": "Persistent AI Agent Memory Explained: How Agents Remember Across Sessions",
-      "sourceName": "PingCAP / TiDB",
-      "url": "https://www.pingcap.com/?p=35376",
-      "publishedAt": "2026-10-08T16:06:08Z",
-      "summary": "Key Takeaways Persistent agent memory is an external storage layer, not a bigger context window. Agents need episodic, semantic, and procedural memory, kept current by a capture-to-update loop. Claude Code, Codex, and Dify can share one durable state layer. Vector search alone is not enough. Production memory needs scope, metadata, and consistency. A coding agent that forgets your architecture dec",
-      "imageURL": null
-    },
-    {
-      "id": "73fe060dcd6b4b3423cc",
-      "title": "Deepthi Sigireddi from Supabase",
-      "sourceName": "Eaton Phil",
-      "url": "http://notes.eatonphil.com/2026-10-08-deepthi-sigireddi-from-supabase.html",
-      "publishedAt": "2026-10-08T00:00:00Z",
-      "summary": "This is an external post of mine. Click here if you are not redirected.",
-      "imageURL": null
-    },
-    {
-      "id": "a5ffcf8d373c735182ae",
-      "title": "The Shift to cgroup v2 in Kubernetes: What You Need to Know",
-      "sourceName": "Kubernetes Blog",
-      "url": "https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/",
-      "publishedAt": "2026-10-06T18:00:00Z",
-      "summary": "In Linux, cgroups (control groups) are a kernel feature used for managing system resources. Kubernetes uses cgroups to allocate resources like CPU and memory to containers, ensuring that applications run smoothly without interfering with each other. With the release of Kubernetes v1.31, support for v1 cgroup management moved into maintenance mode . Support for v2 cgroup management has been stable ",
-      "imageURL": null
     }
   ]
 }
