@@ -1,6 +1,141 @@
 {
   "articles": [
     {
+      "id": "d01216ade4a6b5c80bb5",
+      "title": "Escaping the Lean web editor's sandbox",
+      "sourceName": "Trail of Bits",
+      "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubbl",
+      "imageURL": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_figure1_hu_1633e4f758351c86.webp"
+    },
+    {
+      "id": "9e502acbaf32b0a9376a",
+      "title": "When simple beats optimal: how Lyft designs its airport marketplace",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/7cde95d9e4bb",
+      "publishedAt": "2026-12-22T07:40:38Z",
+      "summary": "Staff Data Scientist Arman Jabbari talks about when a simpler solution beats the mathematically best one. Airports are one of the most demanding parts of a rideshare marketplace. Rider and driver experiences have to stay in balance, and every matching choice involves a tradeoff. Arman, who leads Lyft’s airport marketplaces, shared how he decides between the two in this DataTalks.Club session. 🎧 Wa",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*pKYr4ebBpy-ZGgs6E4waQQ.png"
+    },
+    {
+      "id": "2297016edc4ff6f5faa4",
+      "title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/8969771ce6a8",
+      "publishedAt": "2026-12-22T07:38:42Z",
+      "summary": "Software engineers Konstantin Gizdarski and Jonas Timmermann explain how Lyft takes reinforcement learning from idea to production. Advanced techniques like reinforcement learning and contextual bandits sound great in a paper. Making them work in a live business is a different problem. Konstantin and Jonas talked through how Lyft does it with hosts Ben Wilson and Michael Berk. 🎧 Listen to the epis",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*HB-zkzQO-AuoNbXoxZPhBQ.png"
+    },
+    {
+      "id": "3672cd1121d4b9538659",
+      "title": "What it takes to ship ETA models that 30 Lyft services depend on",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/0d0dfe230422",
+      "publishedAt": "2026-12-22T07:36:58Z",
+      "summary": "Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on. Every Lyft ride starts with an ETA. Pricing, driver matching and the arrival time riders see all depend on it, so a model change has to be accurate and reliable before it ships. Deeksha and Michael talked through how the team gets there with hosts Michael Berk a",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*4Flk0_Z9D_Hgvlagkqvdaw.png"
+    },
+    {
+      "id": "b75b4f1cf965281093f6",
+      "title": "From your ETA to your price: the machine learning behind every Lyft ride",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/b0d2f924a224",
+      "publishedAt": "2026-12-22T07:31:47Z",
+      "summary": "ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app. When you request a Lyft, several ML models are already working: estimating when your driver will arrive, routing the trip and setting the price. Rachita walked through how they fit together with DataCamp’s Adel Nehme. 🎧 Listen to the episode on DataFramed (aired Nov 4, 20",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*ShKIzynzVA6vvHEcW5HPhg.png"
+    },
+    {
+      "id": "bc43445451f35d07d7a1",
+      "title": "Can physics fix your LLM's hallucinations?",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
+      "publishedAt": "2026-12-22T05:40:00Z",
+      "summary": "Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a physics-based learning state for AI models.",
+      "imageURL": null
+    },
+    {
+      "id": "a535e56b72115ad75478",
+      "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+      "sourceName": "Docker Blog",
+      "url": "https://www.docker.com/?p=96951",
+      "publishedAt": "2026-12-21T21:04:02Z",
+      "summary": "You get the most from Claude Code when you’re able to just hand it a task and walk away. To do that safely, you need a sandbox for Claude Code that contains the whole session: every shell command, file write, and call. A microVM does that. With its own kernel, there’s deeper isolation between the agent session and your laptop. Docker Sandboxes gives you one optimized for agent isolation in a coupl",
+      "imageURL": null
+    },
+    {
+      "id": "9413cbfbe706bb85e479",
+      "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+      "sourceName": "Docker Blog",
+      "url": "https://www.docker.com/?p=96948",
+      "publishedAt": "2026-12-21T20:43:27Z",
+      "summary": "Developers don’t work on just one surface. Their sandboxing options shouldn’t either. Developers are increasingly on both surfaces, riffing with agents locally and sending long-running background jobs to the cloud. That’s why Docker Sandboxes runs the same microVM in both places. Here’s how we split them and how you can split work across surfaces. KEY TAKEAWAYS Inner-loop agent work (riffing with ",
+      "imageURL": null
+    },
+    {
+      "id": "e669418c5b4349ccea2c",
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "publishedAt": "2026-12-21T18:30:00Z",
+      "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement ",
+      "imageURL": null
+    },
+    {
+      "id": "1cbfbcf9b08640031985",
+      "title": "Building a Real-Time Ads Entity Graph",
+      "sourceName": "Netflix TechBlog",
+      "url": "https://medium.com/p/68e747e53371",
+      "publishedAt": "2026-12-21T18:20:37Z",
+      "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png"
+    },
+    {
+      "id": "34ed5274a407d819c05a",
+      "title": "Highlights from Git 2.98",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/highlights-from-git-2-98",
+      "publishedAt": "2026-12-21T17:30:16Z",
+      "summary": "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next feature release is 2.98. The project skipped the intervening version numbers on purpose. Why 2.98? Jumpi",
+      "imageURL": null
+    },
+    {
+      "id": "4bcafcdd0ccab6abf475",
+      "title": "So Your Agent Is Testing Its Own Assumptions",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+      "publishedAt": "2026-12-21T17:17:53Z",
+      "summary": null,
+      "imageURL": null
+    },
+    {
+      "id": "adcde6db8230ebdabd62",
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "sourceName": "Meta Engineering",
+      "url": "https://engineering.fb.com/?p=25392",
+      "publishedAt": "2026-12-21T17:00:08Z",
+      "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan to complete our planned mitigat",
+      "imageURL": null
+    },
+    {
+      "id": "fbc063b03074b0545c3a",
+      "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
+      "publishedAt": "2026-12-21T16:07:31Z",
+      "summary": "Before the new results drop, let's see what previous years looked like.",
+      "imageURL": null
+    },
+    {
+      "id": "452ea2744bb0dc1f13f2",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
+      "publishedAt": "2026-12-21T16:00:00Z",
+      "summary": "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review. I like the line Laura drew. She handed off the setup a",
+      "imageURL": null
+    },
+    {
       "id": "e1ac2f73eb91cd742105",
       "title": "Introducing global rate limiting",
       "sourceName": "Cloudflare Blog",
@@ -388,15 +523,6 @@
       "imageURL": null
     },
     {
-      "id": "db959f296099f78bb5eb",
-      "title": "Meet the Builder: Introducing the Applied Scientist Role at Lyft Data Science",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/75ff9f136024",
-      "publishedAt": "2026-12-14T15:43:16Z",
-      "summary": "Written by Maria Rice and Hao Yi Ong If you’ve read our earlier post on interviewing with Lyft Data Science , you know scientists at Lyft have traditionally fallen into two archetypes: Decisions and Algorithms. Today we’re excited to introduce a third member of the family: the Applied Scientist ! This post covers what the role is, how it differs from our other tracks, and what to expect if you dec",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*2ozOuCl004Xb6KxzCswvQQ.jpeg"
-    },
-    {
       "id": "98404f0d39d690f39493",
       "title": "Programmable Flow Protection is now generally available",
       "sourceName": "Cloudflare Blog",
@@ -667,15 +793,6 @@
       "imageURL": "https://static.pingcap.com/files/2026/12/09000324/Unknown-1024x544.png"
     },
     {
-      "id": "168d37ec3ac8350387b0",
-      "title": "Secure your repository in two minutes with gh secure",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
-      "publishedAt": "2026-12-08T20:06:26Z",
-      "summary": "Maintainers care about security, but we hear again and again they often aren’t sure where to get started. You shouldn’t need a tour of repository settings to turn on basic security protections. gh secure , a free GitHub CLI extension from the GitHub Security Lab, checks what’s enabled and helps you configure what’s missing. Getting started With administrator access to a public repository, you can ",
-      "imageURL": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/image-gh-secure-features.png"
-    },
-    {
       "id": "70b5f85577803d02bb3d",
       "title": "Making sites using Cloudflare easier to find",
       "sourceName": "Cloudflare Blog",
@@ -811,15 +928,6 @@
       "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents-figure-1.png"
     },
     {
-      "id": "bfb02061effd3d93eddb",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "publishedAt": "2026-12-07T16:54:29Z",
-      "summary": "An hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call to the most capable model and you overpay for the routine ones. Send every call to an efficient model and the hard ones may fail. The engineering problem is telling them apart, turn by turn, without the decision costing",
-      "imageURL": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
-    },
-    {
       "id": "b218e0c78e61b75c66bd",
       "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
       "sourceName": "AWS Architecture Blog",
@@ -935,15 +1043,6 @@
       "publishedAt": "2026-12-02T18:19:00Z",
       "summary": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.",
       "imageURL": null
-    },
-    {
-      "id": "339e8bc1f3794bdd34b0",
-      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
-      "sourceName": "Meta Engineering",
-      "url": "https://engineering.fb.com/?p=25140",
-      "publishedAt": "2026-12-02T18:00:15Z",
-      "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly simple: Where you change the input matters, not just how much of it ",
-      "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/12/Using-AI-to-Expand-the-Cryptanalytic-Frontiers-of-AGEIS-128L-image-1.jpg"
     },
     {
       "id": "3b737076aa85219aa26e",
@@ -1072,15 +1171,6 @@
       "imageURL": null
     },
     {
-      "id": "6583d156c216aa0e358c",
-      "title": "Prove your AI agent guardrails work",
-      "sourceName": "Docker Blog",
-      "url": "https://www.docker.com/?p=96403",
-      "publishedAt": "2026-11-25T16:57:00Z",
-      "summary": "You ask a coding agent to clean up one repository. If it has broad permissions, it may also reach your home directory, use your development credentials, and send requests to services you never approved. That gap between the task and the access you grant can turn a routine coding session into a data leak or lost work. In Sandboxing Claude and MCP , Hrittik walked through running Claude Code and an ",
-      "imageURL": "https://www.docker.com/app/uploads/2026/11/Figure1.png"
-    },
-    {
       "id": "615a9f952e413040560d",
       "title": "When AI Writes the Code, What Counts as Evidence?",
       "sourceName": "Stack Overflow Blog",
@@ -1132,15 +1222,6 @@
       "url": "https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment/",
       "publishedAt": "2026-11-24T15:52:06Z",
       "summary": null,
-      "imageURL": null
-    },
-    {
-      "id": "b904a908f286c227b3dd",
-      "title": "Agent swarms need more than a message board",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/24/agent-swarms-need-more-than-a-message-board/",
-      "publishedAt": "2026-11-24T08:40:00Z",
-      "summary": "Agent swarms are really distributed systems problems in disguise.",
       "imageURL": null
     },
     {
@@ -1207,24 +1288,6 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/19/archblog-1627-bee_arch_final.png"
     },
     {
-      "id": "0278842e657c2248503f",
-      "title": "Dispatches from O'Reilly: Inside a software factory",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/20/dispatches-from-o-reilly-inside-a-software-factory/",
-      "publishedAt": "2026-11-20T17:18:38Z",
-      "summary": "Go from vibe coding to generating clean, maintainable code.",
-      "imageURL": null
-    },
-    {
-      "id": "d622f480a30c9036af00",
-      "title": "Trying to get our Arms around AI efficiency",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/20/trying-to-get-our-arms-around-ai-efficiency/",
-      "publishedAt": "2026-11-20T08:40:00Z",
-      "summary": "Ryan sits down with Alex Spinelli, Senior Vice President of AI and Developer Platforms at Arm, for a conversation about bringing ML capabilities to edge devices, adapting software tools to meet the unique demands of autonomous agents, and the critical importance of prioritizing functional safety as artificial intelligence transitions into the physical world of robotics.",
-      "imageURL": null
-    },
-    {
       "id": "49ff5209e579470422e8",
       "title": "AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS",
       "sourceName": "AWS Architecture Blog",
@@ -1250,15 +1313,6 @@
       "publishedAt": "2026-11-19T23:07:30Z",
       "summary": "Are you an integration architect, platform lead, or engineering manager spending a considerable amount on middleware licenses only to move data between systems? This post shows how Country Road Group replaced that middleware with a pattern-driven integration solution on AWS. Enterprise integration solutions like BizTalk, MuleSoft, TIBCO and Boomi solved the right problem when they emerged. But the",
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/17/ARCHBLOG-1635-1-1.png"
-    },
-    {
-      "id": "2fdbc18cc4c60869951e",
-      "title": "Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images",
-      "sourceName": "Docker Blog",
-      "url": "https://www.docker.com/?p=96314",
-      "publishedAt": "2026-11-19T17:38:08Z",
-      "summary": "OpenJDK and Oracle disclosed Java4Shell (CVE-2026-114938) on November 17, and NGINX released fixes for two HTTP/2 flaws the next day. Docker began publishing fixed images for both in the Docker Hardened Images (DHI) catalog starting that same day. What we know about Java4Shell is that it’s a memory-corruption bug in the Java runtime that can let an attacker with no credentials run code inside a Ja",
-      "imageURL": null
     },
     {
       "id": "52747d66570d479e030d",
@@ -1331,15 +1385,6 @@
       "publishedAt": "2026-11-17T16:03:22Z",
       "summary": "In this post, we discuss how Rakbank retail digital banking platform ingests approximately 150 GB a day of telemetry across a cross-account, Multi-Availability Zone (Multi-AZ) Amazon OpenSearch Service design, with hot/warm/cold tiering, 7-year compliance retention backed by Amazon Simple Storage Service (Amazon S3), and approximately 55 percent cost savings over an all-hot cluster. Context and wo",
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1730-1.jpg"
-    },
-    {
-      "id": "d1a5244f7aa1b7ce1537",
-      "title": "Smooth Cruiser at Lyft: Built for Safety and Transparency",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/b6a461e16f2a",
-      "publishedAt": "2026-11-17T14:27:11Z",
-      "summary": "At Lyft, we want to ensure everyone on the Lyft platform is supported by smart, fair tools to improve their experience. This is the guiding principle behind Smooth Cruiser, our feature that provides Drivers with insights into their driving behavior. For a tool like this to truly help Drivers make informed decisions for themselves, it must excel in two areas: real-world scoring and increased transp",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*js6trdJf6oOQgmCNP7XqGw.jpeg"
     },
     {
       "id": "6855a53491ff6cc00aed",
@@ -1441,15 +1486,6 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1607-1.png"
     },
     {
-      "id": "f91c8aa8c10d3faef9bf",
-      "title": "Beyond Test Cards: A Fake Payment Provider for Testing at Scale",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/c69dddadb115",
-      "publishedAt": "2026-11-10T20:55:40Z",
-      "summary": "Image generated with Google Gemini, 2026 Written by Savelii Kolesnikov , Jay Patel , and Ivanna Sivak Background Lyft processes billions in payments annually, and that volume continues to grow. Agentic coding has drastically accelerated feature development, but it raises the stakes for the one phase that cannot be rushed: ensuring the highest standards of reliability and correctness in critical pa",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*EV9F9SVDWLCKZJ_hghiIRg.jpeg"
-    },
-    {
       "id": "d51a86d5db46114aef8e",
       "title": "How Vector Search Works Inside TiDB for AI Applications",
       "sourceName": "PingCAP / TiDB",
@@ -1466,15 +1502,6 @@
       "publishedAt": "2026-11-10T18:01:02Z",
       "summary": "Durable workflows, running inside your service with no separate orchestration cluster. By : Ricardo Gamba , Andriy Sergiyenko Skipper , an embedded workflow engine used in production by teams all across Airbnb, is now available to the open source community. Skipper lets you express multi-step business processes as Java or Kotlin classes, persist their progress, and recover from crashes and transie",
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*iN_UiC2_U7flSb9jddr8tQ.png"
-    },
-    {
-      "id": "9a77f7622af5d431fbe7",
-      "title": "Hiring Junior Engineers",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/1edc53e0fd5f",
-      "publishedAt": "2026-11-10T17:08:06Z",
-      "summary": "Several people have asked me what the qualifications are for junior software engineers to be hired these days. This level is often referred to as “new grad,” but people with lots of different backgrounds, not just recent university graduates, can use the entry-level software engineering role as their first job in big tech. For example, in my early career I worked as a generalist in nonprofit after",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*i9VQTg4Bhru37QSCKqffeQ.png"
     },
     {
       "id": "5b61b1f22b8fd6f99d99",
@@ -1684,15 +1711,6 @@
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*2TSVpCdPYj4fMMlFPuheCg.png"
     },
     {
-      "id": "c20085d9ad41ded7c3fd",
-      "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
-      "sourceName": "Netflix TechBlog",
-      "url": "https://medium.com/p/2e6b42810f49",
-      "publishedAt": "2026-10-26T16:01:02Z",
-      "summary": "Serdar Cellat , Yuchen Xie , Bernadette Marcu , Blaid Burgess , Cody Jarrett , Carlos Pereira , Qing Shi , Samuel Carvajal , Manuel Pamplona , Dorothy Jung , Feiko Ritsema , Benjamin Klein , Alex Woo , Eugene Lok , Anna Pulido , Rebecka Swe , Sanford Holsapple , Ranjith Kumar Shetty Introduction Clips in the Netflix mobile app. At Netflix, a crucial part of our mission is ensuring our content look",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*4BdXCRIW5WXopLnt2qOBmg.jpeg"
-    },
-    {
       "id": "3245c6d1cddb484c4d82",
       "title": "Open and closed loop benchmarking",
       "sourceName": "Eaton Phil",
@@ -1781,24 +1799,6 @@
       "publishedAt": "2026-10-15T15:00:00Z",
       "summary": "Key Takeaways TiDB Cloud Premium is announced for general availability, with customer availability in November 2026. BYOC and TiDB Cloud Filesystem enter public preview: managed TiDB Cloud in your own cloud account, and a persistent workspace for AI agents. PostgreSQL support on TiDB Cloud Starter opens in public preview to anyone, with no eligibility gate. PingCAP plans to open source the core co",
       "imageURL": null
-    },
-    {
-      "id": "4622528705e7449b29d9",
-      "title": "Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp",
-      "sourceName": "Kubernetes Blog",
-      "url": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/",
-      "publishedAt": "2026-10-14T18:35:00Z",
-      "summary": "You submit a Kubernetes Job and wait for its Pods to appear. A minute passes. Then another. The Job is still suspended, there are no application logs, and there may not even be a Pod to inspect. In a cluster managed by Kueue , this can be completely normal. Kueue may still be deciding whether the Job can use the requested resources. The useful question is not only “Why is the Pod pending?” It is f",
-      "imageURL": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/kueue-admission-architecture.png"
-    },
-    {
-      "id": "664a99950228d053fcfc",
-      "title": "Package managers have an integrity problem",
-      "sourceName": "Trail of Bits",
-      "url": "https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/",
-      "publishedAt": "2026-10-14T11:00:00Z",
-      "summary": "I tested 25 of the most popular package managers to check whether they detect a compromised package repository injecting malicious code into legitimate packages. This code integrity problem could be solved using cryptographic hashes or signatures, but many package managers are still vulnerable to this threat. Of the 25 package managers reviewed 1 , fewer than half used lockfiles that checked for t",
-      "imageURL": "https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/package-manager-integrity-banner-figure-1_hu_c095267cc912b4da.webp"
     }
   ]
 }
