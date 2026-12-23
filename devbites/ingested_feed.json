@@ -1,6 +1,87 @@
 {
   "articles": [
     {
+      "id": "f362ecab27a77ad0184d",
+      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "sourceName": "Trail of Bits",
+      "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-post-quantum cryptography and builds a CycloneDX inventory for your codebase. Cryp",
+      "imageURL": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/10pmcrypto_hu_324d77b6eacbf54.webp"
+    },
+    {
+      "id": "bb070c1c7862fb67c60f",
+      "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+      "sourceName": "AWS Architecture Blog",
+      "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-22T21:07:23Z",
+      "summary": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm, and estimates that it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. A mobile release can pass hundreds of individual checks and still fail at the point where a customer needs to complete a business journey. Login, navigation, form entry, and confirmation can each work in isol",
+      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1709-1.png"
+    },
+    {
+      "id": "e12c09c1f45ab13319ef",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "publishedAt": "2026-12-22T20:50:57Z",
+      "summary": "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before it reaches the origin. Cloudflare Managed Rules answer that question for every request that is processed by our WAF. ",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB27PK20VCWVA8A9YXPAW.png"
+    },
+    {
+      "id": "17a66de05088b5f71ae5",
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "publishedAt": "2026-12-22T18:30:00Z",
+      "summary": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry. The container runtime merges the pulled profi",
+      "imageURL": null
+    },
+    {
+      "id": "e758e3490219672525c6",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "publishedAt": "2026-12-22T18:28:16Z",
+      "summary": "Cloudflare Realtime is a toolkit that lets developers build highly performant, worldwide real-time products. This post is related to two of the underlying services: The first is stun.cloudflare.com , which is open to anyone on the Internet, and tells you the source IP address and port observed by the STUN server. If another peer can’t reach it, we provide a second service, turn.cloudflare.com , th",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRWFRMCK943B4DKW7HVQF.png"
+    },
+    {
+      "id": "4d01301b1d80e278d57a",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "publishedAt": "2026-12-22T17:10:18Z",
+      "summary": "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged. By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to compromise government targets. Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1.",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE61HY3EWQ0STG87FT6KC.png"
+    },
+    {
+      "id": "ef67c2f7666fe38f6d22",
+      "title": "My 2026 in Agents",
+      "sourceName": "Docker Blog",
+      "url": "https://www.docker.com/?p=96968",
+      "publishedAt": "2026-12-22T17:00:00Z",
+      "summary": "In March, I told a colleague: “We won’t give AI write access to our GitHub repos. Full stop.” Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in check was to keep it out of the repo. Now my agents run in a sandbox that limits what they can reach, and they never hold m",
+      "imageURL": null
+    },
+    {
+      "id": "f9c770def25787048b7a",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "publishedAt": "2026-12-22T16:00:00Z",
+      "summary": "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights. A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot . But some of the most useful",
+      "imageURL": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png"
+    },
+    {
+      "id": "9105f2bee516d94ce4e0",
+      "title": "Coding agents are giving everyone decision fatigue",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+      "publishedAt": "2026-12-22T15:14:37Z",
+      "summary": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?",
+      "imageURL": null
+    },
+    {
       "id": "d01216ade4a6b5c80bb5",
       "title": "Escaping the Lean web editor's sandbox",
       "sourceName": "Trail of Bits",
@@ -10,42 +91,6 @@
       "imageURL": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_figure1_hu_1633e4f758351c86.webp"
     },
     {
-      "id": "9e502acbaf32b0a9376a",
-      "title": "When simple beats optimal: how Lyft designs its airport marketplace",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/7cde95d9e4bb",
-      "publishedAt": "2026-12-22T07:40:38Z",
-      "summary": "Staff Data Scientist Arman Jabbari talks about when a simpler solution beats the mathematically best one. Airports are one of the most demanding parts of a rideshare marketplace. Rider and driver experiences have to stay in balance, and every matching choice involves a tradeoff. Arman, who leads Lyft’s airport marketplaces, shared how he decides between the two in this DataTalks.Club session. 🎧 Wa",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*pKYr4ebBpy-ZGgs6E4waQQ.png"
-    },
-    {
-      "id": "2297016edc4ff6f5faa4",
-      "title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/8969771ce6a8",
-      "publishedAt": "2026-12-22T07:38:42Z",
-      "summary": "Software engineers Konstantin Gizdarski and Jonas Timmermann explain how Lyft takes reinforcement learning from idea to production. Advanced techniques like reinforcement learning and contextual bandits sound great in a paper. Making them work in a live business is a different problem. Konstantin and Jonas talked through how Lyft does it with hosts Ben Wilson and Michael Berk. 🎧 Listen to the epis",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*HB-zkzQO-AuoNbXoxZPhBQ.png"
-    },
-    {
-      "id": "3672cd1121d4b9538659",
-      "title": "What it takes to ship ETA models that 30 Lyft services depend on",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/0d0dfe230422",
-      "publishedAt": "2026-12-22T07:36:58Z",
-      "summary": "Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on. Every Lyft ride starts with an ETA. Pricing, driver matching and the arrival time riders see all depend on it, so a model change has to be accurate and reliable before it ships. Deeksha and Michael talked through how the team gets there with hosts Michael Berk a",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*4Flk0_Z9D_Hgvlagkqvdaw.png"
-    },
-    {
-      "id": "b75b4f1cf965281093f6",
-      "title": "From your ETA to your price: the machine learning behind every Lyft ride",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/b0d2f924a224",
-      "publishedAt": "2026-12-22T07:31:47Z",
-      "summary": "ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app. When you request a Lyft, several ML models are already working: estimating when your driver will arrive, routing the trip and setting the price. Rachita walked through how they fit together with DataCamp’s Adel Nehme. 🎧 Listen to the episode on DataFramed (aired Nov 4, 20",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*ShKIzynzVA6vvHEcW5HPhg.png"
-    },
-    {
       "id": "bc43445451f35d07d7a1",
       "title": "Can physics fix your LLM's hallucinations?",
       "sourceName": "Stack Overflow Blog",
@@ -53,6 +98,15 @@
       "publishedAt": "2026-12-22T05:40:00Z",
       "summary": "Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a physics-based learning state for AI models.",
       "imageURL": null
+    },
+    {
+      "id": "87d67159a1972bbe74d1",
+      "title": "Discord Update: December 22, 2026",
+      "sourceName": "Discord Blog",
+      "url": "https://discord.com/blog/discord-update-december-22-2026",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "summary": "Check out the finer details of the more technical fixes recently implemented in Discord.",
+      "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/657a71a24b4bc2f1879762ea_Winter_December.png"
     },
     {
       "id": "a535e56b72115ad75478",
@@ -145,49 +199,40 @@
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png"
     },
     {
-      "id": "8b8db8e322ec4895abd6",
-      "title": "Time series vs. deep learning: how Lyft picks models for real-time forecasts",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/79ffa5239709",
-      "publishedAt": "2026-12-21T01:27:12Z",
-      "summary": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives. Lyft’s pricing and driver incentives depend on forecasts of what the marketplace will look like in the next few minutes. Picking the right kind of model for those forecasts is a real tradeoff. Josh weighed the options with host Demetrios Brin",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*UGtJm0s7QumeMSv6Dclb3g.png"
-    },
-    {
-      "id": "c9e9271067c3fc7c3815",
-      "title": "Every minute counts: inside Lyft’s real-time ML feature pipeline",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/521922ab7c57",
-      "publishedAt": "2026-12-21T01:26:00Z",
-      "summary": "Senior Staff Software Engineer Rakesh Kumar walks through how Lyft keeps marketplace data fresh to the minute for its ML models. Pricing, ETAs and matching all depend on what is happening in the marketplace right now. Data that is even a few minutes old can lead to worse decisions. Rakesh walked through how Lyft keeps up with host Demetrios Brinkmann. 🎧 Listen to the episode on MLOps Community (ai",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*VS6OexftaZ1BqCTW3HXhxQ.png"
-    },
-    {
       "id": "7654fab3f8afd1e398e6",
-      "title": "Inside Lyft’s Driver team: data science where time and place are everything",
+      "title": "What it’s really like on Lyft’s Driver team (aired Feb 26, 2026)",
       "sourceName": "Lyft Engineering",
       "url": "https://medium.com/p/bf431e5470c9",
       "publishedAt": "2026-12-21T01:24:26Z",
       "summary": "Data science manager Desmond Chan talks candidly about building data products when location and time are at the center of everything. Every Lyft ride happens at a specific place and a specific time. That makes the data behind the driver experience hard to work with, and it shapes how the team is built. Desmond talked through how the team works with host Kristen Kehrer. 🎧 Watch the episode on Maven",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*1cX0_0yekjBjEdYa-Y-5lw.png"
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*AHjEcBgyJglQjazxvM3VXw.jpeg"
     },
     {
       "id": "7a86d9e2978d17e48633",
-      "title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
+      "title": "Let domain experts build the agents (aired Oct 22, 2026)",
       "sourceName": "Lyft Engineering",
       "url": "https://medium.com/p/6bd3125410b6",
       "publishedAt": "2026-12-21T01:18:59Z",
       "summary": "ML Engineer Akshay Sharma and Staff Applied Scientist Nick Ung explain how Lyft lets non-engineers build customer-facing AI agents safely. The people who understand customer problems best are often support and product experts, not engineers. Lyft built a platform so they can create the AI agents that help customers, while engineers supply the tools, guardrails and testing behind them. Akshay and N",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*Uxz5acBnOlASpPJsZE7UyA.png"
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*AIV8mlHeUXATthGQZsX1Sw.jpeg"
     },
     {
       "id": "4910c6e505ef11459d87",
-      "title": "How Lyft turns sparse data into accurate pricing for every ride",
+      "title": "Sparse data doesn’t mean sparse value (aired Dec 8, 2026)",
       "sourceName": "Lyft Engineering",
       "url": "https://medium.com/p/930724add57a",
       "publishedAt": "2026-12-21T01:00:19Z",
       "summary": "Senior Applied Scientist Alban Zammit explains how Lyft predicts demand for very specific places and times, and how that keeps drivers out of the “wild goose chase.” When Lyft’s pricing model misjudges how many riders will request in one spot, drivers get pulled from farther away, riders cancel, and the drivers who did come end up chasing a moving target. Alban walked through how his team avoids t",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*-2r4QG5WyXF5rRLXjqos_g.png"
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*5Y-JXNb7bPBJb0eFgfJ07A.jpeg"
+    },
+    {
+      "id": "4bab7162c550541b779c",
+      "title": "The job market in software infrastructure, 2026",
+      "sourceName": "Eaton Phil",
+      "url": "http://notes.eatonphil.com/2026-12-20-the-job-market-in-software-infrastructure.html",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "summary": "This is an external post of mine. Click here if you are not redirected.",
+      "imageURL": null
     },
     {
       "id": "7a78187eccf5ad45003b",
@@ -523,6 +568,15 @@
       "imageURL": null
     },
     {
+      "id": "db959f296099f78bb5eb",
+      "title": "Meet the Builder: Introducing the Applied Scientist Role at Lyft Data Science",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/75ff9f136024",
+      "publishedAt": "2026-12-14T15:43:16Z",
+      "summary": "Written by Maria Rice and Hao Yi Ong If you’ve read our earlier post on interviewing with Lyft Data Science , you know scientists at Lyft have traditionally fallen into two archetypes: Decisions and Algorithms. Today we’re excited to introduce a third member of the family: the Applied Scientist ! This post covers what the role is, how it differs from our other tracks, and what to expect if you dec",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*2ozOuCl004Xb6KxzCswvQQ.jpeg"
+    },
+    {
       "id": "98404f0d39d690f39493",
       "title": "Programmable Flow Protection is now generally available",
       "sourceName": "Cloudflare Blog",
@@ -557,6 +611,15 @@
       "publishedAt": "2026-12-14T00:00:00Z",
       "summary": "Check out the finer details of the more technical fixes recently implemented in Discord.",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png"
+    },
+    {
+      "id": "be187f66fd72cab5d74c",
+      "title": "How well does your favorite database simplify a WHERE filter?",
+      "sourceName": "Eaton Phil",
+      "url": "http://notes.eatonphil.com/2026-12-13-databases-dont-simplify-where-filters.html",
+      "publishedAt": "2026-12-13T00:00:00Z",
+      "summary": "This is an external post of mine. Click here if you are not redirected.",
+      "imageURL": null
     },
     {
       "id": "f7ece6f77bf3320cdf74",
@@ -746,15 +809,6 @@
       "publishedAt": "2026-12-09T18:24:35Z",
       "summary": "Take a typical bug fix with a terminal coding agent. A customer reported the bug, the feedback channel filled with replies, and someone filed a Jira ticket. We pasted the context into the terminal. When the agent needed a decision from a teammate, we went back to Slack to ask, then passed the answer to the agent through Slack’s MCP server or by copy-paste. Relaying questions and decisions by hand ",
       "imageURL": "https://slack.engineering/wp-content/uploads/sites/7/2026/12/Frame-2055252713.png?w=1020"
-    },
-    {
-      "id": "9c8cd30b5955435044d4",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-      "publishedAt": "2026-12-09T17:01:50Z",
-      "summary": "Every year, we celebrate the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. This year marks 12 years of the GitHub Security Bug Bounty program , and it was one of our most eventful yet. The idea behind the program hasn't changed since we launched it in 2014 : security researchers find and report vulnerabilit",
-      "imageURL": null
     },
     {
       "id": "e2083a2009091f829c1e",
@@ -1045,15 +1099,6 @@
       "imageURL": null
     },
     {
-      "id": "3b737076aa85219aa26e",
-      "title": "Varlock is joining Cloudflare",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-      "publishedAt": "2026-12-02T14:00:00Z",
-      "summary": "Can you keep a secret? Varlock , the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone. Secrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png"
-    },
-    {
       "id": "325b454904e95c56031f",
       "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
       "sourceName": "Stack Overflow Blog",
@@ -1108,15 +1153,6 @@
       "imageURL": null
     },
     {
-      "id": "8da0a3df066314779646",
-      "title": "Announcing Docker VMM GA",
-      "sourceName": "Docker Blog",
-      "url": "https://www.docker.com/?p=96491",
-      "publishedAt": "2026-12-01T14:07:23Z",
-      "summary": "Today we are announcing general availability (GA) of Docker VMM: our new virtualization layer under Docker Desktop, optimized for container workloads. Common real-world tasks are about twice as fast, and memory is automatically reclaimed when your containers finish. Available on macOS, Windows (x86), and Linux with Docker Desktop v4.101. Docker VMM has been in beta for several months while we hard",
-      "imageURL": "https://www.docker.com/app/uploads/2026/12/Screenshot-2026-12-01-at-16.37.13.png"
-    },
-    {
       "id": "e8b23f8f435bb103f1e4",
       "title": "How can you trust your code when you didn’t write it?",
       "sourceName": "Stack Overflow Blog",
@@ -1124,15 +1160,6 @@
       "publishedAt": "2026-12-01T08:40:00Z",
       "summary": "Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t write, why fighting AI-generated bugs and code decay actually requires more AI, and whether models can ever develop true intuition and taste.",
       "imageURL": null
-    },
-    {
-      "id": "2095bf3e0f1c4325c778",
-      "title": "Post-quantum cryptography is still safe",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-      "publishedAt": "2026-12-01T01:04:14Z",
-      "summary": "Dec. 3, 2026: Based on our own risk analysis and the NSA’s joint statement, we have accelerated our timeline to be fully post-quantum from 2029 to 2027. The results we discuss below are still accurate. On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization. The main paper uncovers new strategies that may help tackle the lattice-b",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp"
     },
     {
       "id": "8b0cca836c7070c07041",
@@ -1180,15 +1207,6 @@
       "imageURL": null
     },
     {
-      "id": "a9bc069d7df2112171f7",
-      "title": "Introducing Search for Agents",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/search-for-agents/",
-      "publishedAt": "2026-11-25T14:00:00Z",
-      "summary": "AI Search , our service that indexes your content and lets you add search to any application or agent without having to build an entire retrieval infrastructure, has supported adding your website as a data source for a while now, automatically crawling, converting and indexing its pages. Still, setting up an AI Search instance for your website requires manually creating and configuring it initiall",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH6J3AHBJGMX9NR8JGR2V.png"
-    },
-    {
       "id": "696f8b786616910a3c08",
       "title": "How to make sure your developers never write for the company blog",
       "sourceName": "Eaton Phil",
@@ -1212,15 +1230,6 @@
       "sourceName": "Stack Overflow Blog",
       "url": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/",
       "publishedAt": "2026-11-24T16:24:41Z",
-      "summary": null,
-      "imageURL": null
-    },
-    {
-      "id": "b31844a3e91078811d0d",
-      "title": "A Reboot Is Still a Deployment",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment/",
-      "publishedAt": "2026-11-24T15:52:06Z",
       "summary": null,
       "imageURL": null
     },
@@ -1387,6 +1396,15 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1730-1.jpg"
     },
     {
+      "id": "d1a5244f7aa1b7ce1537",
+      "title": "Smooth Cruiser at Lyft: Built for Safety and Transparency",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/b6a461e16f2a",
+      "publishedAt": "2026-11-17T14:27:11Z",
+      "summary": "At Lyft, we want to ensure everyone on the Lyft platform is supported by smart, fair tools to improve their experience. This is the guiding principle behind Smooth Cruiser, our feature that provides Drivers with insights into their driving behavior. For a tool like this to truly help Drivers make informed decisions for themselves, it must excel in two areas: real-world scoring and increased transp",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*js6trdJf6oOQgmCNP7XqGw.jpeg"
+    },
+    {
       "id": "6855a53491ff6cc00aed",
       "title": "Announcing updates to the AWS Well-Architected Framework",
       "sourceName": "AWS Architecture Blog",
@@ -1486,6 +1504,15 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1607-1.png"
     },
     {
+      "id": "f91c8aa8c10d3faef9bf",
+      "title": "Beyond Test Cards: A Fake Payment Provider for Testing at Scale",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/c69dddadb115",
+      "publishedAt": "2026-11-10T20:55:40Z",
+      "summary": "Image generated with Google Gemini, 2026 Written by Savelii Kolesnikov , Jay Patel , and Ivanna Sivak Background Lyft processes billions in payments annually, and that volume continues to grow. Agentic coding has drastically accelerated feature development, but it raises the stakes for the one phase that cannot be rushed: ensuring the highest standards of reliability and correctness in critical pa",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*EV9F9SVDWLCKZJ_hghiIRg.jpeg"
+    },
+    {
       "id": "d51a86d5db46114aef8e",
       "title": "How Vector Search Works Inside TiDB for AI Applications",
       "sourceName": "PingCAP / TiDB",
@@ -1504,6 +1531,15 @@
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*iN_UiC2_U7flSb9jddr8tQ.png"
     },
     {
+      "id": "9a77f7622af5d431fbe7",
+      "title": "Hiring Junior Engineers",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/1edc53e0fd5f",
+      "publishedAt": "2026-11-10T17:08:06Z",
+      "summary": "Several people have asked me what the qualifications are for junior software engineers to be hired these days. This level is often referred to as “new grad,” but people with lots of different backgrounds, not just recent university graduates, can use the entry-level software engineering role as their first job in big tech. For example, in my early career I worked as a generalist in nonprofit after",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*i9VQTg4Bhru37QSCKqffeQ.png"
+    },
+    {
       "id": "5b61b1f22b8fd6f99d99",
       "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
       "sourceName": "AWS Architecture Blog",
@@ -1511,15 +1547,6 @@
       "publishedAt": "2026-11-10T16:48:09Z",
       "summary": "In highly regulated industries such as financial services, healthcare, and government, security isn’t negotiable. Compliance frameworks require defense in depth strategies where incoming requests are inspected against security policy to confirm they are safe before reaching applications. Organizations typically solve this challenge by implementing centralized ingress proxy fleets: hardened entry p",
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/03/ARCHBLOG-1600-1.png"
-    },
-    {
-      "id": "47f2bab25b89d6df9cd7",
-      "title": "Transforming fleet analytics for Novus Hi-Tech through agentic AI",
-      "sourceName": "AWS Architecture Blog",
-      "url": "https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai/",
-      "publishedAt": "2026-11-09T20:34:35Z",
-      "summary": "Fleet analytics sounds straightforward until you have thousands of vehicles streaming dashcam footage, driver alerts, GPS pings, and speed warnings across 10 countries, all at the same time. At that scale, no team can manually triage every drowsiness alert or investigate every over-speeding event before it becomes a real incident. With over 120 enterprise customers relying on their fleet, Novus Hi",
-      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/10/14/ARCHBLOG-1388-1-1.png"
     },
     {
       "id": "d1667f896928204e5e06",
@@ -1772,33 +1799,6 @@
       "publishedAt": "2026-10-21T15:00:00Z",
       "summary": "Today we’re publishing patching-bugs and regression-hunt , two plugins that let engineers delegate patch development and regression checks to agents. Our patching-bugs plugin reproduces reported bugs, develops fixes, and tests them. The regression-hunt plugin checks whether any changes break previously working and supported behavior. Engineers can direct the work and review their results; maintain",
       "imageURL": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/patching_figure1_hu_fd1b211e358e4802.webp"
-    },
-    {
-      "id": "198c020d0b6aa5e57fda",
-      "title": "Playing in the sandbox",
-      "sourceName": "Eaton Phil",
-      "url": "http://notes.eatonphil.com/2026-10-18-playing-in-the-sandbox.html",
-      "publishedAt": "2026-10-18T00:00:00Z",
-      "summary": "This is an external post of mine. Click here if you are not redirected.",
-      "imageURL": null
-    },
-    {
-      "id": "2509b1abca5e6431181e",
-      "title": "TiDB Cloud BYOC Public Preview: Fully Managed Distributed SQL in Your AWS Account",
-      "sourceName": "PingCAP / TiDB",
-      "url": "https://www.pingcap.com/?p=35450",
-      "publishedAt": "2026-10-16T20:02:03Z",
-      "summary": "Key Takeaways Run your TiDB data plane in your own AWS account. TiDB Cloud BYOC handles deployment and ongoing operations. Keep control of access. TiDB Cloud uses scoped permissions, data is encrypted, and every operational session is audited. Scale on TiDB X. BYOC adds elastic scaling, workload isolation, and efficient native backup and recovery. Apply your existing AWS discounts to eligible infr",
-      "imageURL": "https://static.pingcap.com/files/2026/10/15235547/20261016-122353.gif"
-    },
-    {
-      "id": "71b074246bff4475e655",
-      "title": "Different Starting Points, One Data Foundation: What’s New in TiDB Cloud",
-      "sourceName": "PingCAP / TiDB",
-      "url": "https://www.pingcap.com/?p=35378",
-      "publishedAt": "2026-10-15T15:00:00Z",
-      "summary": "Key Takeaways TiDB Cloud Premium is announced for general availability, with customer availability in November 2026. BYOC and TiDB Cloud Filesystem enter public preview: managed TiDB Cloud in your own cloud account, and a persistent workspace for AI agents. PostgreSQL support on TiDB Cloud Starter opens in public preview to anyone, with no eligibility gate. PingCAP plans to open source the core co",
-      "imageURL": null
     }
   ]
 }
