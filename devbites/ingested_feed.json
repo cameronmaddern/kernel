@@ -1,6 +1,69 @@
 {
   "articles": [
     {
+      "id": "bc5b13f127a40acaec89",
+      "title": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/bf18dbdda78b",
+      "publishedAt": "2026-12-24T09:30:52Z",
+      "summary": "Data scientist DJ Rich explains what it takes to model cause and effect when every rider and driver affects everyone else. Correlation is easy to find in rideshare data. Cause is much harder: a change that helps riders can hurt drivers, and a change in one city can ripple into the next. DJ unpacked why on The Analytics Power Hour. 🎧 Listen to the episode on The Analytics Power Hour In this episode",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*Y_V91YF83kMaxyRCVmydJw.jpeg"
+    },
+    {
+      "id": "4f32d70d40d25abf07e9",
+      "title": "Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x",
+      "sourceName": "Dave Cheney",
+      "url": "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
+      "publishedAt": "2026-12-23T22:00:00Z",
+      "summary": "For December I ported TinyGo to run on the Raspberry Pi BCM283x series of single board computers. This will ship in TinyGo 0.46 early next year, but thanks to our recently announced nightly builds you don't have to wait to play with this. The rest of this post describes some of the subtleties in developing TinyGo programs on the Raspberry Pi. Bootloader, wherefore art thou? Developing on a bare me",
+      "imageURL": "https://dave.cheney.net/images/bcm283x/rpi-stack.jpg"
+    },
+    {
+      "id": "7fba3a2dfa03e6652ac3",
+      "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+      "sourceName": "AWS Architecture Blog",
+      "url": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+      "publishedAt": "2026-12-23T21:49:43Z",
+      "summary": "Your landing zone in the AWS European Sovereign Cloud is live, and the first workload is ready to move. If the infrastructure as code (IaC) pipeline that deploys it assumes the commercial partition, the pipeline fails on its first run. The AWS CDK app synthesizes ARNs that start with arn:aws: , the deployment role in your central account cannot assume a role in the new environment, and the stack r",
+      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1777-1.png"
+    },
+    {
+      "id": "4c94ebec3870de97cbe5",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "sourceName": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "publishedAt": "2026-12-23T20:11:04Z",
+      "summary": "Cloudflare Workers AI hosts serverless endpoints for frontier open-weight large language models (LLMs), including GLM 5.3, Inkling 2 Small, Gemma 4 26B, and DeepSeek-V4.1-Flash-1214, among others. We previously discussed how we efficiently serve frontier LLMs using prefill-decode (PD) disaggregation , which allows us to independently scale compute-bound prefill and memory-bound decode based on rea",
+      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HRKC25689X276V1CN1VY.png"
+    },
+    {
+      "id": "01cf51a8012da2f8086a",
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+      "publishedAt": "2026-12-23T18:30:00Z",
+      "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse. The problem: one limit fits all Kubernetes nodes have a finite number of process IDs to ",
+      "imageURL": null
+    },
+    {
+      "id": "71d77aa7077d45b68852",
+      "title": "Mind the gap: Closing the AI trust gap for developers",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+      "publishedAt": "2026-12-23T16:59:22Z",
+      "summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+      "imageURL": null
+    },
+    {
+      "id": "ace8e3d25ee497f4a83b",
+      "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
+      "sourceName": "Dropbox Tech",
+      "url": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
+      "publishedAt": "2026-12-23T16:00:00Z",
+      "summary": "When you create a report in an AI app, you still need to get it into Dropbox for your team to review. Until now, that often meant downloading the report from the chat and uploading it to your team’s Dropbox folder. And, if you revise the report after getting feedback, you may have to do it all again so everyone has the latest copy. As we evolve Dropbox to help people do more with their files , we ",
+      "imageURL": "https://dropbox.tech/cms/content/dam/dropbox/tech-blog/en-us/2026/february/llm-and-human-labeling/headers/Machine Learning-Human Evaluations-1440x305-light.png"
+    },
+    {
       "id": "f362ecab27a77ad0184d",
       "title": "It’s 10 p.m. Do you know what your crypto is doing?",
       "sourceName": "Trail of Bits",
@@ -8,6 +71,15 @@
       "publishedAt": "2026-12-23T12:00:00Z",
       "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-post-quantum cryptography and builds a CycloneDX inventory for your codebase. Cryp",
       "imageURL": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/10pmcrypto_hu_324d77b6eacbf54.webp"
+    },
+    {
+      "id": "ee474d329355ad2a86f9",
+      "title": "A Penny for Your Bots",
+      "sourceName": "Fly.io Blog",
+      "url": "https://fly.io/blog/a-penny-for-your-bots/",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "If you’re reading this, chances are great that you’re building something that we think you should build on a Sprite. Fly.io people are now running our company and personal projects on Sprites 2 and—yeah, we’re marking our own homework here—we think they’re fun. Of course, many of you are out there trying to build businesses that, you know, make money. We checked with our Finance Guy and he confirm",
+      "imageURL": "/static/images/cta-kitty.webp"
     },
     {
       "id": "bb070c1c7862fb67c60f",
@@ -89,6 +161,42 @@
       "publishedAt": "2026-12-22T12:00:00Z",
       "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubbl",
       "imageURL": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_figure1_hu_1633e4f758351c86.webp"
+    },
+    {
+      "id": "9e502acbaf32b0a9376a",
+      "title": "Simple or optimal? Trade-offs in running Lyft’s airport marketplace (aired Oct 31, 2023)",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/7cde95d9e4bb",
+      "publishedAt": "2026-12-22T07:40:38Z",
+      "summary": "Staff Data Scientist Arman Jabbari talks about when a simpler solution beats the mathematically best one. Airports are one of the most demanding parts of a rideshare marketplace. Rider and driver experiences have to stay in balance, and every matching choice involves a tradeoff. Arman, who leads Lyft’s airport marketplaces, shared how he decides between the two in this DataTalks.Club session. 🎧 Wa",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*l-3ZjJo7ICpRY5FuvLMZ7g.jpeg"
+    },
+    {
+      "id": "2297016edc4ff6f5faa4",
+      "title": "Lyft’s ML infrastructure journey (aired Jan 18, 2024)",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/8969771ce6a8",
+      "publishedAt": "2026-12-22T07:38:42Z",
+      "summary": "Software engineers Konstantin Gizdarski and Jonas Timmermann explain how Lyft takes reinforcement learning from idea to production. Advanced techniques like reinforcement learning and contextual bandits sound great in a paper. Making them work in a live business is a different problem. Konstantin and Jonas talked through how Lyft does it with hosts Ben Wilson and Michael Berk. 🎧 Listen to the epis",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*BztlbacaFv5CFPZOGJdncA.jpeg"
+    },
+    {
+      "id": "3672cd1121d4b9538659",
+      "title": "How Lyft ships its ETA models (aired May 9, 2024)",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/0d0dfe230422",
+      "publishedAt": "2026-12-22T07:36:58Z",
+      "summary": "Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on. Every Lyft ride starts with an ETA. Pricing, driver matching and the arrival time riders see all depend on it, so a model change has to be accurate and reliable before it ships. Deeksha and Michael talked through how the team gets there with hosts Michael Berk a",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*5nm0xdi1BB4ARkfJtDDfrg.jpeg"
+    },
+    {
+      "id": "b75b4f1cf965281093f6",
+      "title": "From ETAs to dynamic pricing (aired Nov 4, 2024)",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/b0d2f924a224",
+      "publishedAt": "2026-12-22T07:31:47Z",
+      "summary": "ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app. When you request a Lyft, several ML models are already working: estimating when your driver will arrive, routing the trip and setting the price. Rachita walked through how they fit together with DataCamp’s Adel Nehme. 🎧 Listen to the episode on DataFramed In this episode ",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*K8n6s2Km761dujK_TnaLtA.jpeg"
     },
     {
       "id": "bc43445451f35d07d7a1",
@@ -197,6 +305,24 @@
       "publishedAt": "2026-12-21T14:00:00Z",
       "summary": "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage. Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency. Th",
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png"
+    },
+    {
+      "id": "8b8db8e322ec4895abd6",
+      "title": "Real-Time Forecasting Faceoff: Time series or deep learning? (aired Apr 11, 2025)",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/79ffa5239709",
+      "publishedAt": "2026-12-21T01:27:12Z",
+      "summary": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives. Lyft’s pricing and driver incentives depend on forecasts of what the marketplace will look like in the next few minutes. Picking the right kind of model for those forecasts is a real tradeoff. Josh weighed the options with host Demetrios Brin",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*shvVODD3dbChLi8rdx1Rlw.avif"
+    },
+    {
+      "id": "c9e9271067c3fc7c3815",
+      "title": "How Lyft builds ML features in real time (aired Jul 25, 2025)",
+      "sourceName": "Lyft Engineering",
+      "url": "https://medium.com/p/521922ab7c57",
+      "publishedAt": "2026-12-21T01:26:00Z",
+      "summary": "Senior Staff Software Engineer Rakesh Kumar walks through how Lyft keeps marketplace data fresh to the minute for its ML models. Pricing, ETAs and matching all depend on what is happening in the marketplace right now. Data that is even a few minutes old can lead to worse decisions. Rakesh walked through how Lyft keeps up with host Demetrios Brinkmann. 🎧 Listen to the episode on MLOps Community In ",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*-wbWj8tt4QnZTwXZoGM-0g.avif"
     },
     {
       "id": "7654fab3f8afd1e398e6",
@@ -415,15 +541,6 @@
       "imageURL": null
     },
     {
-      "id": "ee7f535cdfcd555fda36",
-      "title": "The Long Way Back to Industry",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/ac6a1aa221b7",
-      "publishedAt": "2026-12-16T17:17:24Z",
-      "summary": "Most career stories move in one direction. Someone finishes school, enters the workforce, and discovers what the “real world” is like. Mine took a longer route, following Joseph Campbell’s hero’s journey : leaving the ordinary world, crossing into the unknown, enduring six years of trials disguised as graduate education, and eventually returning to where I began, older and wiser. My ordinary world",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*nx6FDQz8HSfe_E_vuRRuGQ.png"
-    },
-    {
       "id": "5b5a97fd8aed472f4f9f",
       "title": "A year in milliseconds: 2026 Radar Year in Review",
       "sourceName": "Cloudflare Blog",
@@ -566,15 +683,6 @@
       "publishedAt": "2026-12-14T16:04:08Z",
       "summary": "With AI on offense, every org out there has to shore up their defense.",
       "imageURL": null
-    },
-    {
-      "id": "db959f296099f78bb5eb",
-      "title": "Meet the Builder: Introducing the Applied Scientist Role at Lyft Data Science",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/75ff9f136024",
-      "publishedAt": "2026-12-14T15:43:16Z",
-      "summary": "Written by Maria Rice and Hao Yi Ong If you’ve read our earlier post on interviewing with Lyft Data Science , you know scientists at Lyft have traditionally fallen into two archetypes: Decisions and Algorithms. Today we’re excited to introduce a third member of the family: the Applied Scientist ! This post covers what the role is, how it differs from our other tracks, and what to expect if you dec",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*2ozOuCl004Xb6KxzCswvQQ.jpeg"
     },
     {
       "id": "98404f0d39d690f39493",
@@ -1072,15 +1180,6 @@
       "imageURL": null
     },
     {
-      "id": "ec7310aae10d9a16fd44",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "sourceName": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "publishedAt": "2026-12-03T12:13:29Z",
-      "summary": "Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates",
-      "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png"
-    },
-    {
       "id": "dc4cb3f87d8d8730b915",
       "title": "Securing internet commerce with post-quantum cryptography (PQC)",
       "sourceName": "Stripe Blog",
@@ -1221,15 +1320,6 @@
       "sourceName": "Stack Overflow Blog",
       "url": "https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/",
       "publishedAt": "2026-11-24T17:01:51Z",
-      "summary": null,
-      "imageURL": null
-    },
-    {
-      "id": "fb0b2512d2c3f13e31a8",
-      "title": "Prompt Injection Fixes Need Regression Tests",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/",
-      "publishedAt": "2026-11-24T16:24:41Z",
       "summary": null,
       "imageURL": null
     },
@@ -1396,15 +1486,6 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1730-1.jpg"
     },
     {
-      "id": "d1a5244f7aa1b7ce1537",
-      "title": "Smooth Cruiser at Lyft: Built for Safety and Transparency",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/b6a461e16f2a",
-      "publishedAt": "2026-11-17T14:27:11Z",
-      "summary": "At Lyft, we want to ensure everyone on the Lyft platform is supported by smart, fair tools to improve their experience. This is the guiding principle behind Smooth Cruiser, our feature that provides Drivers with insights into their driving behavior. For a tool like this to truly help Drivers make informed decisions for themselves, it must excel in two areas: real-world scoring and increased transp",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*js6trdJf6oOQgmCNP7XqGw.jpeg"
-    },
-    {
       "id": "6855a53491ff6cc00aed",
       "title": "Announcing updates to the AWS Well-Architected Framework",
       "sourceName": "AWS Architecture Blog",
@@ -1504,15 +1585,6 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1607-1.png"
     },
     {
-      "id": "f91c8aa8c10d3faef9bf",
-      "title": "Beyond Test Cards: A Fake Payment Provider for Testing at Scale",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/c69dddadb115",
-      "publishedAt": "2026-11-10T20:55:40Z",
-      "summary": "Image generated with Google Gemini, 2026 Written by Savelii Kolesnikov , Jay Patel , and Ivanna Sivak Background Lyft processes billions in payments annually, and that volume continues to grow. Agentic coding has drastically accelerated feature development, but it raises the stakes for the one phase that cannot be rushed: ensuring the highest standards of reliability and correctness in critical pa",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*EV9F9SVDWLCKZJ_hghiIRg.jpeg"
-    },
-    {
       "id": "d51a86d5db46114aef8e",
       "title": "How Vector Search Works Inside TiDB for AI Applications",
       "sourceName": "PingCAP / TiDB",
@@ -1529,24 +1601,6 @@
       "publishedAt": "2026-11-10T18:01:02Z",
       "summary": "Durable workflows, running inside your service with no separate orchestration cluster. By : Ricardo Gamba , Andriy Sergiyenko Skipper , an embedded workflow engine used in production by teams all across Airbnb, is now available to the open source community. Skipper lets you express multi-step business processes as Java or Kotlin classes, persist their progress, and recover from crashes and transie",
       "imageURL": "https://cdn-images-1.medium.com/max/1024/1*iN_UiC2_U7flSb9jddr8tQ.png"
-    },
-    {
-      "id": "9a77f7622af5d431fbe7",
-      "title": "Hiring Junior Engineers",
-      "sourceName": "Lyft Engineering",
-      "url": "https://medium.com/p/1edc53e0fd5f",
-      "publishedAt": "2026-11-10T17:08:06Z",
-      "summary": "Several people have asked me what the qualifications are for junior software engineers to be hired these days. This level is often referred to as “new grad,” but people with lots of different backgrounds, not just recent university graduates, can use the entry-level software engineering role as their first job in big tech. For example, in my early career I worked as a generalist in nonprofit after",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*i9VQTg4Bhru37QSCKqffeQ.png"
-    },
-    {
-      "id": "5b61b1f22b8fd6f99d99",
-      "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
-      "sourceName": "AWS Architecture Blog",
-      "url": "https://aws.amazon.com/blogs/architecture/self-service-regional-failover-with-amazon-application-recovery-controller-region-switch-and-centralized-ingress-controls/",
-      "publishedAt": "2026-11-10T16:48:09Z",
-      "summary": "In highly regulated industries such as financial services, healthcare, and government, security isn’t negotiable. Compliance frameworks require defense in depth strategies where incoming requests are inspected against security policy to confirm they are safe before reaching applications. Organizations typically solve this challenge by implementing centralized ingress proxy fleets: hardened entry p",
-      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/03/ARCHBLOG-1600-1.png"
     },
     {
       "id": "d1667f896928204e5e06",
@@ -1745,60 +1799,6 @@
       "publishedAt": "2026-10-25T00:00:00Z",
       "summary": "This is an external post of mine. Click here if you are not redirected.",
       "imageURL": null
-    },
-    {
-      "id": "42532ee811b2ffa8d89a",
-      "title": "“We should be more ambitious with the software we build”",
-      "sourceName": "Dan Luu",
-      "url": "https://danluu.com/ambitious/",
-      "publishedAt": "2026-10-24T00:00:00Z",
-      "summary": "Since early this year, Michael Malis (of pgrust ) has been showing me interesting things he's done and saying [W]e should be more ambitious 1 with the software we build There is, understandably, a lot of skepticism about projects like pgrust because there are so many low-quality AI-generated projects out there. If I didn't know Malis and didn't look into it, I would just assume that pgrust was ano",
-      "imageURL": null
-    },
-    {
-      "id": "d33515ad49ba21effc20",
-      "title": "Feng Shui for Robots: The Fly MCP Server",
-      "sourceName": "Fly.io Blog",
-      "url": "https://fly.io/blog/feng-shui-for-robots/",
-      "publishedAt": "2026-10-23T00:00:00Z",
-      "summary": "In Databricks’ State of AI Agents 2026 report, there’s a chart from Neon’s telemetry that’s somehow both mind-blowing and unsurprising. In October 2023, AI agents created 0.1% of the databases on Neon. By October 2025 they created 80% of them. We’re seeing this play out all across the infra landscape, including here at Fly.io, where agents have overtaken humans as our most common customer species.",
-      "imageURL": null
-    },
-    {
-      "id": "a27426bfd18f24b65092",
-      "title": "Animations for System Builders: Metastability and Lost Writes",
-      "sourceName": "Marc Brooker",
-      "url": "http://brooker.co.za/blog/2026/10/23/animations",
-      "publishedAt": "2026-10-23T00:00:00Z",
-      "summary": "Animations for System Builders: Metastability and Lost Writes Pretty pictures help us learn, maybe? MathJax = { tex: {inlineMath: [['\\\\(', '\\\\)'], ['$', '$']]} }; One of the things I love using LLMs for is helping me understand systems better. In the Strands Decider post I wrote about how I often ask ask me questions to check I understand this . The other technique I’m enjoying right now, and am d",
-      "imageURL": null
-    },
-    {
-      "id": "36eea2b0e1d9e13303de",
-      "title": "Discord Update: October 22, 2026",
-      "sourceName": "Discord Blog",
-      "url": "https://discord.com/blog/discord-update-october-22-2026",
-      "publishedAt": "2026-10-22T00:00:00Z",
-      "summary": "Here's the Discord Changelog from October 22, 2026, so you can stay informed on what’s new in recent app updates!",
-      "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6ad671da39208567c405c1f9_654409dbbf40922256139a9a_Fall_October.png"
-    },
-    {
-      "id": "02f60759efe5e16b7f15",
-      "title": "SBD: We Have a Filesystem at Home",
-      "sourceName": "Fly.io Blog",
-      "url": "https://fly.io/blog/sprites-block-device/",
-      "publishedAt": "2026-10-22T00:00:00Z",
-      "summary": "I have unkind things to say about people who make their own pasta. Here, I’ll only use them as an example of how not to think when you’re building infrastructure. It’s unfairly easy to believe that the harder you work on something, the better it gets. But infra is about making the $1 bag of spaghetti: a simple thing that works well (and doesn’t require you to spend a week scraping flour out of the",
-      "imageURL": null
-    },
-    {
-      "id": "4fe37299ce18336379be",
-      "title": "Your AI agent fixed the bug, but what else did it change?",
-      "sourceName": "Trail of Bits",
-      "url": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/",
-      "publishedAt": "2026-10-21T15:00:00Z",
-      "summary": "Today we’re publishing patching-bugs and regression-hunt , two plugins that let engineers delegate patch development and regression checks to agents. Our patching-bugs plugin reproduces reported bugs, develops fixes, and tests them. The regression-hunt plugin checks whether any changes break previously working and supported behavior. Engineers can direct the work and review their results; maintain",
-      "imageURL": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/patching_figure1_hu_fd1b211e358e4802.webp"
     }
   ]
 }
