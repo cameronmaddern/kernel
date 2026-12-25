@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "b3e762bf08a2901470ed",
+      "title": "A Markdown file isn’t a guardrail",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+      "publishedAt": "2026-12-25T05:40:00Z",
+      "summary": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+      "imageURL": null
+    },
+    {
+      "id": "a7a62d21740c89acded7",
+      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "publishedAt": "2026-12-24T16:20:18Z",
+      "summary": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+      "imageURL": null
+    },
+    {
       "id": "bc5b13f127a40acaec89",
       "title": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
       "sourceName": "Lyft Engineering",
@@ -17,6 +35,15 @@
       "publishedAt": "2026-12-23T22:00:00Z",
       "summary": "For December I ported TinyGo to run on the Raspberry Pi BCM283x series of single board computers. This will ship in TinyGo 0.46 early next year, but thanks to our recently announced nightly builds you don't have to wait to play with this. The rest of this post describes some of the subtleties in developing TinyGo programs on the Raspberry Pi. Bootloader, wherefore art thou? Developing on a bare me",
       "imageURL": "https://dave.cheney.net/images/bcm283x/rpi-stack.jpg"
+    },
+    {
+      "id": "0a766aff7343baa3bb07",
+      "title": "“It builds” is not “it's trustworthy”",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
+      "publishedAt": "2026-12-23T21:59:06Z",
+      "summary": null,
+      "imageURL": null
     },
     {
       "id": "7fba3a2dfa03e6652ac3",
@@ -65,7 +92,7 @@
     },
     {
       "id": "f362ecab27a77ad0184d",
-      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "title": "Build a cryptographic inventory with Cryptogrep",
       "sourceName": "Trail of Bits",
       "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
       "publishedAt": "2026-12-23T12:00:00Z",
@@ -1288,39 +1315,12 @@
       "imageURL": null
     },
     {
-      "id": "537ff822ace6d3960e01",
-      "title": "Sandboxes, secure inference, and keeping agents from going rogue",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/",
-      "publishedAt": "2026-11-27T08:40:00Z",
-      "summary": "At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.",
-      "imageURL": null
-    },
-    {
-      "id": "615a9f952e413040560d",
-      "title": "When AI Writes the Code, What Counts as Evidence?",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/25/when-ai-writes-the-code-what-counts-as-evidence/",
-      "publishedAt": "2026-11-25T15:59:41Z",
-      "summary": null,
-      "imageURL": null
-    },
-    {
       "id": "696f8b786616910a3c08",
       "title": "How to make sure your developers never write for the company blog",
       "sourceName": "Eaton Phil",
       "url": "http://notes.eatonphil.com/2026-11-25-how-to-make-sure-developers-never-write-for-the-company-blog.html",
       "publishedAt": "2026-11-25T00:00:00Z",
       "summary": "Bring up writing blogs just once a year at your offsite. Make it clear you don't want writing now but after the next big release is out. Make sure writing blogs is seen as the function of the marketing team. When you get a draft, mark it all up with Claude comments. Rewrite it with Claude generally. Make it well understood there is a long and drawn out process to getting published. Make frequent c",
-      "imageURL": null
-    },
-    {
-      "id": "a15c29d4f75b8ad74dbd",
-      "title": "Idempotency when you don't control the other end",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/",
-      "publishedAt": "2026-11-24T17:01:51Z",
-      "summary": null,
       "imageURL": null
     },
     {
