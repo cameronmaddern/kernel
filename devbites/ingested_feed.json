@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "f1381bf890fa9a3105e2",
+      "title": "What about Bob? The coding agent with governance baked in",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+      "publishedAt": "2026-12-29T05:40:00Z",
+      "summary": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
+      "imageURL": null
+    },
+    {
+      "id": "a3f32ed0abc7c45407f4",
+      "title": "Astryx: Building a Design System With the Community",
+      "sourceName": "Meta Engineering",
+      "url": "https://engineering.fb.com/?p=25429",
+      "publishedAt": "2026-12-28T17:00:17Z",
+      "summary": "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community experiments, and diverse questions about how interfa",
+      "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Astryx-image-1b.png"
+    },
+    {
+      "id": "6b9fa0079183781df98a",
+      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+      "sourceName": "Netflix TechBlog",
+      "url": "https://medium.com/p/3c697eeed4e4",
+      "publishedAt": "2026-12-28T16:47:45Z",
+      "summary": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting. Dewang Sultania , Harry Singh , Victor Chiapaikeo , Obi-Ike Nwoke , Benjamin Klein Every title on Netflix needs promotional and descriptive material arou",
+      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*_v3FAo4-9mzPW4jx2v6BKA.gif"
+    },
+    {
       "id": "15f1d7f24fb9dd0dfa02",
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "sourceName": "GitHub Engineering",
@@ -1189,15 +1216,6 @@
       "imageURL": "https://dave.cheney.net/images/please-excuse-our-mess.jpg"
     },
     {
-      "id": "c2a867d630502b1405ba",
-      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "sourceName": "Meta Engineering",
-      "url": "https://engineering.fb.com/?p=25176",
-      "publishedAt": "2026-12-04T18:56:54Z",
-      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set of do",
-      "imageURL": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling-Figure-1.png"
-    },
-    {
       "id": "fcc3b16690684f545851",
       "title": "Docker and the move to post-quantum cryptography",
       "sourceName": "Docker Blog",
@@ -1231,15 +1249,6 @@
       "url": "https://stripe.com/blog/pqc",
       "publishedAt": "2026-12-03T00:00:00Z",
       "summary": "To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks. Stripe expects to support post-quantum key exchange algorithms for compatible clients across our customer-facing dashboard and API by December 31, 2026.",
-      "imageURL": null
-    },
-    {
-      "id": "867827ac752e2ad9a12d",
-      "title": "Closing the knowledge loop",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
-      "publishedAt": "2026-12-02T18:19:00Z",
-      "summary": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.",
       "imageURL": null
     },
     {
@@ -1781,15 +1790,6 @@
       "publishedAt": "2026-10-27T00:00:00Z",
       "summary": "Starting on November 16, 2026, conversations in Discoverable Servers will be easier to find for people searching the web. Admins can choose which channels are surfaced on the web. Private servers, DMs, and GDMs are not included.",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6ad92479d769414a9fb9c916_bloghero_1800x720.png"
-    },
-    {
-      "id": "969e532262cd52de7202",
-      "title": "Making Failure Diagnosis Reliable with Pensive AI",
-      "sourceName": "Netflix TechBlog",
-      "url": "https://medium.com/p/6b0811a1c015",
-      "publishedAt": "2026-10-26T17:04:57Z",
-      "summary": "By Praneeth Yenugutala , Victor Dusa , Anastasia Samoilova , Megan Ren , Justin Wei , Marcelo Mayworm At Netflix, data and machine learning practitioners run millions of workloads each day across orchestration systems and compute engines such as Titus, Spark, Trino, and Druid. On peak days, roughly 100,000 workloads fail. When workloads fail, the failure itself is only the beginning. Someone still",
-      "imageURL": "https://cdn-images-1.medium.com/max/1024/1*2TSVpCdPYj4fMMlFPuheCg.png"
     },
     {
       "id": "3245c6d1cddb484c4d82",
