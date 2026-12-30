@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "8f95ec3f833552e898df",
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "publishedAt": "2026-12-29T18:30:00Z",
+      "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection w",
+      "imageURL": null
+    },
+    {
+      "id": "dd4326a52b06781f020b",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "summary": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgemen",
+      "imageURL": null
+    },
+    {
+      "id": "ca334df50854725e1ddf",
+      "title": "The results of the 2026 Developer Survey are here!",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "summary": "Below, we’ll highlight some of the results we found interesting about what's going in the life of technologists, their technologies, AI usage, and more.",
+      "imageURL": null
+    },
+    {
       "id": "f1381bf890fa9a3105e2",
       "title": "What about Bob? The coding agent with governance baked in",
       "sourceName": "Stack Overflow Blog",
@@ -160,7 +187,7 @@
       "url": "https://fly.io/blog/a-penny-for-your-bots/",
       "publishedAt": "2026-12-23T00:00:00Z",
       "summary": "If you’re reading this, chances are great that you’re building something that we think you should build on a Sprite. Fly.io people are now running our company and personal projects on Sprites 2 and—yeah, we’re marking our own homework here—we think they’re fun. Of course, many of you are out there trying to build businesses that, you know, make money. We checked with our Finance Guy and he confirm",
-      "imageURL": "/static/images/cta-turtle.webp"
+      "imageURL": "/static/images/cta-dog.webp"
     },
     {
       "id": "bb070c1c7862fb67c60f",
@@ -919,15 +946,6 @@
       "imageURL": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png"
     },
     {
-      "id": "8a16130e25d2208b124e",
-      "title": "GitHub availability report: November 2026",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/github-availability-report-november-2026",
-      "publishedAt": "2026-12-10T01:36:41Z",
-      "summary": "We continue to share monthly updates on the work behind GitHub's availability and reliability. The short version of November : Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region. Incidents in mid-November and early December showed that we still have to find and remove the new limits that come with new infrastructure. The ",
-      "imageURL": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
-    },
-    {
       "id": "e1232047b479e722bd9d",
       "title": "Launch and grow your business faster with Stripe in Claude Duet",
       "sourceName": "Stripe Blog",
@@ -1231,15 +1249,6 @@
       "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
       "publishedAt": "2026-12-04T08:40:00Z",
       "summary": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design agentic experiences that don't trap humans in babysitting loops.",
-      "imageURL": null
-    },
-    {
-      "id": "812f7d5f210809de9987",
-      "title": "Making an AI agent cite a source for every claim",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
-      "publishedAt": "2026-12-03T23:07:14Z",
-      "summary": null,
       "imageURL": null
     },
     {
@@ -1790,15 +1799,6 @@
       "publishedAt": "2026-10-27T00:00:00Z",
       "summary": "Starting on November 16, 2026, conversations in Discoverable Servers will be easier to find for people searching the web. Admins can choose which channels are surfaced on the web. Private servers, DMs, and GDMs are not included.",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6ad92479d769414a9fb9c916_bloghero_1800x720.png"
-    },
-    {
-      "id": "3245c6d1cddb484c4d82",
-      "title": "Open and closed loop benchmarking",
-      "sourceName": "Eaton Phil",
-      "url": "http://notes.eatonphil.com/2026-10-25-open-and-closed-loop-benchmarking.html",
-      "publishedAt": "2026-10-25T00:00:00Z",
-      "summary": "This is an external post of mine. Click here if you are not redirected.",
-      "imageURL": null
     }
   ]
 }
