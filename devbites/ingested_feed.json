@@ -1,6 +1,60 @@
 {
   "articles": [
     {
+      "id": "62d91d73ee3b7dfb0cb7",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+      "sourceName": "AWS Architecture Blog",
+      "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+      "publishedAt": "2026-12-30T18:16:58Z",
+      "summary": "In Part 1 , you set up Well-Architected optimization (part of AWS Ops Agent) and created your optimization profiles. In Part 2 , you tuned them to get contextualized and prioritized recommendations. This part shows how your teams put the recommendations to work. A tuned Well-Architected optimization profile gives you a prioritized list of recommendations. To turn that list into results, each recom",
+      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/24/ARCHBLOG-1780-part3-1-2.png"
+    },
+    {
+      "id": "5379e2848bc6a6b63398",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+      "sourceName": "AWS Architecture Blog",
+      "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+      "publishedAt": "2026-12-30T18:16:43Z",
+      "summary": "Welcome to Part 2 of our series. This post shows how to get recommendations that are relevant to your environment and prioritized by your business goals, impact, and effort. In Part 1 , you learned how to get started with Well-Architected optimization and set up a foundation that lets it analyze the right resources from day one. Well-Architected optimization is part of the broader AWS Ops Agent of",
+      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/24/ARCHBLOG-1780-part2-1-2.png"
+    },
+    {
+      "id": "48989c19663a4a7e0c5a",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+      "sourceName": "AWS Architecture Blog",
+      "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+      "publishedAt": "2026-12-30T18:16:26Z",
+      "summary": "Every team knows its AWS environment could cost less to run while being more secure, faster, and more resilient. Knowing where to start, and what to fix first, is the hard part. Well-Architected optimization , a service provided by AWS Support and integrated with AWS Ops Agent , continuously analyzes your accounts and delivers prioritized recommendations so you know what to fix first. Well-Archite",
+      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/24/ARCHBLOG-1780-part1-1.png"
+    },
+    {
+      "id": "b6afcaf691e39351a4e5",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "sourceName": "GitHub Engineering",
+      "url": "https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "summary": "When you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once? As the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interested in exploring. I saw these questions run thr",
+      "imageURL": null
+    },
+    {
+      "id": "53ad699ac5319af62995",
+      "title": "6 Best Tools to Pair with Claude Code",
+      "sourceName": "Docker Blog",
+      "url": "https://www.docker.com/?p=96978",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "summary": "The best tools to pair with Claude Code are Docker Sandboxes for isolation, Context7 for current library docs, the official language server plugins for type errors on every edit, Playwright MCP for browser checks, the GitHub CLI for pull requests, and ccusage for cost tracking. Each one fixes a specific gap in how Claude Code works on its own, and each takes a command or two to add. I’m a Docker C",
+      "imageURL": "https://www.docker.com/app/uploads/2026/12/image1-3.png"
+    },
+    {
+      "id": "1e1650e29ea5f558b057",
+      "title": "Building shared coding guidelines for AI (and people too)",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "summary": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+      "imageURL": null
+    },
+    {
       "id": "8f95ec3f833552e898df",
       "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
       "sourceName": "Kubernetes Blog",
@@ -883,15 +937,6 @@
       "imageURL": null
     },
     {
-      "id": "b72ff5fbf35ed6b45f0a",
-      "title": "Update on the May 2026 GitHub security incident",
-      "sourceName": "GitHub Engineering",
-      "url": "https://github.blog/update-on-the-may-2026-github-security-incident",
-      "publishedAt": "2026-12-10T22:01:44Z",
-      "summary": "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats. We are publishing this update now because we have completed the extensive review of the data copied during the incident and noti",
-      "imageURL": null
-    },
-    {
       "id": "3743282cb8a3b41fc717",
       "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
       "sourceName": "Meta Engineering",
@@ -1234,24 +1279,6 @@
       "imageURL": "https://dave.cheney.net/images/please-excuse-our-mess.jpg"
     },
     {
-      "id": "fcc3b16690684f545851",
-      "title": "Docker and the move to post-quantum cryptography",
-      "sourceName": "Docker Blog",
-      "url": "https://www.docker.com/?p=96595",
-      "publishedAt": "2026-12-04T18:07:50Z",
-      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work. What you need to know Should I continue using Docker? Yes. There is no need to stop using Docker or change how you use Doc",
-      "imageURL": null
-    },
-    {
-      "id": "b40174b64b93fe5a1fbe",
-      "title": "Escaping the \"large language molasses\" of the agentic web",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
-      "publishedAt": "2026-12-04T08:40:00Z",
-      "summary": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design agentic experiences that don't trap humans in babysitting loops.",
-      "imageURL": null
-    },
-    {
       "id": "dc4cb3f87d8d8730b915",
       "title": "Securing internet commerce with post-quantum cryptography (PQC)",
       "sourceName": "Stripe Blog",
@@ -1567,24 +1594,6 @@
       "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1397-1.png"
     },
     {
-      "id": "7718b9871288cedc7ba0",
-      "title": "Scale distributed AI workloads with Ray and Anyscale on Amazon EC2",
-      "sourceName": "AWS Architecture Blog",
-      "url": "https://aws.amazon.com/blogs/architecture/scale-distributed-ai-workloads-with-ray-and-anyscale-on-amazon-ec2/",
-      "publishedAt": "2026-11-12T20:51:20Z",
-      "summary": "If you are building multimodal artificial intelligence and machine learning (AI/ML) pipelines on Amazon Elastic Compute Cloud (Amazon EC2) that process text, video, and audio, you have likely hit at least one of these challenges. Scaling from a single instance to distributed compute without rewriting code, managing costs across training, fine-tuning, and inference, and keeping up with an evolving ",
-      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/12/ARCHBLOG-1581-1-modernized.png"
-    },
-    {
-      "id": "47915515a35a407ae315",
-      "title": "Inside an enterprise AI agent: A governed, observable loop architecture",
-      "sourceName": "AWS Architecture Blog",
-      "url": "https://aws.amazon.com/blogs/architecture/inside-an-enterprise-ai-agent-a-governed-observable-loop-architecture/",
-      "publishedAt": "2026-11-12T19:31:28Z",
-      "summary": "An enterprise AI agent isn’t a bigger chatbot. A chatbot answers one message at a time. An agent keeps working toward a goal: it reads what the user is asking for, breaks the work into steps, pulls in the knowledge it needs, weighs the evidence, calls external tools, and checks the results before it decides whether to keep going or hand back an answer. Every one of those steps touches real systems",
-      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/10/1711-1.png"
-    },
-    {
       "id": "c969c038026a407ed3e5",
       "title": "Discord <3 Linux: A Year of Upgrades",
       "sourceName": "Discord Blog",
@@ -1592,15 +1601,6 @@
       "publishedAt": "2026-11-12T00:00:00Z",
       "summary": "Discord on Linux got a glow-up: a new Rust updater, hardware encoding, Wayland screen share, Steam Deck support, and global keybinds. And we’re not done yet!",
       "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6af381febeb37259618feeaf_1dl0UEDWEk25ZbOOdLwzE-drqeIfyTcPGw1538-h1041-iv1.png"
-    },
-    {
-      "id": "aa7f9a40946b1e4f80fd",
-      "title": "How Zillow runs 100 million daily notifications on AWS Step Functions",
-      "sourceName": "AWS Architecture Blog",
-      "url": "https://aws.amazon.com/blogs/architecture/how-zillow-runs-100-million-daily-notifications-on-aws-step-functions/",
-      "publishedAt": "2026-11-11T23:25:00Z",
-      "summary": "Every day, Zillow sends home shoppers more than 100 million personalized email and push notifications: saved search alerts, home recommendations, property updates, seller reports, and reminders. These messages are one of Zillow’s core ways to engage home shoppers, and Zillow delivers them on time with consistent behavior across every campaign. Today, each of those notifications runs as its own sho",
-      "imageURL": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/11/ARCHBLOG-1607-1.png"
     },
     {
       "id": "d51a86d5db46114aef8e",
