@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "d171dfff6917ac1e71bd",
+      "title": "Engineering coffee orders over GraphQL",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+      "publishedAt": "2027-01-01T05:40:00Z",
+      "summary": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+      "imageURL": null
+    },
+    {
+      "id": "8a55a550e4cc3be19829",
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "sourceName": "Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "publishedAt": "2026-12-31T18:30:00Z",
+      "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether it",
+      "imageURL": null
+    },
+    {
+      "id": "d9021418af3c0f6c941d",
+      "title": "Why demand for code is infinite: How AI creates more developer jobs",
+      "sourceName": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "summary": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+      "imageURL": null
+    },
+    {
       "id": "62d91d73ee3b7dfb0cb7",
       "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
       "sourceName": "AWS Architecture Blog",
@@ -241,7 +268,7 @@
       "url": "https://fly.io/blog/a-penny-for-your-bots/",
       "publishedAt": "2026-12-23T00:00:00Z",
       "summary": "If you’re reading this, chances are great that you’re building something that we think you should build on a Sprite. Fly.io people are now running our company and personal projects on Sprites 2 and—yeah, we’re marking our own homework here—we think they’re fun. Of course, many of you are out there trying to build businesses that, you know, make money. We checked with our Finance Guy and he confirm",
-      "imageURL": "/static/images/cta-dog.webp"
+      "imageURL": "/static/images/cta-rabbit.webp"
     },
     {
       "id": "bb070c1c7862fb67c60f",
@@ -1171,24 +1198,6 @@
       "imageURL": null
     },
     {
-      "id": "23ca3febb13a17597003",
-      "title": "AI won't replace project managers, but it is reshaping how work gets done",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/",
-      "publishedAt": "2026-12-07T17:57:41Z",
-      "summary": "Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.",
-      "imageURL": null
-    },
-    {
-      "id": "edf9fb18bbae97fd9536",
-      "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
-      "sourceName": "Stack Overflow Blog",
-      "url": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
-      "publishedAt": "2026-12-07T17:47:39Z",
-      "summary": null,
-      "imageURL": null
-    },
-    {
       "id": "1329ff6f1d83008844c1",
       "title": "How to use Docker Sandboxes with Zed and Claude Code",
       "sourceName": "Docker Blog",
@@ -1790,15 +1799,6 @@
       "publishedAt": "2026-10-27T04:30:00Z",
       "summary": "We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group . The working group is writing a shared standard for how workloads behave at runtime on Kubernetes. To get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on. Why workloads need a shared standard Certified Kubernetes tests",
       "imageURL": null
-    },
-    {
-      "id": "293b048364315092f5c0",
-      "title": "Making Content from Discoverable Servers Easier to Discover",
-      "sourceName": "Discord Blog",
-      "url": "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover",
-      "publishedAt": "2026-10-27T00:00:00Z",
-      "summary": "Starting on November 16, 2026, conversations in Discoverable Servers will be easier to find for people searching the web. Admins can choose which channels are surfaced on the web. Private servers, DMs, and GDMs are not included.",
-      "imageURL": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6ad92479d769414a9fb9c916_bloghero_1800x720.png"
     }
   ]
 }
